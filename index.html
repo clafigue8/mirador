@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirador enciclopedia</title>
+<meta name="claude:search" content="Mirador es una enciclopedia interactiva en español con artículos de historia, personajes, países, ciencia, naturaleza, tecnología, arte, cuentos y leyendas. Se busca un tema, se lee el artículo con ilustraciones, datos clave, mapa y línea de tiempo, y se juega un cuestionario. La línea de tiempo pone más de 150 momentos de historia y cultura general en una sola línea con fichas que se despliegan, y en los temas debatidos muestra las distintas posturas. Tiene portada con un globo terráqueo ilustrado, colores por tema y un mapa mundial con marcadores. Se parece a las enciclopedias multimedia clásicas en disco.">
+<meta name="theme-color" content="#0d3b46">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<header id="cab">
+  <div class="cab-in">
+    <a class="logo" href="#inicio" aria-label="Mirador, inicio">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="3"/><path d="M3 20h34M20 3c-7 8-7 26 0 34M20 3c7 8 7 26 0 34" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="29" cy="12" r="4" fill="#ff6a4d"/></svg>
+      <span>Mirador</span>
+    </a>
+    <label class="buscar" for="q">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <input id="q" type="search" placeholder="Buscar en Mirador" autocomplete="off" enterkeyhint="search">
+    </label>
+  </div>
+  <nav class="scroll" id="nav" aria-label="Secciones">
+    <a href="#inicio">Inicio</a><a href="#temas">Temas</a><a href="#linea-de-tiempo">Línea de tiempo</a><a href="#mapa">Mapa</a><a href="#cuestionario">Cuestionario</a><a href="#favoritos">Favoritos</a>
+  </nav>
+</header>
+<main id="vista" tabindex="-1"><p class="cargando">Abriendo Mirador…</p></main>
+<footer id="pie">
+  <div class="pie-in">
+    <p class="marca">Mirador</p>
+    <p>© 2026 Claudia Isabel Figueroa. Todos los derechos reservados.</p>
+    <details>
+      <summary>Créditos y fuentes</summary>
+      <p>Textos e ilustraciones originales de Mirador. Las fábulas de Esopo y La Fontaine y las leyendas tradicionales son de dominio público y se cuentan aquí con palabras propias.</p>
+      <p>Datos geográficos del mapa: Natural Earth (dominio público), preparados con world-atlas (licencia ISC). Tipografías DM Serif Display y Source Sans 3, de Google Fonts (licencia SIL Open Font).</p>
+    </details>
+  </div>
+</footer>
+<script src="js/nucleo.js"></script>
+<script src="datos/historia.js"></script>
+<script src="datos/personajes.js"></script>
+<script src="datos/paises.js"></script>
+<script src="datos/ciencia.js"></script>
+<script src="datos/naturaleza.js"></script>
+<script src="datos/tecnologia.js"></script>
+<script src="datos/cuentos.js"></script>
+<script src="datos/cultura.js"></script>
+<script src="datos/linea.js"></script>
+<script src="datos/mapa.js"></script>
+<script src="js/arte.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
