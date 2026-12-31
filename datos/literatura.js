@@ -548,7 +548,7 @@ MIRADOR.agregar([
    ],
    [
     "En Mirador",
-    "165 poemas: la edición de 1856 completa (150 entradas, con la leyenda «El hijo de maldición») y 15 sonetos que solo están en la de hacia 1900"
+    "404 poemas: la edición de 1856 completa (150 entradas) y las 254 composiciones que solo trae la de hacia 1900"
    ]
   ],
   "sec": [
@@ -586,7 +586,7 @@ MIRADOR.agregar([
    ],
    [
     "Cómo se leen estos poemas en Mirador",
-    "La sección Lecturas presenta 165 poemas de dominio público. Del 1 al 150 están todas las composiciones de la edición de París de 1856, en su orden: sonetos amorosos y satíricos, letrillas, romances, fábulas, epístolas, décimas, los poemas a Felá, los de homenaje a la Corona, los epigramas, los epitafios del «Cementerio ideal», la leyenda caballeresca «El hijo de maldición» y los poemas de la capilla. «El pescador de San Juan» aparece dividido en sus cinco romances. Cuatro romances, entre ellos «Jicotencal», se leen en el texto de hacia 1900, cotejado con el de 1856. Del 151 al 165 hay quince sonetos que solo publicó la edición de hacia 1900, como «Una súplica», «A Polonia» y «A los pasajeros del vapor Natchez».\n\nLos textos se cotejaron a mano con los escaneos, que tienen muchos errores de lectura automática; donde una palabra quedó dudosa, la nota de edición lo dice. La ortografía se modernizó: la edición de 1856 escribe «jente», «imájen» o «á» como preposición. Las mayúsculas al principio de cada verso se mantienen como en las ediciones antiguas. Los poemas de homenaje a María Cristina e Isabel II llevan una nota breve sobre su contexto: la regencia liberal de 1833 a 1840 y la guerra carlista, mientras Cuba quedaba fuera de la Constitución de 1837. No se reproducen las notas de Sebastián Alfredo de Morales. La edición de hacia 1900 reúne además muchas composiciones que no están en la de 1856, y Mirador todavía no las incluye todas."
+    "La sección Lecturas presenta 404 poemas de dominio público. Del 1 al 150 están todas las composiciones de la edición de París de 1856, en su orden: sonetos amorosos y satíricos, letrillas, romances, fábulas, epístolas, décimas, los poemas a Felá, los de homenaje a la Corona, los epigramas, los epitafios del «Cementerio ideal», la leyenda caballeresca «El hijo de maldición» y los poemas de la capilla. «El pescador de San Juan» aparece dividido en sus cinco romances. Cuatro romances, entre ellos «Jicotencal», se leen en el texto de hacia 1900, cotejado con el de 1856. Del 151 al 404 están todas las composiciones que solo publicó la edición de hacia 1900, en el orden de ese libro: 39 sonetos, como «Una súplica», «A Polonia» y «A los pasajeros del vapor Natchez», y después leyendas, romances, poesías varias, fábulas, letrillas, 29 epigramas, anacreónticas, epístolas, elegías, poesías sagradas y odas, entre ellas «La sombra de Padilla» y «La profecía de Cuba a España».\n\nLos textos se cotejaron a mano con los escaneos, que tienen muchos errores de lectura automática; donde una palabra quedó dudosa, la nota de edición lo dice. La ortografía se modernizó: la edición de 1856 escribe «jente», «imájen» o «á» como preposición. Las mayúsculas al principio de cada verso se mantienen como en las ediciones antiguas. Los poemas de homenaje a María Cristina e Isabel II llevan una nota breve sobre su contexto: la regencia liberal de 1833 a 1840 y la guerra carlista, mientras Cuba quedaba fuera de la Constitución de 1837. No se reproducen las notas de Sebastián Alfredo de Morales ni las del editor de 1900, pero lo que aportan se resume en la nota de cada poema. El libro de hacia 1900 se leyó entero en el escaneo. Solo dos fragmentos no se pudieron recuperar: el texto de «A la justicia», del que el escaneo conserva apenas el título, y una columna de «Al señor Ignacio Martínez», cuyo hueco se marca con […]."
    ]
   ],
   "ev": [
@@ -620,7 +620,7 @@ MIRADOR.agregar([
   ],
   "fu": [
    "Plácido, Poesías completas (París, Mme. C. Denné Schmitz / México, Mellado, 1856); ejemplar digitalizado en Internet Archive, leído completo",
-   "Plácido, Poesías completas, con doscientas diez composiciones inéditas (Barcelona, Casa Editorial Maucci, hacia 1900); ejemplar digitalizado en Internet Archive, leídos los sonetos y parte de los romances",
+   "Plácido, Poesías completas, con doscientas diez composiciones inéditas (Barcelona, Casa Editorial Maucci, hacia 1900); ejemplar digitalizado en Internet Archive, leído completo, salvo «A la justicia» y una columna de «Al señor Ignacio Martínez», que el escaneo no conserva",
    "Wikipedia (inglés): «Gabriel de la Concepción Valdés»",
    "Roberto Valero: «Valdés, Gabriel de la Concepción (1809–1844)», Encyclopedia of Latin American History and Culture (Gale), en Encyclopedia.com",
    "Cubanet: «Plácido, el poeta más publicado del romanticismo cubano» (18 de marzo de 2023)",
