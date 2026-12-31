@@ -71,6 +71,7 @@
       <a class="atajo" href="#linea-de-tiempo"><svg viewBox="0 0 54 54" aria-hidden="true"><path d="M6 27h42" stroke="#b5472f" stroke-width="4"/><circle cx="12" cy="27" r="6" fill="#b5472f"/><circle cx="27" cy="27" r="6" fill="#13806f"/><circle cx="42" cy="27" r="6" fill="#6a4c93"/></svg><div><h3>Línea de tiempo</h3><p>Del Big Bang a hoy, con debates</p></div></a>
       <a class="atajo" href="#mapa"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="22" fill="#1b6c80"/><path d="M14 20c6-6 14-4 16 2s-6 8-4 14-8 4-10-2 2-8-2-14zM34 14c6 2 10 8 8 14s-6 2-8-4-6-8 0-10z" fill="#e9dcb8"/><circle cx="24" cy="26" r="4" fill="#ff6a4d"/></svg><div><h3>Mapa del mundo</h3><p>Dónde ocurrió cada historia</p></div></a>
       <a class="atajo" href="#cuestionario"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="22" fill="#ff6a4d"/><text x="27" y="37" text-anchor="middle" font-family="DM Serif Display,Georgia,serif" font-size="30" fill="#1b0d08">?</text></svg><div><h3>Cuestionario</h3><p>Pon a prueba lo que sabes</p></div></a>
+      <a class="atajo" href="#lecturas"><svg viewBox="0 0 54 54" aria-hidden="true"><path d="M6 14c8-3 15-2 21 3 6-5 13-6 21-3v28c-8-3-15-2-21 3-6-5-13-6-21-3z" fill="#9c2f4b"/><path d="M27 17v28" stroke="#fff" stroke-width="2"/></svg><div><h3>Lecturas</h3><p>Poemas completos de dominio público</p></div></a>
     </div></section>`;
     document.getElementById('otro').onclick = () => { const s = datoAzar(); document.getElementById('dato').innerHTML = `${esc(s.f)} <a href="#${s.a.id}">${esc(s.a.t)}</a>`; };
     const q2 = document.getElementById('q2');
@@ -124,7 +125,7 @@
     vista.innerHTML = `<article style="--c:${t.c}">
       <div class="art-hero">${arte(a)}</div>
       <header class="band art-tit"><div class="in"><a class="chip" href="#tema-${t.id}" style="background:#ffffff2e;text-decoration:none">${esc(t.n)}</a><h1>${esc(a.t)}</h1><p>${esc(a.res)}</p><p class="lectura">Lectura de unos ${Math.max(1, Math.round(palabras(a) / 200))} min</p>
-        <div class="acciones">${puedeHablar ? `<button class="btn" id="oir" aria-pressed="false">${icono.oir}<span>Escuchar</span></button>` : ''}<button class="btn" id="fav" aria-pressed="${esFav}">${icono.fav}<span>${esFav ? 'En favoritos' : 'Guardar'}</span></button></div></div></header>
+        <div class="acciones">${puedeHablar ? `<button class="btn" id="oir" aria-pressed="false">${icono.oir}<span>Escuchar</span></button>` : ''}<button class="btn" id="fav" aria-pressed="${esFav}">${icono.fav}<span>${esFav ? 'En favoritos' : 'Guardar'}</span></button>${a.lee ? `<a class="btn" href="#${a.lee}">Leer los poemas</a>` : ''}</div></div></header>
       <div class="band"><div class="in art">
         <div>
           ${a.sec.length >= 3 ? `<nav class="indice-art" aria-label="En este artículo"><h2>En este artículo</h2><ol>${a.sec.map((s, k) => `<li><button type="button" data-s="${k}">${esc(s[0])}</button></li>`).join('')}${a.fu && a.fu.length ? `<li><button type="button" data-s="fu">Fuentes consultadas</button></li>` : ''}</ol></nav>` : ''}
@@ -307,6 +308,39 @@
     vista.innerHTML = `<section class="band cabtema" style="--c:#b8710c"><div class="in"><h1>Favoritos</h1><p>Los artículos que guardas quedan aquí, en este dispositivo.</p></div></section><section class="band"><div class="in">${l.length ? `<div class="tarjetas">${l.map(tarjeta).join('')}</div>` : `<div class="vacio"><h2>Todavía no hay favoritos</h2><p>Abre cualquier artículo y toca Guardar para tenerlo a mano.</p><a class="btn sol" href="#${A[hoy() % A.length].id}">Leer el artículo del día</a></div>`}</div></section>`;
   }
 
+  /* Lecturas: textos completos de dominio público */
+  const LIBROS = window.MIRADOR_LECTURAS || [];
+  const libroPor = id => LIBROS.find(l => l.id === id);
+  const colLit = (T.find(t => t.id === 'literatura') || T[0]).c;
+  const dp = '<span class="dp">Dominio público</span>';
+  function lecturas() {
+    vista.innerHTML = `<section class="band cabtema" style="--c:${colLit}"><div class="in"><h1>Lecturas</h1><p>Obras completas de dominio público para leer dentro de Mirador, con su artículo al lado.</p></div></section>
+    <section class="band"><div class="in tarjetas">${LIBROS.map(l => { const a = porId[l.art]; return `<a class="tarjeta" href="#lecturas/${l.id}" style="--c:${colLit}">${a ? arte(a) : ''}<div><span class="chip">${l.poemas.length} poemas · ${l.anio}</span><h3>${esc(l.t)}</h3><p>${esc(l.autor)}. ${esc(l.pie)}. Texto de dominio público.</p></div></a>`; }).join('')}</div></section>`;
+  }
+  function libro(l) {
+    const a = porId[l.art], au = porId[l.autorArt];
+    vista.innerHTML = `<section class="band cabtema" style="--c:${colLit}"><div class="in"><p class="mini-lect"><a href="#lecturas">Lecturas</a></p><h1>${esc(l.t)}</h1><p>${esc(l.autor)} · ${esc(l.pie)}</p><p>${dp}</p></div></section>
+    <section class="band"><div class="in libro">
+      <p class="dedic">${esc(l.ded)}</p>
+      <div class="acciones-lect">${a ? `<a class="btn" href="#${a.id}" style="background:${colLit};color:#fff">Leer el artículo sobre el libro</a>` : ''}${au ? `<a class="btn" href="#${au.id}">Sobre ${esc(au.t)}</a>` : ''}</div>
+      <h2>Índice</h2>
+      <ol class="indice-poemas">${l.poemas.map((p, k) => `<li><a href="#lecturas/${l.id}/${k + 1}">${esc(p.t)}</a>${p.fecha ? `<span>${esc(p.fecha)}</span>` : ''}</li>`).join('')}</ol>
+      <details class="nota-ed"><summary>Sobre esta edición</summary>${l.nota.map(n => `<p>${esc(n)}</p>`).join('')}</details>
+    </div></section>`;
+  }
+  function poema(l, k) {
+    const p = l.poemas[k], n = l.poemas.length;
+    const ant = k > 0 ? l.poemas[k - 1] : null, sig = k < n - 1 ? l.poemas[k + 1] : null;
+    const pie = [p.fecha, p.lugar].filter(Boolean).join(' · ');
+    vista.innerHTML = `<article class="band lect" style="--c:${colLit}"><div class="in">
+      <p class="mini-lect"><a href="#lecturas">Lecturas</a> › <a href="#lecturas/${l.id}">${esc(l.t)}</a> · ${k + 1} de ${n}</p>
+      <header><h1>${esc(p.t)}</h1>${p.sub ? `<p class="sub">${esc(p.sub)}</p>` : ''}${pie ? `<p class="fecha">${esc(pie)}</p>` : ''}${p.ded ? `<p class="ded">${esc(p.ded)}</p>` : ''}</header>
+      <div class="poema">${p.e.map(e => `<p>${e.map(v => /^[IVX]+$/.test(v) ? `<b class="num">${esc(v)}</b>` : esc(v)).join('<br>')}</p>`).join('')}</div>
+      <p class="firma">${esc(l.autor)}, ${esc(l.t)} (${l.anio}). ${dp}</p>
+      <nav class="vecinos">${ant ? `<a href="#lecturas/${l.id}/${k}">← ${esc(ant.t)}</a>` : `<a href="#lecturas/${l.id}">← Índice</a>`}${sig ? `<a href="#lecturas/${l.id}/${k + 2}">${esc(sig.t)} →</a>` : `<a href="#lecturas/${l.id}">Índice →</a>`}</nav>
+    </div></article>`;
+  }
+
   /* Búsqueda */
   function resaltar(txt, termino) {
     const n = norm(txt), i = n.indexOf(termino);
@@ -321,11 +355,16 @@
     const html = `<section class="band"><div class="in"><div class="titulo-sec"><h2>${res.length ? `${res.length} resultado${res.length > 1 ? 's' : ''} para «${esc(valor.trim())}»` : `Nada sobre «${esc(valor.trim())}» todavía`}</h2></div>
       ${res.length ? `<div class="tarjetas">${res.map(r => { const t = tema(r.a.cat); const parrafo = [r.a.res, ...r.a.sec.map(s => s[1]), ...r.a.datos.map(d => d.join(': '))].find(x => norm(x).includes(termino)) || r.a.res; return `<a class="tarjeta" href="#${r.a.id}" style="--c:${t.c}">${arte(r.a)}<div><span class="chip">${esc(t.n)}</span><h3>${esc(r.a.t)}</h3><p style="-webkit-line-clamp:4">${resaltar(parrafo, termino)}</p></div></a>`; }).join('')}</div>` : `<div class="vacio"><p>Prueba con otra palabra, o explora los <a href="#temas">temas</a>.</p></div>`}
     </div></section>`;
+    const termP = termino;
+    const hitsP = [];
+    LIBROS.forEach(l => l.poemas.forEach((p, k) => { const t = norm(p.t).includes(termP); const v = !t && p.e.some(e => e.some(x => norm(x).includes(termP))); if (t || v) hitsP.push({l, p, k, t}); }));
+    hitsP.sort((x, y) => (y.t ? 1 : 0) - (x.t ? 1 : 0));
+    const htmlP = hitsP.length ? `<section class="band" style="padding-top:0"><div class="in"><div class="titulo-sec"><h2>En Lecturas</h2></div><ul class="indice-poemas">${hitsP.slice(0, 12).map(h => { const verso = h.t ? '' : (h.p.e.flat().find(x => norm(x).includes(termP)) || ''); return `<li><a href="#lecturas/${h.l.id}/${h.k + 1}">${esc(h.p.t)}</a><span>${esc(h.l.t)}${verso ? ' · «' + esc(verso) + '»' : ''}</span></li>`; }).join('')}</ul>${hitsP.length > 12 ? `<p>Y ${hitsP.length - 12} poemas más.</p>` : ''}</div></section>` : '';
     if (desdePortada) {
       let caja = document.getElementById('resultados');
       if (!caja) { caja = document.createElement('div'); caja.id = 'resultados'; vista.querySelector('.hero').after(caja); }
-      caja.innerHTML = html;
-    } else { vista.innerHTML = html; marcarNav(''); }
+      caja.innerHTML = html + htmlP;
+    } else { vista.innerHTML = html + htmlP; marcarNav(''); }
   }
   q.addEventListener('input', () => buscar(q.value, false));
   q.addEventListener('keydown', e => { if (e.key === 'Enter') q.blur(); });
@@ -337,7 +376,7 @@
   function ruta() {
     try { if ('speechSynthesis' in window) speechSynthesis.cancel(); } catch (e) {}
     const h = decodeURIComponent(location.hash.slice(1)) || 'inicio';
-    let nav = h;
+    let nav = h, titulo = '';
     if (h === 'azar') { location.replace('#' + azar().id); return; }
     if (h === 'inicio') inicio();
     else if (h === 'temas') temas();
@@ -345,6 +384,12 @@
     else if (h === 'mapa') mapa();
     else if (h === 'cuestionario') cuestionario();
     else if (h === 'favoritos') favoritos();
+    else if (h === 'lecturas') lecturas();
+    else if (h.startsWith('lecturas/') && libroPor(h.split('/')[1])) {
+      const [, id, num] = h.split('/'), l = libroPor(id), k = parseInt(num, 10) - 1;
+      if (num && k >= 0 && k < l.poemas.length) { poema(l, k); titulo = l.poemas[k].t + ' · ' + l.t + ' · Mirador'; } else { libro(l); titulo = l.t + ' · Lecturas · Mirador'; }
+      nav = 'lecturas';
+    }
     else if (h.startsWith('tema-') && T.some(t => 'tema-' + t.id === h)) { verTema(h.slice(5)); nav = 'temas'; }
     else if (porId[h]) { articulo(porId[h]); ultimoArt = h; nav = 'temas'; }
     else { inicio(); nav = 'inicio'; }
@@ -352,7 +397,7 @@
     marcarNav(nav);
     q.value = '';
     window.scrollTo(0, 0);
-    document.title = porId[h] ? porId[h].t + ' · Mirador' : 'Mirador enciclopedia';
+    document.title = titulo || (porId[h] ? porId[h].t + ' · Mirador' : h === 'lecturas' ? 'Lecturas · Mirador' : 'Mirador enciclopedia');
   }
   const medirCab = () => { const c = document.getElementById('cab'); if (c) document.documentElement.style.setProperty('--cab-h', c.offsetHeight + 'px'); };
   medirCab(); addEventListener('resize', medirCab);
