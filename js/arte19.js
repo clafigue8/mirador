@@ -22,7 +22,7 @@
       p += `<rect x="90" y="110" width="620" height="40" fill="${piedra}"/>`;
       for (let i = 0; i < 12; i++) p += `<rect x="${110 + i * 50}" y="70" width="16" height="40" fill="${piedra}"/>`;
       p += `<rect x="86" y="62" width="628" height="10" fill="${sombra}"/>`;
-      for (let y = 150; y < 340; y += 14) p += `<rect x="${290 - (y - 150) * .12}" y="${y}" width="${220 + (y - 150) * .24}" height="14" fill="${y % 28 ? piedra : '#b59a6c'}"/>`;
+      for (let y = 150; y < 340; y += 14) p += `<rect x="${290 - (y - 150) * .12}" y="${y}" width="${220 + (y - 150) * .24}" height="14" fill="${((y - 150) / 14) % 2 ? piedra : '#b59a6c'}"/>`;
       // friso: figuras esquemáticas en movimiento
       const fig = (x, s) => `<g fill="#9c7a4a"><circle cx="${x}" cy="${248}" r="9"/><path d="M${x} 256l${-8 * s} 40h8l8-18 8 18h8l-14-40z"/><path d="M${x - 4} 262l${22 * s} -18" stroke="#9c7a4a" stroke-width="6" stroke-linecap="round"/></g>`;
       [120, 170, 220, 260].forEach((x, i) => p += fig(x, i % 2 ? 1 : -1));
