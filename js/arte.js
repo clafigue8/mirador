@@ -9,7 +9,8 @@
     naturaleza: {s1:'#dff3cf', s2:'#8fcb72', far:'#a9d690', g:'#2f6b23', g2:'#21501a', luz:'#f5ffe9', sol:'#fffbe0'},
     tecnologia: {s1:'#e2e8f6', s2:'#93a7d3', far:'#b5c3e3', g:'#2d3d63', g2:'#212e4c', luz:'#ffffff', sol:'#fff8e6'},
     cuentos:    {s1:'#16123a', s2:'#4a2a6b', far:'#2c2152', g:'#120d26', g2:'#0a0718', luz:'#f3e9ff', sol:'#fff6d8'},
-    cultura:    {s1:'#ffe6b5', s2:'#f2a65a', far:'#e9b77a', g:'#7a4a12', g2:'#5c370c', luz:'#fff4dc', sol:'#fffbe9'}
+    cultura:    {s1:'#ffe6b5', s2:'#f2a65a', far:'#e9b77a', g:'#7a4a12', g2:'#5c370c', luz:'#fff4dc', sol:'#fffbe9'},
+    matematicas:{s1:'#f3f7f8', s2:'#d6e4e9', far:'#b9ccd4', g:'#2b4c58', g2:'#1f3a44', luz:'#ffffff', sol:'#fffbe9'}
   };
   const NOCHE = {s1:'#0d1030', s2:'#2d2a6e', far:'#1f1f4a', g:'#0b0b22', g2:'#060614', luz:'#e8ecff', sol:'#fffbe8'};
   let n = 0;

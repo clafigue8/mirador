@@ -10,7 +10,8 @@ window.MIRADOR = {
     {id:'naturaleza', n:'Naturaleza', c:'#3f8a2b', d:'Selvas, mares, volcanes y los seres que los habitan'},
     {id:'tecnologia', n:'Tecnología', c:'#3a5283', d:'Inventos que transformaron la vida diaria'},
     {id:'cuentos', n:'Cuentos y leyendas', c:'#8c3a72', d:'Relatos de espanto, fábulas y misterios'},
-    {id:'cultura', n:'Arte y cultura', c:'#b8710c', d:'Música, pintura, tradiciones y pueblos'}
+    {id:'cultura', n:'Arte y cultura', c:'#b8710c', d:'Música, pintura, tradiciones y pueblos'},
+    {id:'matematicas', n:'Matemáticas y estadística', c:'#37606e', d:'Probabilidad, datos e inferencia, con fórmulas y gráficas para mover'}
   ],
   agregar(lista){ for (const a of lista) this.articulos.push(a); },
   profundizar(mapa){ for (const a of this.articulos) { const p = mapa[a.id]; if (!p) continue; if (p.res) a.res = p.res; if (p.sec) a.sec = p.sec; if (p.datos) a.datos = p.datos; if (p.fu) a.fu = p.fu; if (p.q) a.q = p.q; a.hondo = true; } },

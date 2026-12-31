@@ -235,3 +235,20 @@ main{min-height:70vh;outline:none}
 mark{background:#ffd34d;color:#13212a;border-radius:3px;padding:0 2px}
 @media(prefers-reduced-motion:no-preference){.tarjeta,.tema,.atajo{transition:transform .15s}.tarjeta:hover,.tema:hover,.atajo:hover{transform:translateY(-3px)}}
 .fuentes ul{margin:0;padding-left:18px;font-size:14px;line-height:1.5;opacity:.85}.fuentes h2{font-size:18px}
+
+/* gráficas interactivas */
+.grafica{margin:1.4rem 0;padding:16px;border:1px solid #d5dde0;border-radius:14px;background:#f7fafb}
+.grafica h3{margin-top:0}
+.g-nota{font-size:.95rem;color:#4a5a60}
+.g-ctl{display:block;margin:.6rem 0}
+.g-ctl span{display:block;font-size:.95rem}
+.g-ctl input[type=range]{width:100%;min-height:44px;accent-color:var(--c,#37606e)}
+.g-svg{display:block;width:100%;height:auto;margin:.6rem 0;color:#2b3a40}
+.g-res{font-size:1rem;margin:.4rem 0}
+.g-ley{font-size:.85rem;color:#4a5a60;line-height:1.9}
+.g-ley i{display:inline-block;width:12px;height:12px;border-radius:3px;margin:0 4px 0 10px;vertical-align:-1px}
+.g-ley i:first-child{margin-left:0}
+.g-fila{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:.6rem 0}
+.g-sel select{min-height:44px;margin-left:6px;font:inherit;padding:0 8px;border-radius:8px;border:1px solid #b9c6cb;background:#fff}
+.g-btn{min-height:44px}
+.g-btn{display:inline-flex;align-items:center;padding:0 18px;border-radius:999px;border:0;background:#37606e;color:#fff;font:inherit;font-weight:700;cursor:pointer}

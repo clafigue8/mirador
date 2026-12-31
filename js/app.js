@@ -126,7 +126,7 @@
       <div class="band"><div class="in art">
         <div>
           ${a.sec.length >= 3 ? `<nav class="indice-art" aria-label="En este artículo"><h2>En este artículo</h2><ol>${a.sec.map((s, k) => `<li><button type="button" data-s="${k}">${esc(s[0])}</button></li>`).join('')}${a.fu && a.fu.length ? `<li><button type="button" data-s="fu">Fuentes consultadas</button></li>` : ''}</ol></nav>` : ''}
-          ${a.sec.map((s, k) => `<section id="s-${k}"><h2>${esc(s[0])}</h2>${cuerpo(s[1])}</section>`).join('')}
+          ${a.sec.map((s, k) => `<section id="s-${k}"><h2>${esc(s[0])}</h2>${cuerpo(s[1])}${a.graf && a.graf[0] === k ? `<div class="grafica" data-graf="${esc(a.graf[1])}"><h3>${esc(a.graf[2] || 'Pruébalo tú')}</h3><div class="g-cuerpo"></div></div>` : ''}</section>`).join('')}
           ${a.fu && a.fu.length ? `<section class="fuentes" id="s-fu"><h2>Fuentes consultadas</h2><ul>${a.fu.map(f => `<li>${esc(f)}</li>`).join('')}</ul></section>` : ''}
           ${a.ev && a.ev.length ? `<section><h2>Fechas clave</h2><ul class="eventos">${a.ev.map(e => `<li><b>${esc(anio(e[0]))}</b><span>${esc(e[1])}</span></li>`).join('')}</ul><p style="margin-top:8px"><a href="#linea-de-tiempo">Ver en la línea de tiempo</a></p></section>` : ''}
           ${a.q ? `<section class="prueba" id="prueba"><h2>Pon a prueba</h2><p class="q">${esc(a.q[0])}</p><div class="opciones">${opciones.map((o, k) => `<button data-ok="${o.ok ? 1 : 0}">${esc(o.o)}</button>`).join('')}</div><p class="resultado" aria-live="polite"></p></section>` : ''}
@@ -137,6 +137,7 @@
       ${rel.length ? `<section class="band" style="background:var(--panel)"><div class="in"><div class="titulo-sec"><h2>Artículos relacionados</h2></div><div class="tarjetas">${rel.map(tarjeta).join('').replace(/background:var\(--panel\)/g, '')}</div></div></section>` : ''}
     </article>`;
     vista.querySelectorAll('.art-tit .chip').forEach(c => c.style.color = '#fff');
+    vista.querySelectorAll('.grafica').forEach(g => { const fn = (window.MIRADOR_GRAFICAS || {})[g.dataset.graf]; if (fn) fn(g.querySelector('.g-cuerpo'), t.c); else g.remove(); });
     const ind = vista.querySelector('.indice-art');
     if (ind) ind.addEventListener('click', e => { const b = e.target.closest('button[data-s]'); if (!b) return; const d = document.getElementById('s-' + b.dataset.s); if (d) d.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'}); });
     const pr = document.getElementById('prueba');
