@@ -5,9 +5,9 @@
   Object.assign(window.MIRADOR_MOTIVOS = window.MIRADOR_MOTIVOS || {}, {
     // Montañas de Haití con la Ciudadela en la cumbre y una cadena rota
     'haiti-revolucion': P => {
-      let p = `<circle cx="140" cy="86" r="40" fill="${P.sol}"/>`;
-      p += `<path d="M0 260L120 170 220 220 360 120 470 190 560 150 680 210 800 160V450H0Z" fill="#4f7d4a"/><path d="M0 300C160 260 300 290 420 270S660 250 800 280V450H0Z" fill="#3c6a37"/>`;
-      p += `<g transform="translate(360 120)"><path d="M-70 4l20-40h96l24 40z" fill="#8a5a3c"/><path d="M-50 -36l6-26h80l10 26z" fill="#a46c48"/><rect x="-36" y="-80" width="64" height="20" fill="#8a5a3c"/>`;
+      let p = `<circle cx="140" cy="120" r="40" fill="${P.sol}"/>`;
+      p += `<path d="M0 300L120 230 220 270 360 190 470 240 560 210 680 260 800 220V450H0Z" fill="#4f7d4a"/><path d="M0 300C160 260 300 290 420 270S660 250 800 280V450H0Z" fill="#3c6a37"/>`;
+      p += `<g transform="translate(360 190)"><path d="M-70 4l20-40h96l24 40z" fill="#8a5a3c"/><path d="M-50 -36l6-26h80l10 26z" fill="#a46c48"/><rect x="-36" y="-80" width="64" height="20" fill="#8a5a3c"/>`;
       for (let i = -44; i < 40; i += 18) p += `<rect x="${i}" y="-24" width="6" height="10" fill="#4a2c1c"/>`;
       p += `</g>` + suelo(P, 350);
       const esl = (x, y, r, rot) => `<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r * .55}" transform="rotate(${rot} ${x} ${y})" fill="none" stroke="#d9cbb2" stroke-width="9"/>`;
