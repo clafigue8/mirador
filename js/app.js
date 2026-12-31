@@ -170,7 +170,7 @@
     const ficha = e => {
       const c = tema(e.cat).c;
       const era = ERAS.find(([, d, h]) => e.y >= d && e.y <= h)[0];
-      return `<li id="s${e.i}" style="--c:${c}" data-era="${era}"><details${e.abierto ? ' open' : ''}><summary><span class="anio">${esc(anio(e.y))}</span><span class="punto"></span><span class="tit">${esc(e.t)}${e.debate ? '<span class="etq">Debate</span>' : ''}</span><svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></summary>
+      return `<li id="s${e.i}" style="--c:${c}" data-era="${era}"><details${e.abierto ? ' open' : ''}><summary><span class="anio${e.y < -10000 ? ' hondo' : ''}">${e.y < -10000 ? `${esc(anio(e.y, true).replace(/ años$/, ''))}<small>${e.y <= -1e6 ? 'millones de años' : 'años atrás'}</small>` : esc(anio(e.y))}</span><span class="punto"></span><span class="tit">${esc(e.t)}${e.debate ? '<span class="etq">Debate</span>' : ''}</span><svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></summary>
         <div class="cuerpo"><p class="mini" style="color:${c}">${esc(tema(e.cat).n)} · ${esc(era)}</p>${e.d ? `<p>${esc(e.d)}</p>` : ''}
         ${e.debate ? `<div class="posturas"><h3>Las distintas posturas</h3>${e.debate.map(([h, t]) => `<div class="postura"><b>${esc(h)}</b><p>${esc(t)}</p></div>`).join('')}</div>` : ''}
         ${e.a ? `<a class="leer" href="#${e.a.id}">Leer el artículo: ${esc(e.a.t)}</a>` : ''}</div></details></li>`;

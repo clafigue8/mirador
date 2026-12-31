@@ -142,7 +142,7 @@ main{min-height:70vh;outline:none}
 .barra-lt .btn{flex:none}
 .riel-caja{position:sticky;top:var(--cab-h,112px);z-index:10;background:var(--bg);border-bottom:1px solid var(--linea)}
 .riel{display:flex;gap:0;padding:12px 0 8px;position:relative}
-.riel button{flex:none;width:64px;display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;padding:0;cursor:pointer;position:relative;min-height:44px}
+.riel button{flex:none;width:auto;min-width:64px;padding:0 8px;display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;cursor:pointer;position:relative;min-height:44px}
 .riel button::before{content:"";position:absolute;top:8px;left:0;right:0;height:3px;background:var(--linea)}
 .riel .pt{width:18px;height:18px;border-radius:50%;background:var(--c);position:relative;box-shadow:0 0 0 3px var(--bg)}
 .riel .pt.deb{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--acento)}
@@ -156,6 +156,7 @@ main{min-height:70vh;outline:none}
 .linea summary{display:grid;grid-template-columns:5.6em 17px minmax(0,1fr) 24px;gap:12px;align-items:start;padding:14px 0;cursor:pointer;list-style:none}
 .linea summary::-webkit-details-marker{display:none}
 .linea .anio{font:20px/1.25 var(--serif);text-align:right}
+.linea .anio.hondo small{display:block;font:600 12px/1.3 var(--sans,inherit);color:var(--suave);margin-top:2px}
 .linea .punto{width:17px;height:17px;border-radius:50%;background:var(--c);margin-top:5px;position:relative;box-shadow:0 0 0 4px var(--bg)}
 .linea .tit{font-weight:700;font-size:18px;line-height:1.35}
 .linea .etq{display:inline-block;margin-left:8px;vertical-align:2px;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--acento-ink);border:1.5px solid currentColor;border-radius:6px;padding:1px 6px}
