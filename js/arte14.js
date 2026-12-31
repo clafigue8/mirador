@@ -58,8 +58,8 @@
     'polifemo-galatea': P => {
       let p = `<circle cx="600" cy="100" r="36" fill="${P.sol}"/>`;
       p += `<path d="M0 270C200 260 500 280 800 266V450H0Z" fill="#4f86a6"/><path d="M0 320c240-10 520 12 800-4" stroke="#8fc0d8" stroke-width="3" fill="none"/><path d="M0 370c240-10 520 12 800-4" stroke="#8fc0d8" stroke-width="3" fill="none"/>`;
-      p += `<path d="M0 450V200c40-20 80-10 120 0s80 30 100 70l40 80 20 100z" fill="#8a6a4a"/><path d="M0 200c40-20 80-10 120 0" stroke="#7d8c5a" stroke-width="16" fill="none"/>`;
-      p += `<g transform="translate(130 200)" fill="#4a3a30"><path d="M-30 0c-6-60 6-110 30-130 24 20 36 70 30 130z"/><circle cx="0" cy="-150" r="26"/><circle cx="0" cy="-154" r="9" fill="#f4ead6"/><circle cx="2" cy="-154" r="4" fill="#2b2b2b"/><path d="M30 -100l60 -60" stroke="#4a3a30" stroke-width="8"/><path d="M80 -160c10 4 16 14 12 24" stroke="#4a3a30" stroke-width="5" fill="none"/></g>`;
+      p += `<path d="M0 450V260c40-20 80-10 120 0s80 30 100 60l40 70 20 60z" fill="#8a6a4a"/><path d="M0 260c40-20 80-10 120 0" stroke="#7d8c5a" stroke-width="16" fill="none"/>`;
+      p += `<g transform="translate(130 260)" fill="#4a3a30"><path d="M-30 0c-6-60 6-110 30-130 24 20 36 70 30 130z"/><circle cx="0" cy="-150" r="26"/><circle cx="0" cy="-154" r="9" fill="#f4ead6"/><circle cx="2" cy="-154" r="4" fill="#2b2b2b"/><path d="M30 -100l60 -60" stroke="#4a3a30" stroke-width="8"/><path d="M80 -160c10 4 16 14 12 24" stroke="#4a3a30" stroke-width="5" fill="none"/></g>`;
       p += `<g transform="translate(520 300)"><path d="M-60 0c0-40 30-60 60-60s60 20 60 60z" fill="#f0c9b0"/>`;
       for (let a = -60; a <= 60; a += 20) p += `<path d="M0 0L${a} -56" stroke="#d9a088" stroke-width="3"/>`;
       p += `<path d="M-70 0h140" stroke="#d9a088" stroke-width="6"/><circle cx="0" cy="-74" r="10" fill="#7a3b25"/></g>`;
