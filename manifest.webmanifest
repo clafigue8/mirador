@@ -1,0 +1,16 @@
+{
+  "name": "Mirador enciclopedia",
+  "short_name": "Mirador",
+  "description": "Enciclopedia interactiva en español. © 2026 Claudia Isabel Figueroa. Todos los derechos reservados.",
+  "lang": "es",
+  "start_url": "./#inicio",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d3b46",
+  "theme_color": "#0d3b46",
+  "icons": [
+    {"src": "iconos/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "iconos/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "iconos/icono-mascara-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
