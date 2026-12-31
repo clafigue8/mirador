@@ -13,6 +13,6 @@ window.MIRADOR = {
     {id:'cultura', n:'Arte y cultura', c:'#b8710c', d:'Música, pintura, tradiciones y pueblos'}
   ],
   agregar(lista){ for (const a of lista) this.articulos.push(a); },
-  profundizar(mapa){ for (const a of this.articulos) { const p = mapa[a.id]; if (!p) continue; if (p.res) a.res = p.res; if (p.sec) a.sec = p.sec; if (p.datos) a.datos = p.datos; a.hondo = true; } },
+  profundizar(mapa){ for (const a of this.articulos) { const p = mapa[a.id]; if (!p) continue; if (p.res) a.res = p.res; if (p.sec) a.sec = p.sec; if (p.datos) a.datos = p.datos; if (p.fu) a.fu = p.fu; if (p.q) a.q = p.q; a.hondo = true; } },
   agregarSucesos(lista){ for (const s of lista) this.sucesos.push(s); }
 };

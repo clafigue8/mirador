@@ -97,6 +97,16 @@
 
   /* Artículo */
   let voz = null;
+  // Texto de una sección: párrafos, subtítulos (### ), fórmulas (ƒ ) y listas (• )
+  function cuerpo(txt) {
+    return txt.split(/\n\n+/).map(b => {
+      if (b.startsWith('### ')) return `<h3>${esc(b.slice(4))}</h3>`;
+      if (b.startsWith('ƒ ')) return `<div class="formula" role="math" tabindex="0">${b.slice(2).split('\n').map(l => `<div>${esc(l.replace(/^ƒ /, ''))}</div>`).join('')}</div>`;
+      if (b.startsWith('• ')) return `<ul class="puntos">${b.split('\n').map(l => `<li>${esc(l.replace(/^• /, ''))}</li>`).join('')}</ul>`;
+      return `<p>${esc(b)}</p>`;
+    }).join('');
+  }
+  const palabras = a => [a.res, ...a.sec.map(s => s[0] + ' ' + s[1])].join(' ').split(/\s+/).filter(Boolean).length;
   function articulo(a) {
     const t = tema(a.cat), mismos = A.filter(x => x.cat === a.cat), i = mismos.indexOf(a);
     const ant = mismos[(i - 1 + mismos.length) % mismos.length], sig = mismos[(i + 1) % mismos.length];
@@ -111,12 +121,13 @@
     const esFav = favs.includes(a.id);
     vista.innerHTML = `<article style="--c:${t.c}">
       <div class="art-hero">${arte(a)}</div>
-      <header class="band art-tit"><div class="in"><a class="chip" href="#tema-${t.id}" style="background:#ffffff2e;text-decoration:none">${esc(t.n)}</a><h1>${esc(a.t)}</h1><p>${esc(a.res)}</p>
+      <header class="band art-tit"><div class="in"><a class="chip" href="#tema-${t.id}" style="background:#ffffff2e;text-decoration:none">${esc(t.n)}</a><h1>${esc(a.t)}</h1><p>${esc(a.res)}</p><p class="lectura">Lectura de unos ${Math.max(1, Math.round(palabras(a) / 200))} min</p>
         <div class="acciones">${puedeHablar ? `<button class="btn" id="oir" aria-pressed="false">${icono.oir}<span>Escuchar</span></button>` : ''}<button class="btn" id="fav" aria-pressed="${esFav}">${icono.fav}<span>${esFav ? 'En favoritos' : 'Guardar'}</span></button></div></div></header>
       <div class="band"><div class="in art">
         <div>
-          ${a.sec.map(s => `<section><h2>${esc(s[0])}</h2>${s[1].split(/\n\n+/).map(p => `<p>${esc(p)}</p>`).join('')}</section>`).join('')}
-          ${a.fu && a.fu.length ? `<section class="fuentes"><h2>Fuentes consultadas</h2><ul>${a.fu.map(f => `<li>${esc(f)}</li>`).join('')}</ul></section>` : ''}
+          ${a.sec.length >= 3 ? `<nav class="indice-art" aria-label="En este artículo"><h2>En este artículo</h2><ol>${a.sec.map((s, k) => `<li><button type="button" data-s="${k}">${esc(s[0])}</button></li>`).join('')}${a.fu && a.fu.length ? `<li><button type="button" data-s="fu">Fuentes consultadas</button></li>` : ''}</ol></nav>` : ''}
+          ${a.sec.map((s, k) => `<section id="s-${k}"><h2>${esc(s[0])}</h2>${cuerpo(s[1])}</section>`).join('')}
+          ${a.fu && a.fu.length ? `<section class="fuentes" id="s-fu"><h2>Fuentes consultadas</h2><ul>${a.fu.map(f => `<li>${esc(f)}</li>`).join('')}</ul></section>` : ''}
           ${a.ev && a.ev.length ? `<section><h2>Fechas clave</h2><ul class="eventos">${a.ev.map(e => `<li><b>${esc(anio(e[0]))}</b><span>${esc(e[1])}</span></li>`).join('')}</ul><p style="margin-top:8px"><a href="#linea-de-tiempo">Ver en la línea de tiempo</a></p></section>` : ''}
           ${a.q ? `<section class="prueba" id="prueba"><h2>Pon a prueba</h2><p class="q">${esc(a.q[0])}</p><div class="opciones">${opciones.map((o, k) => `<button data-ok="${o.ok ? 1 : 0}">${esc(o.o)}</button>`).join('')}</div><p class="resultado" aria-live="polite"></p></section>` : ''}
           <div class="vecinos"><a href="#${ant.id}">← ${esc(ant.t)}</a><a href="#${sig.id}">${esc(sig.t)} →</a></div><p class="otro-azar"><a class="btn" href="#azar" style="background:var(--c);color:#fff">Elegir otro tema al azar</a></p>
@@ -126,6 +137,8 @@
       ${rel.length ? `<section class="band" style="background:var(--panel)"><div class="in"><div class="titulo-sec"><h2>Artículos relacionados</h2></div><div class="tarjetas">${rel.map(tarjeta).join('').replace(/background:var\(--panel\)/g, '')}</div></div></section>` : ''}
     </article>`;
     vista.querySelectorAll('.art-tit .chip').forEach(c => c.style.color = '#fff');
+    const ind = vista.querySelector('.indice-art');
+    if (ind) ind.addEventListener('click', e => { const b = e.target.closest('button[data-s]'); if (!b) return; const d = document.getElementById('s-' + b.dataset.s); if (d) d.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'}); });
     const pr = document.getElementById('prueba');
     if (pr) pr.querySelector('.opciones').addEventListener('click', e => {
       const b = e.target.closest('button'); if (!b) return;
@@ -140,7 +153,7 @@
     if (ob) ob.onclick = () => {
       try {
         if (speechSynthesis.speaking) { speechSynthesis.cancel(); ob.setAttribute('aria-pressed', 'false'); ob.querySelector('span').textContent = 'Escuchar'; return; }
-        voz = new SpeechSynthesisUtterance([a.t, a.res, ...a.sec.map(s => s[0] + '. ' + s[1])].join('. '));
+        voz = new SpeechSynthesisUtterance([a.t, a.res, ...a.sec.map(s => s[0] + '. ' + s[1].replace(/^(### |ƒ |• )/gm, ''))].join('. '));
         voz.lang = 'es-ES';
         const v = speechSynthesis.getVoices().find(v => /^es/i.test(v.lang)); if (v) voz.voice = v;
         voz.onend = () => { ob.setAttribute('aria-pressed', 'false'); ob.querySelector('span').textContent = 'Escuchar'; };
