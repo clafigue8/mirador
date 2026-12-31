@@ -107,6 +107,7 @@ main{min-height:70vh;outline:none}
 .art section{margin-bottom:26px}
 .art section h2{font-size:clamp(26px,3vw,32px);margin-bottom:8px}
 .art section p{margin:0;max-width:68ch}
+.art section p+p{margin-top:.9em}
 .ficha{background:var(--panel);border-radius:16px;padding:18px;position:sticky;top:130px}
 .ficha h2{font-size:24px;margin-bottom:8px}
 .ficha dl{margin:0}
