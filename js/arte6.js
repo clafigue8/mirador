@@ -36,11 +36,10 @@
       for (let r = 0; r < 4; r++) for (let c = 0; c < 2; c++) p += `<path d="M${578 + c * 36} ${190 + r * 44}v20a8 8 0 0 1 16 0v-20z" fill="#4c201d"/>`;
       p += `<rect x="440" y="300" width="300" height="70" fill="#8e4a3c"/><rect x="452" y="312" width="22" height="58" fill="#4c201d"/><rect x="498" y="312" width="22" height="58" fill="#4c201d"/><rect x="680" y="312" width="22" height="58" fill="#4c201d"/>`;
       let w = '';
-      for (let i = 0; i < 18; i++) {
-        const a = Math.PI * (0.15 + i * 0.04), lado = i < 9 ? -1 : 1, k = i % 9, ang = Math.PI * (0.55 + k * 0.1);
-        const x = 300 + lado * Math.cos(ang - Math.PI / 2) * 120, y = 240 + Math.sin(ang - Math.PI / 2) * -120 * -1;
-        w += `<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="9" ry="22" fill="${i % 2 ? '#4f7a2c' : '#3f6a22'}" transform="rotate(${(lado * (k * 18 - 30)).toFixed(0)} ${x.toFixed(1)} ${y.toFixed(1)})"/>`;
-      }
+      for (let i = 0; i < 9; i++) [[100 + i * 17, 1], [80 - i * 17, -1]].forEach(([g, lado]) => {
+        const t = g * Math.PI / 180, x = 300 + Math.cos(t) * 112, y = 236 + Math.sin(t) * 112;
+        w += `<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="9" ry="22" fill="${i % 2 ? '#4f7a2c' : '#3f6a22'}" transform="rotate(${(g + (lado > 0 ? 60 : 120)).toFixed(0)} ${x.toFixed(1)} ${y.toFixed(1)})"/>`;
+      });
       p += w + `<text x="300" y="262" text-anchor="middle" font-family="DM Serif Display,Georgia,serif" font-size="64" fill="#5a1f2a">1927</text><path d="M276 352l24-14 24 14" stroke="#9c2f4b" stroke-width="5" fill="none"/>`;
       return p;
     }
