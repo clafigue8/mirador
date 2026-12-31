@@ -95,7 +95,8 @@ MIRADOR.agregar([
   "rel": [
    "probabilidad-y-bayes",
    "regresion-y-correlacion",
-   "muestreo-e-intervalos"
+   "muestreo-e-intervalos",
+   "aprendizaje-no-supervisado"
   ],
   "q": [
    "En los datos 8, 10, 10, 12, 13, 15, 18, 22 y 47, ¿qué medida cambia menos si se quita el 47?",
@@ -200,7 +201,8 @@ MIRADOR.agregar([
   "rel": [
    "estadistica-descriptiva",
    "distribuciones-de-probabilidad",
-   "pruebas-de-hipotesis"
+   "pruebas-de-hipotesis",
+   "modelos-de-lenguaje"
   ],
   "q": [
    "Una prueba detecta al 90 % de los enfermos y da falso positivo al 5 % de los sanos. Si la enfermedad afecta al 1 %, ¿qué parte de los positivos está enferma?",
@@ -638,7 +640,8 @@ MIRADOR.agregar([
   "rel": [
    "estadistica-descriptiva",
    "pruebas-de-hipotesis",
-   "distribuciones-de-probabilidad"
+   "distribuciones-de-probabilidad",
+   "aprendizaje-supervisado"
   ],
   "q": [
    "Un tratamiento es mejor que otro en pacientes leves y en graves, pero peor en el total. ¿Cómo se llama esto?",

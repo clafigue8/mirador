@@ -32,10 +32,11 @@
     },
     // Dos clases de puntos y una frontera curva
     'ia-clasificar': P => {
-      let p = rej(); const a = r(7);
-      p += `<path d="M120 60C300 140 360 260 700 330V450H120z" fill="${N}" opacity=".12"/><path d="M120 60C300 140 360 260 700 330" fill="none" stroke="${B}" stroke-width="3" stroke-dasharray="10 6"/>`;
-      for (let i = 0; i < 26; i++) { const x = 140 + a() * 520, y = 80 + a() * 250; const lado = y > 60 + (x - 120) * .42 ? 1 : 0; p += `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="9" fill="${lado ? N : V}" stroke="#1c1640" stroke-width="2"/>`; }
-      p += `<circle cx="420" cy="210" r="13" fill="none" stroke="${C}" stroke-width="4"/><circle cx="420" cy="210" r="4" fill="${C}"/>`;
+      let p = rej(); const a = r(7), L = x => 80 + (x - 120) * .43;
+      p += `<path d="M120 80L700 330V450H120z" fill="${N}" opacity=".12"/><path d="M120 80L700 330" fill="none" stroke="${B}" stroke-width="3" stroke-dasharray="10 6"/>`;
+      let n = 0;
+      while (n < 26) { const x = 140 + a() * 520, y = 70 + a() * 260, d = y - L(x); if (Math.abs(d) < 24) continue; n++; p += `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="9" fill="${d > 0 ? N : V}" stroke="#1c1640" stroke-width="2"/>`; }
+      p += `<circle cx="420" cy="${L(420).toFixed(0)}" r="13" fill="none" stroke="${C}" stroke-width="4"/><circle cx="420" cy="${L(420).toFixed(0)}" r="4" fill="${C}"/>`;
       return p;
     },
     // Tres grupos con sus centroides
@@ -60,10 +61,12 @@
     'ia-curvas': P => {
       let p = rej();
       p += `<path d="M110 80V330H700" fill="none" stroke="${B}" stroke-width="3"/>`;
-      let t = '', q = '';
-      for (let x = 0; x <= 1.001; x += .02) { const X = 120 + x * 570; t += (t ? 'L' : 'M') + X.toFixed(0) + ' ' + (310 - 200 * (1 - Math.exp(-4 * x))).toFixed(0); q += (q ? 'L' : 'M') + X.toFixed(0) + ' ' + (310 - 200 * (1 - Math.exp(-4 * x)) + 260 * x * x * x).toFixed(0); }
+      const tr = x => 110 + 200 * (1 - Math.exp(-4 * x)), te = x => tr(x) - 260 * x ** 3;
+      let t = '', q = '', xm = 0;
+      for (let x = 0; x <= 1.001; x += .02) { const X = 120 + x * 570; t += (t ? 'L' : 'M') + X.toFixed(0) + ' ' + tr(x).toFixed(0); q += (q ? 'L' : 'M') + X.toFixed(0) + ' ' + Math.max(70, te(x)).toFixed(0); if (te(x) > te(xm)) xm = x; }
       p += `<path d="${t}" fill="none" stroke="${V}" stroke-width="5"/><path d="${q}" fill="none" stroke="${N}" stroke-width="5"/>`;
-      p += `<path d="M390 90V330" stroke="${C}" stroke-width="3" stroke-dasharray="8 6"/><circle cx="390" cy="${(310 - 200 * (1 - Math.exp(-4 * .474)) + 260 * .474 ** 3).toFixed(0)}" r="10" fill="${C}"/>`;
+      const XM = 120 + xm * 570;
+      p += `<path d="M${XM.toFixed(0)} 90V330" stroke="${C}" stroke-width="3" stroke-dasharray="8 6"/><circle cx="${XM.toFixed(0)}" cy="${te(xm).toFixed(0)}" r="10" fill="${C}"/>`;
       return p;
     },
     // Fichas de palabras unidas por arcos de atención
