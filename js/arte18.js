@@ -22,7 +22,7 @@
       [70, 120, 170].forEach((r, i) => p += `<ellipse cx="560" cy="200" rx="${r}" ry="${r * .42}" fill="none" stroke="${P.luz}" stroke-width="2" opacity=".55"/><circle cx="${560 + r * Math.cos(i * 2)}" cy="${f(200 + r * .42 * Math.sin(i * 2))}" r="${8 - i}" fill="${P.sol}"/>`);
       p += `<circle cx="560" cy="200" r="20" fill="#f2c46b"/>`;
       // monocordio
-      p += `<rect x="60" y="300" width="380" height="34" rx="6" fill="#b98a3e"/>`;
+      p += `<rect x="60" y="272" width="380" height="30" rx="6" fill="#b98a3e"/><path d="M80 272V92" stroke="#e8c070" stroke-width="6"/>`;
       [[300, 1], [254, 2 / 3], [207, .5]].forEach(([y, k], i) => { const L = 340 * k; p += `<path d="M80 ${y - 40 - i * 34}H${f(80 + L)}" stroke="${P.sol}" stroke-width="3"/><path d="M${f(80 + L)} ${y - 48 - i * 34}v16" stroke="#e8c070" stroke-width="5"/>`; });
       // pentágono con estrella (cara del dodecaedro)
       let d = '', s = '';
@@ -44,13 +44,12 @@
     // Eratóstenes: dos obeliscos, rayos paralelos del Sol, uno sin sombra y otro con sombra
     'eratostenes-sombra': P => {
       let p = `<circle cx="400" cy="900" r="640" fill="${P.s2}" opacity=".6"/>`;
-      p += `<path d="M120 40l30 130M260 30l30 130M400 25l30 130M540 30l30 130M680 40l30 130" stroke="#f2c46b" stroke-width="3" opacity=".7"/>`;
+      p += `<path d="M200 10l52 225M360 10l40 175M470 10l58 250M620 10l40 175" stroke="#f2c46b" stroke-width="3" opacity=".7"/>`;
       p += `<circle cx="700" cy="40" r="26" fill="#f2c46b"/>`;
       // Siena (sin sombra) y Alejandría (con sombra)
       p += `<g transform="rotate(-14 260 268)"><rect x="252" y="190" width="16" height="78" fill="${P.sol}"/><path d="M252 190l8-16 8 16z" fill="${P.sol}"/></g>`;
-      p += `<g transform="rotate(14 540 268)"><rect x="532" y="190" width="16" height="78" fill="${P.sol}"/><path d="M532 190l8-16 8 16z" fill="${P.sol}"/><path d="M532 268l-34 -2l0 6z" fill="${P.g2}" opacity=".8"/></g>`;
+      p += `<g transform="rotate(14 540 268)"><rect x="532" y="190" width="16" height="78" fill="${P.sol}"/><path d="M532 190l8-16 8 16z" fill="${P.sol}"/><path d="M532 268L478 262L478 272Z" fill="${P.g2}" opacity=".9"/></g>`;
       p += `<path d="M260 268L400 900M540 268L400 900" stroke="${P.luz}" stroke-width="2" stroke-dasharray="8 7" opacity=".7"/>`;
-      p += `<path d="M384 420a60 60 0 0 1 32 0" fill="none" stroke="#e8c070" stroke-width="4"/>`;
       return p;
     },
     // Planeta con un termómetro que sube y una curva de concentración creciente
@@ -64,7 +63,7 @@
       for (let y = 100; y <= 300; y += 25) p += `<path d="M600 ${y}h14" stroke="${P.g}" stroke-width="3"/>`;
       // curva creciente (concentración) con dientes estacionales
       let d = '';
-      for (let x = 0; x <= 230; x += 4) { const y = 410 - (x / 230) ** 1.6 * 80 - 6 * Math.sin(x / 9); d += (d ? 'L' : 'M') + f(470 + x) + ' ' + f(y); }
+      for (let x = 0; x <= 230; x += 4) { const y = 420 - (x / 230) ** 1.6 * 110 - 5 * Math.sin(x / 9); d += (d ? 'L' : 'M') + f(640 + x * .6) + ' ' + f(y); }
       p += `<path d="${d}" fill="none" stroke="#d4482e" stroke-width="4"/>`;
       return p;
     }
