@@ -1,5 +1,5 @@
 /* Mirador · Lecturas: textos completos de dominio público.
-   Los poemas de Federico García Lorca (1898–1936) son de dominio público.
+   Los poemas de Federico García Lorca (1898–1936) y de Plácido (1809–1844) son de dominio público.
    La nota de edición, la selección y la presentación: © Claudia Isabel Figueroa. Todos los derechos reservados. */
 window.MIRADOR_LECTURAS = [
  {
@@ -4725,6 +4725,4206 @@ window.MIRADOR_LECTURAS = [
      ]
     ],
     "fecha": "1919"
+   }
+  ]
+ },
+ {
+  "id": "poesias-de-placido",
+  "t": "Poesías de Plácido",
+  "autor": "Plácido (Gabriel de la Concepción Valdés)",
+  "anio": 1856,
+  "art": "poesias-de-placido",
+  "autorArt": "placido",
+  "ded": "Selección de 79 poemas",
+  "pie": "París, Mme. C. Denné Schmitz / México, Mellado, 1856, y Barcelona, Maucci, hacia 1900",
+  "nota": [
+   "Los poemas 1 a 60 siguen el texto y el orden de las Poesías completas de Plácido publicadas en París y México en 1856 (Mme. C. Denné Schmitz y Mellado). Los poemas 61 a 79, quince sonetos y cuatro romances, proceden de la edición de la Casa Editorial Maucci, de Barcelona, hacia 1900, que Claudia Isabel Figueroa aportó para esta sección.",
+   "Ambas ediciones se leyeron en los escaneos de Internet Archive, cuyo texto automático tiene muchos errores. Cada poema se corrigió a mano contra la imagen y, cuando el poema está en las dos ediciones, se cotejaron entre sí. Donde difieren, se sigue la de 1856. Algunas diferencias notables: en «Las faltas», el segundo cuarteto de 1900 habla de «protección compasiva al indigente»; en «El canario», el pico es de marfil y no de coral; el soneto «Fatalidad» empieza en 1900 «Ciega deidad» y no «Negra deidad».",
+   "Se moderniza la ortografía (por ejemplo, «jente», «imájen», «esclamó» y la preposición «á» pasan a «gente», «imagen», «exclamó» y «a») y se restituyen tildes que la edición de 1856 omite. Se conservan las mayúsculas al principio de cada verso, como en las ediciones antiguas, y los títulos de los poemas. Las décimas sin título llevan como título su primer verso.",
+   "Quedan fuera de esta selección: la leyenda en verso «El hijo de maldición», las odas y sonetos de homenaje a Isabel II, a María Cristina y a otras autoridades, las epístolas, la mayoría de las fábulas y epigramas, y las notas de Sebastián Alfredo de Morales que acompañan los sonetos en la edición de hacia 1900. De esa edición tampoco se incorporó la parte posterior a los romances, cuyo escaneo es de muy mala calidad.",
+   "Plácido murió en 1844, así que sus poemas son de dominio público en todo el mundo. La selección, la nota de edición y la presentación son de Claudia Isabel Figueroa, con todos los derechos reservados."
+  ],
+  "poemas": [
+   {
+    "t": "A una ingrata",
+    "e": [
+     [
+      "Basta de amar: si un tiempo te quería,",
+      "Ya se acabó mi juvenil locura,",
+      "Porque es, Celia, tu cándida hermosura",
+      "Como la nieve, deslumbrante y fría."
+     ],
+     [
+      "No encuentro en ti la extrema simpatía",
+      "Que ansiosa mi alma contemplar procura,",
+      "Ni a la sombra de la noche oscura,",
+      "Ni a la espléndida faz del claro día."
+     ],
+     [
+      "Amor no quiero como tú me amas,",
+      "Sorda a mis ayes, insensible al ruego;",
+      "Quiero de mirtos adornar con ramas"
+     ],
+     [
+      "Un corazón que me idolatre ciego;",
+      "Quiero abrazar una mujer de llamas,",
+      "Quiero besar una mujer de fuego."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "A mi amada",
+    "e": [
+     [
+      "Mira, mi bien, cuán mustia y deshojada",
+      "Está con el calor aquella rosa",
+      "Que ayer brillante, fresca y olorosa,",
+      "Puse en tu blanca mano perfumada."
+     ],
+     [
+      "Dentro de poco tornaráse en nada:",
+      "No verás en el mundo alguna cosa",
+      "Que a mudanza feliz o dolorosa",
+      "No se encuentre sujeta u obligada."
+     ],
+     [
+      "Sigue a las tempestades la bonanza,",
+      "Sigue al gusto el tedio y la tristeza;",
+      "Perdóname, que tenga desconfianza,"
+     ],
+     [
+      "Y dude de tu amor y tu terneza,",
+      "Que habiendo en todo el mundo tal mudanza",
+      "¿Solo en tu corazón habrá firmeza?"
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "En la muerte de Jesucristo",
+    "e": [
+     [
+      "Torva nube que arroja escarcha fría,",
+      "Rayos aborta que al mortal espantan,",
+      "De las tumbas los muertos se levantan,",
+      "Tiembla la tierra y se oscurece el día."
+     ],
+     [
+      "Las crespas ondas de la mar sombría",
+      "Contra las duras rocas se quebrantan,",
+      "Ni el río corre, ni las aves cantan,",
+      "Ni el sol su luz al universo envía."
+     ],
+     [
+      "Cuando en el monte Gólgota sagrado",
+      "Dice el Dios-Hombre con dolor profundo:",
+      "«Cúmplase, Padre, en mí vuestro mandado:»"
+     ],
+     [
+      "Y a la rabia de un pueblo furibundo,",
+      "Inocente, sangriento y enclavado",
+      "Muere en la cruz el Salvador del mundo."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "Fatalidad",
+    "e": [
+     [
+      "Negra deidad que sin clemencia alguna",
+      "De espinas al nacer me circuiste,",
+      "Cual fuente clara cuya margen viste",
+      "Maguey silvestre y punzadora tuna;"
+     ],
+     [
+      "Entre el materno tálamo y la cuna",
+      "El férreo muro del honor pusiste;",
+      "Y acaso hasta las nubes me subiste,",
+      "Por verme descender desde la luna."
+     ],
+     [
+      "Sal de los antros del averno oscuros,",
+      "Sigue oprimiendo mi existir cuitado,",
+      "Que si sucumbo a tus decretos duros,"
+     ],
+     [
+      "Diré como el ejército cruzado",
+      "Exclamó al divisar los rojos muros",
+      "De la santa Salem... «¡Dios lo ha mandado!»"
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "La palma y la malva",
+    "e": [
+     [
+      "Una malva rastrera que medraba",
+      "En la cumbre de un monte gigantesco",
+      "Despreciando una palma que en el llano",
+      "Leda ostentaba sus racimos bellos:",
+      "De este modo decía: «¿Qué te sirve",
+      "Ser gala de los campos y ornamento,",
+      "Que sean tus ramos de esmeralda plumas,",
+      "Y arrebatar con majestuoso aspecto?",
+      "¿De qué sirve que al verte retratada",
+      "En el limpio cristal de un arroyuelo,",
+      "Parezca que una estrella te decora,",
+      "Y que sacuda tu corona el viento;",
+      "Cuando yo, de quien nadie mención hace,",
+      "Bajo mis plantas tu cabeza tengo?»",
+      "La palma entonces remeció sus hojas,",
+      "Como aquel que contesta sonriendo,",
+      "Y la dijo: «Que un rayo me aniquile",
+      "Si no es verdad que lástima te tengo.",
+      "¿Te tienes por más grande, miserable,",
+      "Solo porque has nacido en alto puesto?",
+      "El lugar donde te hallas colocada",
+      "Es el grande, tú no; desde el soberbio",
+      "Monte do estás, no midas hasta el soto,",
+      "Mira lo que hay de tu cabeza al suelo.",
+      "Aunque ese monte crezca hasta el Olimpo,",
+      "Serás malva, y no más con todo eso.",
+      "Desengáñate, chica, no seas loca,",
+      "Jamás es grande el que nació rastrero,",
+      "Y el que alimenta un corazón mezquino,",
+      "Es siempre bajo, aunque se suba al cielo.»",
+      "A tan fuerte sermón, la pobre malva",
+      "Que no esperaba tal razonamiento,",
+      "Calló corrida, entre bejucos varios",
+      "Sus desmayadas hojas escondiendo.",
+      "A la vez asomaba el sol radiante",
+      "Decorando de grana el firmamento,",
+      "Y el arroyo, las flores y las aves",
+      "Cantaron de la palma el vencimiento."
+     ]
+    ]
+   },
+   {
+    "t": "La muerte de Gesler",
+    "e": [
+     [
+      "Sobre un monte de nieve trasparente,",
+      "En el arco la diestra reclinada,",
+      "Por un disco de fuego coronada",
+      "Muestra Guillermo Tell la heroica frente."
+     ],
+     [
+      "Yace en la playa el déspota insolente,",
+      "Con férrea vira al corazón clavada,",
+      "Despidiendo al infierno acelerada",
+      "El alma negra en forma de serpiente."
+     ],
+     [
+      "El calor le abandona; sus sangrientos",
+      "Miembros lanza la tierra al Océano,",
+      "Tórnanle a echar las olas y los vientos;"
+     ],
+     [
+      "No encuentra humanidad el inhumano;",
+      "Y hasta los insensibles elementos",
+      "Lanzan de sí los restos del tirano."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "La flor de la caña",
+    "e": [
+     [
+      "Yo vi una veguera",
+      "Trigueña tostada,",
+      "Que el sol envidioso",
+      "De sus lindas gracias,",
+      "O quizá bajando",
+      "De su esfera sacra",
+      "Prendado de ella,",
+      "Le quemó la cara.",
+      "Y es tierna y modesta,",
+      "Como cuando saca",
+      "Sus primeros tilos",
+      "«La flor de la caña.»"
+     ],
+     [
+      "La ocasión primera",
+      "Que la vide, estaba",
+      "De blanco vestida,",
+      "Con cintas rosadas.",
+      "Llevaba una gorra",
+      "De brillante paja,",
+      "Que tejió ella misma",
+      "Con sus manos castas,",
+      "Y una hermosa pluma",
+      "Tendida canaria,",
+      "Que el viento mecía",
+      "«Como flor de caña.»"
+     ],
+     [
+      "Su acento divino,",
+      "Sus labios de grana,",
+      "Su cuerpo gracioso,",
+      "Ligera su planta:",
+      "Y las rubias hebras",
+      "Que a la merced vagan",
+      "Del céfiro, brillan",
+      "De perlas ornadas,",
+      "Como con las gotas",
+      "Que destila el alba,",
+      "Candorosa ríe",
+      "«La flor de la caña.»"
+     ],
+     [
+      "El domingo antes",
+      "De Semana Santa,",
+      "Al salir de misa",
+      "Le entregué una carta,",
+      "Y en ella unos versos",
+      "Donde la juraba,",
+      "Mientras existiera",
+      "Sin doblez amarla.",
+      "Temblando tomóla",
+      "De pudor velada,",
+      "Como con la niebla",
+      "«La flor de la caña.»"
+     ],
+     [
+      "Hálléla en el baile",
+      "La noche de Pascua,",
+      "Púsose encendida,",
+      "Descogió su manta,",
+      "Y sacó del seno",
+      "Confusa y turbada,",
+      "Una petaquilla",
+      "De colores varias.",
+      "Diómela al descuido,",
+      "Y al examinarla",
+      "He visto que es hecha",
+      "«Con flores de caña.»"
+     ],
+     [
+      "En ella hay un rizo",
+      "Que no lo trocara",
+      "Por todos los tronos",
+      "Que en el mundo haya;",
+      "Un tabaco puro",
+      "De Manicaragua,",
+      "Con una sortija",
+      "Que ajusta la capa,",
+      "Y en lugar de tripa,",
+      "Le encontré una carta,",
+      "Para mí más bella",
+      "«Que la flor de caña.»"
+     ],
+     [
+      "No hay ficción en ella,",
+      "Sino estas palabras:",
+      "«Yo te quiero tanto",
+      "Como tú me amas.»",
+      "En una reliquia",
+      "De raso te blanca,",
+      "Al cuello conmigo",
+      "La traigo colgada;",
+      "Y su tacto quema",
+      "Como el sol que abrasa",
+      "En julio y agosto",
+      "«La flor de la caña.»"
+     ],
+     [
+      "Ya no me es posible",
+      "Dormir sin besarla,",
+      "Y mientras que viva",
+      "No pienso dejarla.",
+      "Veguera preciosa",
+      "De la tez tostada,",
+      "Ten piedad del triste",
+      "Que tanto te ama;",
+      "Mira que no puedo",
+      "Vivir de esperanzas,",
+      "Sufriendo vaivenes",
+      "«Como flor de caña.»"
+     ],
+     [
+      "Juro que en mi pecho",
+      "Con toda eficacia,",
+      "Guardaré el secreto",
+      "De nuestras dos almas;",
+      "No diré a ninguno",
+      "Que es tu nombre Idalia,",
+      "Y si me preguntan",
+      "Los que saber ansían",
+      "Quién es mi veguera,",
+      "Diré que te llamas",
+      "Por dulce y honesta",
+      "«La flor de la caña.»"
+     ]
+    ]
+   },
+   {
+    "t": "A mi amigo Doris",
+    "e": [
+     [
+      "Ya ves, Doris, los hados tan contrarios,",
+      "No minorar intentes mis martirios",
+      "Al suave aroma de fragantes lirios,",
+      "Ni al grato son de alondras y canarios."
+     ],
+     [
+      "Píntame oscuros bosques solitarios,",
+      "Lóbregas tumbas, funerales cirios,",
+      "Adaptables más bien a mis delirios",
+      "Que aves y flores de colores varios:"
+     ],
+     [
+      "Pues de amor anudaste el lazo fuerte",
+      "Ciñendo a Felá con el mirto de oro",
+      "En el próspero tiempo de mi suerte,"
+     ],
+     [
+      "Vierte, amigo, también doliente lloro,",
+      "Y hondos lamentos sobre el polvo inerte",
+      "De una mujer que aun en la tumba adoro."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "La sombra de Mina delante de Bilbao",
+    "e": [
+     [
+      "Mientras la fiera horda de canallas,",
+      "Con algarada súbita fulmina",
+      "A la invencible gente bilbaina",
+      "Lluvia horrenda de bombas y metrallas,"
+     ],
+     [
+      "Partió de sus numánticas murallas",
+      "La heroica sombra del invicto Mina,",
+      "Pura cual rayo de la luz divina,",
+      "Tremenda como el Dios de las batallas."
+     ],
+     [
+      "«Añada en mi sepulcro el vate ibero",
+      "Un triunfo más a mi brillante historia,»",
+      "Dijo la sombra del audaz guerrero:"
+     ],
+     [
+      "Y fijando el laurel de la victoria",
+      "En las sienes del ínclito Espartero",
+      "Voló serena al templo de la gloria."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "La luna de enero",
+    "e": [
+     [
+      "Resuene el pandero,",
+      "Al monte, a la loma,",
+      "Vegueros, que asoma",
+      "«La luna de enero.»",
+      "No la estéis buscando",
+      "Sobre el firmamento,",
+      "Que viene cual viento",
+      "Las flores hollando.",
+      "¡Si al ver el salero",
+      "De mi guajirilla",
+      "Y el rostro hechicero,",
+      "Parece que brilla",
+      "«La luna de enero»!"
+     ],
+     [
+      "Ábrense las flores",
+      "Aromas vertiendo",
+      "¡Qué hermosa es riendo!",
+      "Miradla, cantores;",
+      "Y los ruiseñores",
+      "Con trino parlero,",
+      "La cercan volando,",
+      "Como saludando",
+      "«La luna de enero.»"
+     ],
+     [
+      "¿La veis entre galas",
+      "Como aves sencillas",
+      "Sobre sus rodillas",
+      "Sacuden las alas?",
+      "Cantando el jilguero",
+      "Junto a su hermosura",
+      "Dice el lisonjero:",
+      "«No luce tan pura",
+      "La luna de enero.»"
+     ],
+     [
+      "El céfiro blando",
+      "Y amorcitos bellos,",
+      "Rizan sus cabellos",
+      "Las hebras soltando:",
+      "Y con grato esmero",
+      "Salpican su sayo,",
+      "Porque es mi lucero",
+      "La rosa de mayo,",
+      "«La luna de enero.»"
+     ]
+    ],
+    "sub": "Letrilla"
+   },
+   {
+    "t": "A Amira",
+    "e": [
+     [
+      "¿Por qué ya no me es dado",
+      "Amar como solía",
+      "En los primeros años",
+      "De mi agitada vida?"
+     ],
+     [
+      "¿Será que ya en mi pecho",
+      "No hay delicadas fibras,",
+      "Que sientan los efectos",
+      "De una pasión divina?"
+     ],
+     [
+      "¿Será que ya en mis venas",
+      "La sangre corre fría,",
+      "Y del sagrado fuego",
+      "La llama esté extinguida?"
+     ],
+     [
+      "No, vive Dios, mi pecho",
+      "Como un volcán se agita;",
+      "Mi sangre es un torrente",
+      "De lavas encendidas."
+     ],
+     [
+      "Cuando contemplo el rostro",
+      "De una gallarda ninfa,",
+      "Mi eternidad es ella,",
+      "Y el mundo se me olvida."
+     ],
+     [
+      "Entonces como un ángel",
+      "De la región Empírea,",
+      "Preséntamela siempre",
+      "Mi ardiente fantasía:"
+     ],
+     [
+      "Mas a tocar llegando",
+      "La realidad divina,",
+      "Encuentro un ser humano,",
+      "Que la ilusión me quita."
+     ],
+     [
+      "Tras este desengaño",
+      "Su nombre me fastidia",
+      "Y mi ficción detesto;",
+      "He aquí la causa, Amira,"
+     ],
+     [
+      "Porque ya no me es dado",
+      "Amar como solía",
+      "En los primeros años",
+      "De mi agitada vida."
+     ]
+    ]
+   },
+   {
+    "t": "El cántaro de Juana",
+    "e": [
+     [
+      "Tantas veces le prestó",
+      "Juana el cántaro a Vicente,",
+      "Y él tantas veces sacó",
+      "Agua con él de la fuente,",
+      "Hasta que se lo quebró."
+     ],
+     [
+      "No pudiendo otro traer,",
+      "Quedó Vicente confuso,",
+      "Y Juana, astuta mujer,",
+      "Hizo cola y lo compuso",
+      "Como Dios le dio a entender."
+     ],
+     [
+      "Luego prestóselo a Uberto,",
+      "El cual se lo trajo roto",
+      "(Por donde ya estaba abierto)",
+      "Y Juana armó un alboroto",
+      "Como si la hubiesen muerto."
+     ],
+     [
+      "El simple Uberto creyó",
+      "Ser suya a fe la avería,",
+      "Por lo que palabra dio",
+      "De abonarlo al otro día,",
+      "Y exactamente cumplió."
+     ],
+     [
+      "En cántaros y en amores",
+      "No se gana para sustos,",
+      "Pues como dicen autores",
+      "Acontece que los justos",
+      "Paguen por los pecadores."
+     ]
+    ]
+   },
+   {
+    "t": "Despedida",
+    "e": [
+     [
+      "Adiós, Selmira amada,",
+      "Mi dulce y cara amiga,",
+      "Pura, cándida y bella",
+      "Cual de un arroyo la serena linfa,",
+      "Adiós, que triste dejo",
+      "La tierra peregrina",
+      "Donde están mis amores,",
+      "Las amistades, la existencia misma.",
+      "Parto, sin saber dónde",
+      "El hado me destina,",
+      "Mas nunca de mi mente",
+      "Se apartará tu imagen, prenda mía.",
+      "Cual tórtola medrosa",
+      "En noche oscura y fría,",
+      "Del arcabuz al eco",
+      "El árbol deja dó su amante habita,",
+      "Y luego que la aurora",
+      "Los cielos ilumina,",
+      "Torna al nido gozosa",
+      "Y arrullando salúdala festiva;",
+      "Así yo arrebatado",
+      "De la desgracia impía,",
+      "Voy a vagar incierto",
+      "Mientras pase la noche de mis cuitas.",
+      "Y cuando la fortuna",
+      "Más plácida me ría,",
+      "Vendré para ser tuyo",
+      "Hasta el último instante de mi vida.",
+      "Mi corazón te queda",
+      "Y hasta ese feliz día",
+      "En que a vernos volvamos",
+      "No me olvides; adiós... adiós Selmira."
+     ]
+    ],
+    "sub": "Romance"
+   },
+   {
+    "t": "La flor de la cera",
+    "e": [
+     [
+      "Una mañana de abril",
+      "Antes que el alba serena",
+      "Ornara el cielo de nácar",
+      "Y los pensiles de perlas,",
+      "Paseaba yo divertido",
+      "Del San Juan por la ribera,",
+      "En un jardín que a su orilla",
+      "Preciosas plantas ostenta:",
+      "Con un cestillo de mimbres",
+      "Y unas tijerillas nuevas,",
+      "Estaba una joven linda",
+      "Cortando flores de cera.",
+      "Ocultéme entre unas ramas",
+      "De jazmín y madreselva,",
+      "Que abrazan a un rojo Adonis",
+      "Formando bóveda espesa.",
+      "Era su frente brillante",
+      "Como del amor la estrella,",
+      "Sus ojos vivos y hermosos,",
+      "Negras y largas sus trenzas,",
+      "De marfil su dentadura,",
+      "Su boca purpúrea y bella",
+      "Y su cutis fresco y blanco",
+      "Como la flor de la cera.",
+      "Llevaba una manta azul",
+      "Bordada de blanca seda,",
+      "Cadena y manillas de oro",
+      "Y aretes de finas piedras,",
+      "Hablando consigo misma",
+      "De que la oyesen ajena,",
+      "Tomando la más lozana",
+      "Dijo la simple doncella:",
+      "«Dice bien Delio que eres",
+      "De los jardines la reina:",
+      "¡Si yo fuese tan hermosa",
+      "Como el panal de la cera!»",
+      "De su voz el eco suave",
+      "Me hizo conocer a Lesbia,",
+      "Con la cual bailé mil veces",
+      "De Pueblo-Nuevo en las fiestas,",
+      "Y de Delio bajo el nombre",
+      "Le hice amorosas protestas.",
+      "¡Con que aquí mi Lesbia mora,",
+      "Y de su Delio se acuerda!",
+      "¿Podré dudar que me ama",
+      "Esta inocente belleza,",
+      "Tan sencilla, alegre y pura",
+      "Como la flor de la cera?",
+      "Escogió después algunas,",
+      "Sentóse sobre la yerba,",
+      "Formó una hermosa guirnalda",
+      "Y se coronó con ella.",
+      "Fuese a orillas de un estanque",
+      "De agua clara, limpia y tersa;",
+      "Vióse el rostro en el cristal,",
+      "Y exclamó de gozo llena:",
+      "«Ya estará Delio en el puente,",
+      "Y cuando pasar me vea,",
+      "Dirá que soy tan preciosa",
+      "Como la flor de la cera.»"
+     ]
+    ],
+    "sub": "Romance"
+   },
+   {
+    "t": "Decepción",
+    "e": [
+     [
+      "A querer con delirio una enemiga",
+      "Me condujo fatídica mi estrella,",
+      "Y el esquivo desden que encontré en ella",
+      "Acrisolaba mi mortal fatiga."
+     ],
+     [
+      "¡Inhumana! la dije: ¿no te obliga",
+      "La llama de mi amor? Pues si eres bella",
+      "Indícame por Dios cuál es aquella",
+      "Senda que quieres que en amarte siga."
+     ],
+     [
+      "Así la dije; y ella desdeñosa",
+      "Volviendo el rostro en ademan severo",
+      "(Esquivez natural de toda hermosa),"
+     ],
+     [
+      "Me dijo: no te canses, majadero:",
+      "¿Quieres verme contigo cariñosa?",
+      "«Regálame un quitrín, dame dinero.»"
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "A mi amigo, en la muerte de Felá",
+    "e": [
+     [
+      "Ven, Elino, a llorar: ya murió Felá:",
+      "Ya acabó para siempre mi ventura,",
+      "Y yo espiro de pena y de amargura",
+      "Si tu fina amistad no me consuela."
+     ],
+     [
+      "¡Ay! cómo el tiempo de la dicha vuela;",
+      "Rayo parece que el pesar augura,",
+      "Hollando al paso de su planta dura",
+      "Cuanto se guarda con mayor cautela."
+     ],
+     [
+      "Yo no puedo vivir sin ser amado,",
+      "Ni espero más amar, ni ser querido;",
+      "Moriré triste de dolor postrado;"
+     ],
+     [
+      "Pero antes quiero por tu fe traído",
+      "Un fúnebre ciprés dejar plantado",
+      "«Sobre la tumba de mi bien perdido.»"
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "En los días de Felá, después de su muerte",
+    "e": [
+     [
+      "Brilla la aurora, dulce Felá mía,",
+      "Y no me halla en tu natal cantando",
+      "Al grato son de tiplecillo blando,",
+      "Como en un tiempo «cuando Dios quería.»"
+     ],
+     [
+      "Sobre los bordes de la losa fría,",
+      "Coronado de adelfas, suspirando,",
+      "Hállame triste y pálido, anhelando",
+      "De mi vida infeliz el postrer día."
+     ],
+     [
+      "Tú, cariñosa y pura, me ofreciste",
+      "A despecho del hado y cruda suerte,",
+      "Amarme hasta morir... ¡Ay! lo cumpliste;"
+     ],
+     [
+      "Y yo imitando tu constancia fuerte,",
+      "Si es demencia adorar lo que no existe,",
+      "«Juro amar tu memoria hasta la muerte.»"
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "A D. Eduardo Torres, en el aria de Asur",
+    "e": [
+     [
+      "Eres el mismo Asur, cuando se lanza",
+      "Donde las manos que terror te imprimen",
+      "Del regio esposo envenenado, gimen",
+      "Deseosos de sangre y de matanza."
+     ],
+     [
+      "Espectro horrible tu cabello afianza,",
+      "Y en confuso tropel tu pecho oprimen,",
+      "La desesperación, la rabia, el crimen,",
+      "Los celos, la ambición y la venganza."
+     ],
+     [
+      "Tu mirar imponente y gesto adusto",
+      "Deja al espectador suspenso, helado",
+      "De admiración, de pena, espanto y susto;"
+     ],
+     [
+      "Aclamándote el pueblo entusiasmado,",
+      "Al concederte inmarcesible palma,",
+      "Rival de Prieto, imitador de Talma."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "Al aniversario de la muerte de Napoleón",
+    "e": [
+     [
+      "El águila caudal dejando el Sena",
+      "Bate sus alas al rayar el día,",
+      "Y de los aires la región vacía",
+      "Mide veloz con majestad serena:"
+     ],
+     [
+      "Baja y tiende la garra en Santa-Elena",
+      "Con que la Europa un tiempo estremecía,",
+      "Pugnando por alzar la losa fría",
+      "Que yerto cubre al vencedor de Jena."
+     ],
+     [
+      "Suspende al fin el mármol atrevida",
+      "Mirando absorta con turbada frente",
+      "¡Tanta grandeza en polvo convertida!"
+     ],
+     [
+      "Y aunque el estrago de sus triunfos siente,",
+      "De Bonaparte el nombre al sol levanta,",
+      "Su muerte llora, y sus victorias canta."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "Letrilla: «Como los ojos de mi morena»",
+    "e": [
+     [
+      "La luz del alba",
+      "A cuyos brillos",
+      "Loan trinando",
+      "Los pajarillos;",
+      "No es tan hermosa,",
+      "Ni tan serena,",
+      "«Como los ojos",
+      "De mi morena.»"
+     ],
+     [
+      "La aurora pura",
+      "Que en el oriente",
+      "Flores y perlas",
+      "Muestra en su frente,",
+      "Esparce rosas;",
+      "Mas no enajena",
+      "«Como los ojos",
+      "De mi morena.»"
+     ],
+     [
+      "No luce Apolo",
+      "En su brillante",
+      "Fúlgido carro",
+      "De oro y diamante:",
+      "Ni con sus rayos",
+      "El mundo llena,",
+      "«Como los ojos",
+      "De mi morena.»"
+     ],
+     [
+      "A ella no igualan",
+      "Alba ni aurora,",
+      "Ni Apolo mira",
+      "Cuanto atesora:",
+      "Y si hay quien vierta",
+      "Luz tan amena",
+      "«Como los ojos",
+      "De mi morena»..."
+     ]
+    ],
+    "sub": "Letrilla"
+   },
+   {
+    "t": "A Nicolás Ayala, en la muerte de Felá",
+    "e": [
+     [
+      "Brilla el sol en oriente, reina el día,",
+      "Marchando llega al fin de su carrera,",
+      "Húndese en occidente, y la ancha esfera",
+      "Cubre la noche con tiniebla fría:"
+     ],
+     [
+      "Sigue al invierno rica de alegría",
+      "La risueña y felice primavera,",
+      "Y estío aguarda que el otoño muera",
+      "Para extender su dura monarquía."
+     ],
+     [
+      "Todo tiene su fin; la risa, el llanto,",
+      "Y el placer, Nicolás; pero mi suerte,",
+      "Mi crecido dolor y mi quebranto,"
+     ],
+     [
+      "Mi terrible aflicción y pena fuerte",
+      "Por el perdido bien que adoré tanto,",
+      "Solo puede aliviarse con la muerte."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "A D. Antonio Hermosilla",
+    "e": [
+     [
+      "Ayes de pena la vivaz Talía,",
+      "Velado el rostro en funerario manto,",
+      "Daba a los aires con fatal quebranto",
+      "De Talma y Máiquez en la tumba fría."
+     ],
+     [
+      "«¡Quién honrará mi templo!» repetía",
+      "La triste ninfa con doliente canto,",
+      "Y regaba las flores con el llanto,",
+      "Y los bosques su acento estremecía."
+     ],
+     [
+      "Un genio entonces del Olimpo alado",
+      "Bajó, trayendo dulce y complaciente",
+      "Áurea diadema de laurel sagrado."
+     ],
+     [
+      "«El que ciña este emblema refulgente...»",
+      "Dijo, y cruzó por la cubana Antilla",
+      "Y coronó la frente de Hermosilla."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "A las señoras Pantanelli y Rossi",
+    "e": [
+     [
+      "«¿Qué deidades, qué acento melodioso",
+      "Alumnas de la sacra Mnemosina,",
+      "Suspenden mi corriente cristalina",
+      "Y al orbe suena de mi cauce undoso?"
+     ],
+     [
+      "Ya dulce, ya apacible, ya impetuoso",
+      "Es vuestro canto; y a su acción divina,",
+      "El Etna esencias de azahar fulmina,",
+      "Para su marcha el Niágara espumoso.»"
+     ],
+     [
+      "Dijo el sereno Yumurí; las flores",
+      "Perfumaron de aromas sus riberas,",
+      "Vuelan a coronaros los amores"
+     ],
+     [
+      "Seguidos de sus ninfas hechiceras:",
+      "Y llevó vuestros nombres la memoria",
+      "Al olímpico templo de la Gloria."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "Consejos a Fabio",
+    "e": [
+     [
+      "Quéjaste, Fabio, de la cruel Belinda:",
+      "Idolatrar sintiendo a quien te enoja,",
+      "Y de consejos darte en breve hoja",
+      "No será bien que mi amistad prescinda."
+     ],
+     [
+      "Tu amor, ni inciensos ni holocaustos rinda",
+      "A la que todo en el olvido arroja:",
+      "La que siembra desden, desprecios coja,",
+      "Tósigos beba, quien venenos brinda;"
+     ],
+     [
+      "Sé con la amante fiel, blando, apacible;",
+      "Mas no te venza el lloro de la ingrata,",
+      "Ni te aflija el pesar de la insensible:"
+     ],
+     [
+      "Y maltratando a quien tu fe maltrata,",
+      "Cumple del Talión la ley terrible",
+      "«Que a hierro muera quien a hierro mata.»"
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "Muerte de César",
+    "e": [
+     [
+      "«En cadenas mis palmas se han trocado,",
+      "En pesares mis dichas y en afrenta,",
+      "Y nadie osado restaurarme intenta",
+      "De Emilio y Numa el esplendor pasado.»"
+     ],
+     [
+      "Así exclamaba Roma, cuando armado",
+      "Ante el monstruo feroz que la atormenta,",
+      "El vencedor del Ponto se presenta",
+      "Con torvo ceño y ademan airado."
+     ],
+     [
+      "«Depón ¡oh patria! el ominoso luto,",
+      "Un hijo tienes que el acero vibre;",
+      "Hoy muere César o perece Bruto:"
+     ],
+     [
+      "Mientras exista yo, tú serás libre.»",
+      "Dijo, y alzando la potente mano,",
+      "Descargó el golpe y espiró el tirano."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "A un amigo, en la muerte de su niña",
+    "e": [
+     [
+      "Cual fresca rosa que embalsama el viento",
+      "Al plácido lucir de la alborada,",
+      "Y hállala el sol marchita y deshojada",
+      "Al fiero soplo de Aquilón violento:"
+     ],
+     [
+      "Así tu niña, de beldad portento,",
+      "Al duro golpe de la Parca airada,",
+      "Cayó en el fondo de la tumba helada,",
+      "Y te llenó de luto y sentimiento."
+     ],
+     [
+      "Pero baste de llanto y de amargura,",
+      "Consuele su inocencia tu memoria;",
+      "Para el justo en la tierra no hay ventura:"
+     ],
+     [
+      "Ella esquivando la mundana escoria",
+      "Mora en el cielo, y como el alba pura",
+      "Te aguarda en los umbrales de la Gloria."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "La rosa inglesa",
+    "e": [
+     [
+      "Hay una especie de rosa",
+      "Que acá llamamos inglesa,",
+      "Tan fértil, que todo el año",
+      "Está de verdor cubierta.",
+      "Infinidad de botones",
+      "En cada renuevo echa;",
+      "Pero no llegan a flores,",
+      "Porque en botones se quedan.",
+      "Cierto señor que tenía",
+      "Una, mirándose en ella,",
+      "Estaba desconsolado",
+      "Por no ver ninguna abierta.",
+      "Contaba a sus conocidos",
+      "Este caso con tristeza,",
+      "Oyólo un guajiro un día,",
+      "Y díjole: «¡qué simpleza!",
+      "Tómese un cuero y con él",
+      "Dele una pasada buena",
+      "Hasta quitarle las hojas,",
+      "Y verá flores abiertas.»",
+      "Hízolo el dueño y de entonces",
+      "Aparece tan risueña,",
+      "Que no hay en todo el contorno",
+      "Quien tenga rosas más bellas.",
+      "Personas hay en el mundo",
+      "Que solo a palos son buenas,",
+      "Como el rosal antedicho;",
+      "¡Pero Dios nos libre de ellas!"
+     ]
+    ],
+    "sub": "Fábula"
+   },
+   {
+    "t": "Décima: «Persigue el gato al ratón»",
+    "e": [
+     [
+      "Persigue el gato al ratón",
+      "No por servir a su dueño,",
+      "Mas por natural empeño",
+      "De maligna oposición.",
+      "¡Cuántos hay que tales son",
+      "Viéndose en alta privanza,",
+      "Pues con rastrera asechanza",
+      "Y depravada malicia,",
+      "Fingen amar la justicia",
+      "Por ejercer la venganza!"
+     ]
+    ],
+    "sub": "Décima"
+   },
+   {
+    "t": "Décima: «Quiere cierto caballero»",
+    "e": [
+     [
+      "Quiere cierto caballero",
+      "Ver lozano su jardín",
+      "Sin dar jamás un florín",
+      "Ni pagar al jardinero.",
+      "¿Se dirá que engañar quiero",
+      "Con ejemplos mal urdidos?",
+      "Pues yo conozco maridos",
+      "Como el dueño de estas flores,",
+      "De la honra celadores,",
+      "Del gasto desentendidos."
+     ]
+    ],
+    "sub": "Décima"
+   },
+   {
+    "t": "La ausencia",
+    "e": [
+     [
+      "Como vuela arrollando entre las flores",
+      "La solitaria tórtola afligida,",
+      "Desoyendo a los dulces ruiseñores",
+      "Que al sol entonan cánticos de vida:",
+      "Y solo busca al bien de sus amores",
+      "Llorando por las selvas escondida,",
+      "Lejos yo así de la que fino adoro,",
+      "Las amarguras de la ausencia lloro."
+     ],
+     [
+      "Cual cándida azucena separada",
+      "Del verde tallo que a brillar la incita,",
+      "Sin fuerza y sin fragancia deshojada,",
+      "Triste, deshecha, pálida y marchita,",
+      "Sobre la seca yerba abandonada",
+      "Llora el destino que su bien le quita,",
+      "Así yo que merced del cielo imploro,",
+      "Las amarguras de la ausencia lloro."
+     ],
+     [
+      "Como aparece en el rosado oriente",
+      "Velado el rostro de purpúreo manto",
+      "La blanca aurora que a Favonio siente",
+      "De ella apartado, y en fatal quebranto",
+      "De perlas orna el campo floreciente",
+      "Con las líquidas gotas de su llanto,",
+      "Así yo entre los velos del decoro,",
+      "Las amarguras de la ausencia lloro."
+     ],
+     [
+      "Oye, imán de mi amor: oye mi acento,",
+      "Ven, presto, ven si quieres que yo exista;",
+      "Mira que soy sin vida y sin aliento",
+      "Tórtola amante lejos de tu vista,",
+      "Blanca azucena que destroza el viento,",
+      "Y nueva aurora que su bien conquista,",
+      "Pues como estrella en el celeste coro",
+      "Las amarguras de la ausencia lloro."
+     ]
+    ]
+   },
+   {
+    "t": "En la muerte de la señorita doña Juana Ruiz de la Plaza",
+    "e": [
+     [
+      "I",
+      "¿Es el mundo un jardín de alegres flores,",
+      "En que vuelan los justos como amores",
+      "Para sus bellos cálices libar?",
+      "¿Será nuestro existir dulce beleño?",
+      "¿De fantasmas y sombras será sueño?",
+      "¿Será tal vez de lágrimas un mar,",
+      "En que surca la nave de la vida,",
+      "Temiendo por borrascas combatida",
+      "Al puerto de las tumbas arribar?"
+     ],
+     [
+      "II",
+      "La tumba es el puerto, la nave es la vida,",
+      "Que al templo nos lleva de la eternidad.",
+      "¡Ay de la que llega con presta corrida",
+      "Cual ésta! ¡infelice!... mortales mirad.",
+      "En fúnebre lecho de llanto y tristura",
+      "Como en seco polvo marchito alelí,",
+      "Mirad sin aliento la virgen más pura",
+      "De cuantas ha visto brillar Yumurí."
+     ],
+     [
+      "III",
+      "Al verla se desconsuelan",
+      "Los que adoran su virtud,",
+      "Aun sus gracias se revelan,",
+      "Y castos amores vuelan",
+      "En torno de su ataúd.",
+      "Llora el bardo, y tristemente",
+      "Cántico de muerte entona.",
+      "Cándida palma fulgente",
+      "Orna su mano, y su frente",
+      "Ciñe divinal corona."
+     ],
+     [
+      "IV",
+      "Duerme en la tumba,",
+      "Duerme feliz,",
+      "Virgen sagrada",
+      "Del Yumurí.",
+      "Desde la gloria",
+      "Que habitas, sí,",
+      "Baja tu frente",
+      "De albo jazmín,",
+      "Y tu mirada",
+      "De serafín,",
+      "Más que el sol clara",
+      "Sobre el cénit,",
+      "Fíjala, bella,",
+      "Fíjala en mí;",
+      "En este amigo",
+      "Triste, infeliz,",
+      "Que fiel derrama",
+      "Lágrimas mil,",
+      "Y sin consuelo",
+      "Llora por ti.",
+      "Cual puro lirio",
+      "Nacer te vi,",
+      "Y cual temprana",
+      "Rosa, morir.",
+      "¡Ay! para siempre",
+      "Ya te perdí;",
+      "Mas no te inquietes",
+      "Por mi sentir.",
+      "Duerme en la tumba,",
+      "Duerme feliz,",
+      "Virgen sagrada",
+      "Del Yumurí."
+     ],
+     [
+      "V",
+      "Y en tanto que cubre la fúnebre losa",
+      "Tan tierna belleza, tan rara virtud,",
+      "Escucha, doncella, mi voz querellosa,",
+      "Y el eco que vierte mi triste laúd."
+     ],
+     [
+      "VI",
+      "Y sonríe a la voz de un amigo,",
+      "Que quisiérate al mundo tornar,",
+      "O bajar al sepulcro contigo,",
+      "O contigo en la gloria morar."
+     ]
+    ]
+   },
+   {
+    "t": "Al Yumurí",
+    "e": [
+     [
+      "I",
+      "Manso arroyuelo que un día",
+      "De Sur a Norte corrieras,",
+      "Antes que te diese el paso",
+      "Esa montaña soberbia",
+      "Que hoy lleva tu mismo nombre,",
+      "Merced a un temblor de tierra:",
+      "De entonces acá variaste,",
+      "Y en vez de campiña amena,",
+      "Poblada de gayas flores",
+      "Y verdes enredaderas,",
+      "Cambiaste por cieno inmundo",
+      "Tu fina y brillante arena:",
+      "Hoy llevas cardos por lirios,",
+      "Y manglares por palmeras.",
+      "Tú, semejante a los hombres,",
+      "Ambiciosos de grandezas,",
+      "Cuanto más tu cauce ensanchas,",
+      "Tienes la tumba más cerca."
+     ],
+     [
+      "II",
+      "¿Quién sabe si antes que ese monte altivo",
+      "Senda te abriese al borrascoso mar,",
+      "Ya tú minabas su cimiento vivo",
+      "Para más breve sepultura hallar?"
+     ],
+     [
+      "¡Así los seres que Jehová prepara",
+      "Como revelación de su existir,",
+      "Derriban la virtud que les ampara",
+      "Y anhelando gozar, van a morir!"
+     ],
+     [
+      "¡Quién sabe si en tu fondo cenagoso",
+      "Algún tesoro oculto se hallará,",
+      "O en subterráneo oscuro, misterioso,",
+      "De Hatuey entero el esqueleto está!"
+     ],
+     [
+      "¡Quizá en él mismo se hallará clavada",
+      "Morisca lanza que Almanzor blandió,",
+      "Y en «Santa Fe» delante de Granada",
+      "Familias mil en la orfandad sumió!..."
+     ],
+     [
+      "Y esa, que vio turbantes con rubíes,",
+      "Y gallardos pendones ondear,",
+      "Y sobre capellares carmesíes",
+      "Cifras de oro de Ofir reverberar,"
+     ],
+     [
+      "Esa que en los torneos y saraos",
+      "Lucir apuestos caballeros vio,",
+      "Y vio de Palos al partir las naos",
+      "Llorar el pueblo que Colón dejó:"
+     ],
+     [
+      "¡Hoy despreciada, ignota, envilecida",
+      "Acertarála tal vez solo a tocar",
+      "Piedra por las crecientes impelida,",
+      "O el remo de una lancha en bajamar!"
+     ],
+     [
+      "III",
+      "¿Dónde fueron, río manso,",
+      "Aquellas góndolas listas,",
+      "Con sus caprichosas velas",
+      "De verde guano tejidas?",
+      "¿Dónde aquellas banderolas",
+      "De nítido algodón, fijas",
+      "Sobre derechos bambúes",
+      "Con rojos soles de bija?",
+      "¿Dónde aquellas prestas balsas",
+      "Fingiendo flotantes islas",
+      "Con sus guirnaldas de hojas",
+      "Por gallardetes de cintas?",
+      "¿Dónde los hombres tostados,",
+      "Cuyas zumbadoras viras",
+      "Alcanzaban en las nubes",
+      "Las garzas que el aire hendían?",
+      "¿Y dónde, por fin, aquellas",
+      "Modestas vírgenes indias,",
+      "Sutiles como tus olas,",
+      "Y puras como ellas mismas;",
+      "Que en la noche con antorchas",
+      "De sasafrás encendidas,",
+      "Formando un bosque de fuego",
+      "Te iluminaban festivas?",
+      "¡Aún me parece escuchar",
+      "Sus selváticas cantigas,",
+      "Y que redobla sus ecos",
+      "La inmensa gruta vecina!...",
+      "Aún las contempla mi mente",
+      "Al soplo de blanda brisa,",
+      "Que sus cimeras de plumas",
+      "Y sus cendales agita.",
+      "Sus negras madejas veo",
+      "Por la áurea espalda tendidas,",
+      "Sus ledas frentes, sus ojos",
+      "Centellantes de alegría.",
+      "¿Qué fue de esa pompa agreste?",
+      "¿De esa perdurable vida?",
+      "¿De esos amores sin celos?",
+      "¿De esos goces sin malicia?",
+      "¡Todo se acabó!... ¡Desierto,",
+      "Solitario al mar caminas,",
+      "Al triste son de las ranas",
+      "Que nacen en tus orillas!...",
+      "Eres recuerdo profundo,",
+      "Como osamenta marina",
+      "Hallada por un viajero",
+      "En los desiertos de Libia.",
+      "Cuando la noche te cubre",
+      "De opacas sombras ceñida,",
+      "Te es dado ver solamente",
+      "En tu ribera sombría",
+      "Algún amante que espera,",
+      "Algún vate que medita,",
+      "O desventurados siervos",
+      "Que sus tormentos disipan."
+     ],
+     [
+      "IV",
+      "Perdiste tus festines y tus flores,",
+      "Tersura, arenas, palmas y nación;",
+      "Eres como un poeta sin amores,",
+      "Como la ancianidad sin sucesión."
+     ],
+     [
+      "V",
+      "¡Quién sabe si en algún coco",
+      "De magnitud prodigiosa,",
+      "Con jeroglíficos signos",
+      "Estará escrita una historia;",
+      "Y al encontrarlo en tu margen",
+      "Tosco pescador lo arroja",
+      "Por parecerle las cifras",
+      "Arañazos de la concha!",
+      "¡Quién sabe si un joven indio",
+      "Del conticinio en la hora",
+      "Te atravesó recitando",
+      "Amantes y dulces trovas,",
+      "Y al cabo de cuatro siglos",
+      "Aún viene a llorar su sombra",
+      "Sobre ti, que eres la tumba",
+      "De sus hijos y su esposa!...",
+      "Hoy tienes vírgenes bellas,",
+      "Mas aristócratas todas,",
+      "Que a par que se llaman tuyas,",
+      "Miran con desdén tus olas.",
+      "Ni a tus orillas se acercan",
+      "Porque rehúsan o ignoran",
+      "Los inocentes placeres",
+      "Que en tu soledad se gozan.",
+      "¡Tanto es verdad que los pueblos",
+      "Henchidos de fausto y gloria",
+      "Pierden en puras delicias",
+      "Cuanto aventajan en pompa!"
+     ],
+     [
+      "VI",
+      "Adiós, callado y memorable río,",
+      "Cual mística sirena entra en el mar,",
+      "Recitando el humilde canto mío,",
+      "De tus ondas al dulce murmurar."
+     ],
+     [
+      "El almo Dios consérvelas serenas,",
+      "Y de los siglos vuélvate hasta el fin",
+      "Tus góndolas, tus palmas, tus arenas,",
+      "Y tus conchas de nácar y carmín."
+     ]
+    ],
+    "sub": "Dedicado a D. Ignacio Valdés Machuca"
+   },
+   {
+    "t": "Cora",
+    "e": [
+     [
+      "Hondos suspiros lanzando",
+      "Del Sol las sacerdotisas,",
+      "Fijos los ojos en tierra",
+      "Con tardo paso caminan.",
+      "Cien guerreros las rodean,",
+      "Que al son de roncas bocinas,",
+      "Cantando marchan, armados",
+      "De mazas, arcos y picas.",
+      "¿Cuál es criminal entre ellas?",
+      "¿De cuál yerro la castigan?",
+      "¿Por qué no va como debe",
+      "Junto al soberano Inca?",
+      "¡Ay! que son sus tristes padres",
+      "Los dos ancianos que miras,",
+      "Quienes tragará la hoguera",
+      "Por la vestal fugitiva.",
+      "¿Veis con palmas de alcanfor",
+      "Sus canas frentes ceñidas,",
+      "Y los codos que a la espalda",
+      "Atados sangre destilan?",
+      "¿Veis en el centro de aquella",
+      "Arboleda semicírcula,",
+      "De plátanos y bambúes",
+      "Que el viento apenas agita,",
+      "La fosa profunda y cóncava",
+      "Sedienta de humanas víctimas,",
+      "Al éter lanzando rápidas",
+      "Centellas súbitas ígneas?",
+      "Pues allí van inocentes",
+      "Por Cora a perder la vida,",
+      "Por Cora, que tanto amaron,",
+      "Y que adoran todavía.",
+      "Ya llegan, ya les desnudan",
+      "Las blancas túnicas limpias;",
+      "Ya los cánticos de muerte",
+      "Suenan, y eterna partida.",
+      "Hablar el anciano quiere:",
+      "«Habla», le contesta el Inca,",
+      "Y acude a enjugar el llanto",
+      "Que corre por sus mejillas.",
+      "Cruza en el pecho los brazos,",
+      "La vista en el cielo fija,",
+      "El corazón en la gloria,",
+      "Y en tierra las dos rodillas.",
+      "«¡Manco omnipotente (exclama),",
+      "Sagrado Dios de las Indias!",
+      "Nuestras almas con placer",
+      "Ante ti se sacrifican;",
+      "Empero, permite, ¡oh Sol!,",
+      "Que humildemente te pida",
+      "Una merced que hacer puedes",
+      "Por tu potencia infinita:",
+      "Y es, que cual tú quede claro",
+      "El honor de mi familia,",
+      "El lustre de tus altares,",
+      "Y la virtud de mi hija.",
+      "Mi hija Cora es inocente,",
+      "El corazón me lo dicta,",
+      "Que no es malo nunca quien",
+      "Con buen ejemplo se cría.»",
+      "Ha dicho, y con firme planta,",
+      "Lleno el rostro de alegría,",
+      "Abraza a su esposa y vuela",
+      "Hacia la funesta pira.",
+      "¿Por dónde, ignota fantasma,",
+      "Fue tu invisible venida?",
+      "¿De dó sacaste ese manto",
+      "Bordado de plata fina",
+      "Que te cubre, y esa espada",
+      "Nunca de estos pueblos vista,",
+      "Relevado el guardamonte",
+      "Con las armas de Castilla?",
+      "¿Por qué entre los dos y el fuego",
+      "Defiendes el paso, a guisa",
+      "De una sombra que separa",
+      "La eternidad de la vida?",
+      "«¡Teneos!...», dice, y el manto",
+      "Cae, retrocede el Inca,",
+      "Y absorto y convulso exclama:",
+      "«¡Cora!... ¡Alonso de Molina!...»",
+      "«¡Cora!... ¡Alonso!...», el campo suena,",
+      "Y amante, padres e hija",
+      "Abrazáronse, y «¡Perdón!...»",
+      "El pueblo y guerreros gritan.",
+      "Postróse Alonso a los pies",
+      "Del gran príncipe Ataliba,",
+      "Y alcanzó de su bondad",
+      "Abolir la ley inicua,",
+      "Por la que, a la menor falta",
+      "Que en el templo cometían,",
+      "Eran aquellas vestales",
+      "Llevadas a quemar vivas.",
+      "Así de amor fueles dado",
+      "Gozar la inefable dicha,",
+      "Pasando a esposas y madres",
+      "Del Sol las sacerdotisas."
+     ]
+    ]
+   },
+   {
+    "t": "A la señora Teresina Rossi",
+    "e": [
+     [
+      "¿Cuál, célica alba Rosa,",
+      "Cuál de los dos apurará el postrero",
+      "En pugna deliciosa",
+      "Los armónicos ecos de su arte?",
+      "¿Quién de los dos se cansará el primero?",
+      "¿Tú de extasiarme, o yo de celebrarte?"
+     ],
+     [
+      "El que infelice con las penas luche,",
+      "A oírte vuele con ligeras plantas;",
+      "Nadie puede penar donde tú cantas,",
+      "Nadie puede morir mientras te escuche."
+     ],
+     [
+      "Tu acento al de los ángeles igualo,",
+      "Que grato al alma dulcemente toca,",
+      "Porque el poder de tu divina boca",
+      "Es del cielo, es de Dios, nada hace malo."
+     ],
+     [
+      "¡Ay! cuando dices a tu caro Enrique:",
+      "«No admito excusa», de placer me inflamo;",
+      "Que antes ya en tu locura manifiesta",
+      "Le cantaste en el bosque, y por respuesta",
+      "Repitieron los bosques «yo te amo»."
+     ],
+     [
+      "Niña, si el brazo alguna vez levanta",
+      "La Parca aleve, al descargar la herida",
+      "Muéstrale, en vez de intimidarte, erguida",
+      "Tu divina garganta,",
+      "Y si no quieres que te hiera, canta."
+     ]
+    ],
+    "sub": "En la ópera «La loca por amor»"
+   },
+   {
+    "t": "Las flores del sepulcro",
+    "e": [
+     [
+      "I",
+      "Ven, clavel amarillo de los muertos,",
+      "Ven a ceñir mi funeral laúd,",
+      "Para cantar a los despojos yertos",
+      "De amistad, de inocencia y de virtud."
+     ],
+     [
+      "No ya mis ecos plácidos, ¡oh brisa!,",
+      "Del San Juan por las ondas regarás:",
+      "Puede tal vez bañar fugaz sonrisa",
+      "Mi rostro, sí; mi corazón, jamás."
+     ],
+     [
+      "II",
+      "¡Jamás! ¿Para qué buscar",
+      "Distracción en el placer?",
+      "¿Para nuevamente amar?",
+      "¿Para tornar a perder?",
+      "¿Para volver a llorar?"
+     ],
+     [
+      "Será mi festín mayor",
+      "Un campo de soledad,",
+      "Un recuerdo de dolor,",
+      "Un suspiro de amistad",
+      "Y una lágrima de amor."
+     ],
+     [
+      "Si hay un divino placer",
+      "Que del penar nos escuda",
+      "Con infalible poder",
+      "Sobre la tierra, es sin duda",
+      "La amistad de una mujer."
+     ],
+     [
+      "Este afecto puro y fiel",
+      "Coloca el cielo entre dos,",
+      "Y hay con exacto nivel",
+      "Tanto espacio de él a Dios",
+      "Como desde el hombre a él."
+     ],
+     [
+      "III",
+      "¡Cuál me burlaste, oh amistad querida!",
+      "Pues logro apenas tu candor gustar,",
+      "Vaste a la gloria, y déjasme en la vida",
+      "La triste herencia de un sin fin llorar."
+     ],
+     [
+      "IV",
+      "¡Llorar!... ¡siempre llorar!... ¿Que a eterno llanto",
+      "Habré nacido condenado yo?",
+      "¿Cual humo, el tiempo del gozoso encanto",
+      "Ya para mí voló?"
+     ],
+     [
+      "¿Será mi pecho de escarpado risco?",
+      "¿Nunca expirar de pena lograré?",
+      "¿Tengo yo corazón de basilisco",
+      "Que mata cuanto ve?"
+     ],
+     [
+      "Probé un amor; del alma por fortuna",
+      "Partió presta a los campos del Edén:",
+      "Brindo amistad de corazón a una,",
+      "Y en la flor muere de su edad también."
+     ],
+     [
+      "Ya ¿qué es el mundo para mí? Un vacío",
+      "Sin terso azul, sin astro brillador;",
+      "Páramo yermo en la mitad de estío,",
+      "Sin verde planta, ni aromosa flor."
+     ],
+     [
+      "Perdí mi amor, y en la amistad consuelo",
+      "Solo hallar pudo tan fatal dolor;",
+      "Pierdo amistad, y en este triste suelo",
+      "¿Qué es un mortal sin amistad ni amor?"
+     ],
+     [
+      "De dos vivientes que el Eterno inspira",
+      "A volar juntos de la dicha en pos,",
+      "El que primero por su bien expira",
+      "Es el más venturoso de los dos."
+     ],
+     [
+      "Aquel, en cambio de su estrella dura,",
+      "Mirando muere lo que siempre amó;",
+      "Aquel tendrá quien en la noche oscura",
+      "Llore en su losa; pero el otro, no."
+     ],
+     [
+      "Ya para siempre al cielo en raudo giro",
+      "Voló la amiga que aprecié mejor.",
+      "¿Quién a mi muerte exhalará un suspiro?",
+      "¡Nadie en mi tumba soltará una flor!"
+     ],
+     [
+      "V",
+      "Tengo presente, amiga encantadora,",
+      "La vez postrera que el «adiós» te di,",
+      "Grabado en mi alma cual si fuese ahora...",
+      "¡Qué adiós!... Jamás se apartará de mí."
+     ],
+     [
+      "Era noche; tu albergue esclarecía",
+      "Débil fulgor de lumbre artificial:",
+      "Cual suele iluminar gruta sombría",
+      "Pálida luz de antorcha funeral."
+     ],
+     [
+      "Gruesa lluvia la atmósfera lanzaba,",
+      "Sentíase el Austro con furor mugir,",
+      "Y aun tu tétrica vista me anunciaba",
+      "Siniestro augurio al tiempo de partir."
+     ],
+     [
+      "«Adiós...» «Adiós...», dijimos, y corriendo",
+      "En alas de la horrenda tempestad,",
+      "Cruzó el eco los aires, repitiendo",
+      "«¡Adiós!... ¡Adiós!...», hasta la eternidad."
+     ],
+     [
+      "Trance es amargo cuando a mundo ignoto",
+      "Aquel que amamos para siempre va;",
+      "Quédanos un consuelo harto remoto,",
+      "Y es... ¡la esperanza de encontrarle allá!"
+     ],
+     [
+      "VI",
+      "¡Allá!... Por fuerza: inspiración divina",
+      "Con eco mudo al corazón me advierte",
+      "Que mi alma es como Dios, eterna y fuerte,",
+      "Que a su morada celestial camina,",
+      "Y que mi cuerpo es solo peregrina",
+      "Arca de barro que se da a la muerte",
+      "En retributo a la lealtad notoria",
+      "Con que, abriéndonos paso por la tumba,",
+      "Nos presenta la senda de la gloria.",
+      "¡Ay de vosotros, míseros impíos,",
+      "Si de vuestros placeres la esperanza",
+      "Es tan pobre y mezquina, que no alcanza",
+      "Nada al través de los sepulcros fríos!",
+      "¡Religión de mis padres sacrosanta!",
+      "Yo te bendigo cada vez que a Oriente",
+      "El luminar inmenso se levanta,",
+      "Y siempre que se oculta en Occidente",
+      "Mi humilde voz tu omnipotencia canta.",
+      "¿Y cómo no cantar? Por ti en el cielo",
+      "Espero ver tan pura como el alba",
+      "La clara luz que me brilló en el suelo.",
+      "Por ti confío, Religión sagrada,",
+      "Verla bajar en grupo de querubes",
+      "De cándidos jazmines coronada,",
+      "Alzarme leda entre brillantes nubes",
+      "Del alto Empíreo a la eternal morada,",
+      "Rauda salvar las diamantinas puertas",
+      "De par en par a la virtud abiertas,",
+      "Y postrada ante el sol de la justicia,",
+      "Cuya bondad propicia",
+      "Nunca el oído al inocente cierra,",
+      "Grata exclamar uniéndose conmigo:",
+      "«He aquí, Rey de Israel, mi único amigo,",
+      "El solo ser que me sintió en la tierra,",
+      "El que me idolatró sin el quebranto",
+      "De profanos amores,",
+      "El que a mi ocaso alzó fúnebre canto,",
+      "Mi oscura tumba eternizó con llanto,",
+      "Y mi sepulcro matizó con flores.",
+      "Dignaos, Señor, por vuestro trono inmenso",
+      "Concedernos el don que os demandamos:",
+      "Que os alabemos juntos, y ofrezcamos",
+      "A vuestra augusta Majestad incienso.»",
+      "Tal paréceme oírla. El Infinito,",
+      "Grato, concede a sus plegarias puras;",
+      "Ella, lanzando penetrante grito,",
+      "Dice por celebrar nuestras venturas:",
+      "«Gloria al Rey de Israel en las alturas.»",
+      "Y contestan los ángeles: «¡Victoria!",
+      "Vuestra suma bondad males destierra,",
+      "Por eso están los cielos y la tierra",
+      "Rebosando, Señor, en vuestra gloria.»"
+     ],
+     [
+      "VII",
+      "Pero en tanto que ese día",
+      "Se acerca de mi ventura,",
+      "Que duermo en la huesa fría",
+      "Amaneciendo a su pura",
+      "Lumbre de paz y alegría,"
+     ],
+     [
+      "Deja que en flores, ¡oh amiga!,",
+      "Tu triste tumba decore,",
+      "Porque quien verla consiga",
+      "Tu temprana muerte llore",
+      "Y mi inspiración bendiga."
+     ],
+     [
+      "No temas que al fin estén",
+      "En ningún tiempo marchitas;",
+      "Prodújolas el Edén,",
+      "Y si tú en el cielo habitas,",
+      "De allá son ellas también."
+     ],
+     [
+      "Del jardín divino son,",
+      "Sitio encantador y ameno,",
+      "Donde no hay murmuración,",
+      "Ni ven ojos de veneno,",
+      "Ni hablan lenguas de escorpión."
+     ],
+     [
+      "Entre cielo y tierra un día",
+      "Jehová un ángel colocó:",
+      "De allí jamás se desvía,",
+      "Nunca el tiempo le tocó.",
+      "Llámase la Poesía."
+     ],
+     [
+      "De un vate a los cantos bellos",
+      "Los siglos no le hacen mal,",
+      "Porque son de Dios destellos,",
+      "Y el tiempo cruza por ellos",
+      "Como el sol por un cristal."
+     ],
+     [
+      "VIII",
+      "Padrones gloriosos de eternas verdades,",
+      "De Hermón, ¡oh colina!, puertas de Salén,",
+      "Del Líbano bosques, cipreses de Cades,",
+      "Pozo del desierto, gruta de Belén:"
+     ],
+     [
+      "Haced que con flores de grata verdura",
+      "La «estrecha morada» cubrir pueda yo,",
+      "Do yace marchita la rosa más pura",
+      "De cuantas ha visto nacer Jericó."
+     ],
+     [
+      "Muertos, si en la noche sentís un poeta",
+      "Que vaga en las tumbas, atentos oíd;",
+      "Veréisle los salmos cantar del Profeta,",
+      "Y el arpa sus manos pulsar de David;"
+     ],
+     [
+      "Su frente las palmas ceñir de Idumea,",
+      "Girar en su torno Saúl y Abrahán;",
+      "Laureles en Cuba plantar de Judea,",
+      "Y el agua en sus ojos correr del Jordán."
+     ],
+     [
+      "Veneranda tierra, sepultura santa",
+      "Que estás a la diestra del limpio San Juan,",
+      "Por cuyo occidente su testa levanta",
+      "De cañas vestida la cumbre del Pan:"
+     ],
+     [
+      "No altere tu calma mi triste querella,",
+      "Mis ayes no agiten tu eterna quietud,",
+      "Tus sacras reliquias no oprima mi huella,",
+      "Ni sones profanos te dé mi laúd."
+     ],
+     [
+      "No quiero, sepulcro, que estés solitario;",
+      "Deja que en ti plante mi fiel corazón",
+      "Los nardos y lirios del santo Calvario,",
+      "La oliva sagrada del monte Sion."
+     ],
+     [
+      "Este árbol frondoso, precoz y sombrío,",
+      "Por mí te defienda del aire boreal,",
+      "Y su almo ramaje te pare en estío",
+      "Los rayos ardientes del sol tropical."
+     ],
+     [
+      "Cubiertas las formas de místico velo,",
+      "Con voces más dulces que un bardo de Erin,",
+      "En urna de nácar me trajo del cielo",
+      "Divinas simientes veloz querubín."
+     ],
+     [
+      "«Si quieres al mundo legar mi memoria,",
+      "Con estéril llanto no me cubras, no;",
+      "Adorna mi tumba con flores de gloria»,",
+      "Dijo, y al Empíreo volando tornó."
+     ],
+     [
+      "Y es ella, ¡oh sepulcro!; sus voces sencillas",
+      "Me ordenan hacerte funéreo jardín;",
+      "Iréte sembrando celestes semillas;",
+      "De aquí, de mi pecho, saldrá la del fin."
+     ],
+     [
+      "Aquestas primeras que vierto preciosas",
+      "Son tristes jacintos de negro color,",
+      "Albas siemprevivas y nítidas rosas,",
+      "Emblemas de luto, firmeza y candor."
+     ],
+     [
+      "Nevados jazmines del santo Carmelo,",
+      "Imágenes puras del bien que perdí,",
+      "Cubridla. ¡Quién sabe si este mismo suelo",
+      "Será en breve lecho mortal para mí!"
+     ],
+     [
+      "¡Quién sabe si antes que venga la aurora",
+      "A lloveros perlas, frescor y salud,",
+      "Darán las campanas mi póstuma hora,",
+      "Y ni habrá quien cargue mi pobre ataúd!"
+     ],
+     [
+      "IX",
+      "Pero vosotras, ¡oh flores!,",
+      "Cuando me veáis llegar",
+      "Revuelto en sábana inmunda",
+      "Como muerto de hospital,",
+      "Perfumaréis el cadáver",
+      "De este que os supo sembrar,",
+      "De este que os ha dado vida",
+      "Donde murió su amistad;",
+      "Y con el fresco rocío",
+      "Que el alba serena os da,",
+      "Al sacudiros la brisa",
+      "Bañaréis ledas mi faz;",
+      "No permitáis que en mi tumba",
+      "Llegue un profano a pisar,",
+      "Porque de este corazón",
+      "Un árbol veréis brotar",
+      "Con tronco celeste y hojas",
+      "De color de verde mar;",
+      "Seis flores dará por año",
+      "Moradas, y en cada cual",
+      "De los siguientes un verso",
+      "Con letras de oro dirá:",
+      "«Aquí, vecino a su amiga,",
+      "Descansa Plácido en paz;",
+      "Tres cosas (después de Dios)",
+      "Mentó al punto de expirar:",
+      "La memoria de su Felá,",
+      "Merced y la eternidad.»"
+     ]
+    ],
+    "sub": "A la sentida y prematura muerte de mi más cara amiga María de las Mercedes Sucarraz"
+   },
+   {
+    "t": "El canario",
+    "e": [
+     [
+      "El éter surca, pajarillo raro,",
+      "Y de Selmira ante la faz desciende,",
+      "Mientras por cielo, tierra y mar se extiende",
+      "La eterna lumbre del inmenso faro."
+     ],
+     [
+      "Dile que en su natal, al mundo caro,",
+      "Mi fe su llama sacrosanta enciende",
+      "Entre cáliz de nácar, que suspende",
+      "Corintio pedestal de mármol paro."
+     ],
+     [
+      "Cubre aquel seno con tus alas de oro",
+      "Donde oculto el amor placer respira;",
+      "Abre tu pico de coral sonoro;"
+     ],
+     [
+      "Cuéntale el gozo que su edad me inspira",
+      "Y entrega para siempre a la que adoro",
+      "Mi corazón, mis versos y mi lira."
+     ]
+    ],
+    "sub": "En los días de Selmira"
+   },
+   {
+    "t": "A mi amada, en su día",
+    "e": [
+     [
+      "Adorada y hermosa prenda mía,",
+      "Fin de mis penas, dueño a quien amantes",
+      "Holocaustos ofrezco por instantes,",
+      "¿Qué sacrificio haré por ti en tu día?"
+     ],
+     [
+      "Como estilo de toda poesía,",
+      "Pudiera coronarte de diamantes",
+      "Y ofrecerte zafiros y brillantes,",
+      "Y en copas de oro el néctar de ambrosía;"
+     ],
+     [
+      "Pero no quiero hallarme confundido",
+      "Entre la multitud que con orgullo",
+      "Brindaron todo lo que no han cumplido,"
+     ],
+     [
+      "Porque nunca ofrecieron nada suyo:",
+      "Y tan solo consagro a ti rendido",
+      "«Mi corazón, que siempre será tuyo»."
+     ]
+    ]
+   },
+   {
+    "t": "Átala",
+    "e": [
+     [
+      "I",
+      "Cese el sol de brillar, cese el prado",
+      "De volar cefirillos ligeros,",
+      "Y la luna y fulgentes luceros",
+      "No más vuelvan su luz a esparcir.",
+      "Ronco silbo de Bóreas airado",
+      "Suene en vez de trinar los jilgueros,",
+      "Y en lugar de sus cantos parleros",
+      "Fieros monstruos se sientan rugir."
+     ],
+     [
+      "II",
+      "Pues ha muerto mi Átala, ¿qué importa",
+      "Que los astros despidan fulgores,",
+      "Y se sequen las plantas y flores,",
+      "O el mar quiera la tierra invadir?",
+      "Mal los llantos mi pecho soporta:",
+      "Gocé un tiempo... ¡infelices amores!",
+      "Y hoy desdichas, tormentos, rigores...",
+      "«Sin mi Átala no puedo vivir.»"
+     ],
+     [
+      "III",
+      "Nunca, ¡oh Dios!, de mi alma se aparta",
+      "La dichosa y fatal noche fuerte",
+      "Que mis lazos cortó, ¡ingrata suerte!,",
+      "Causa eterna de eterno gemir.",
+      "¿Por qué tanta, ¡ay de mí!, pena harta",
+      "Le costara mi mísera suerte?",
+      "Pues según el dolor me lo advierte,",
+      "«Sin mi Átala no puedo vivir»."
+     ],
+     [
+      "IV",
+      "Fue la hija de Lope mi cielo,",
+      "Cara amiga, dulcísima hermana,",
+      "Bella flor que una sola mañana",
+      "Vio la aurora nacer y morir.",
+      "Nada, nada me ofrece consuelo.",
+      "En la tarde, en la noche tirana",
+      "Crece más mi desdicha inhumana:",
+      "«Sin mi Átala no puedo vivir.»"
+     ],
+     [
+      "V",
+      "Simagán, más quisiera haber muerto",
+      "En el fuego voraz devorado,",
+      "Que no ser por Átala librado",
+      "Para tantos tormentos sufrir:",
+      "Pero ya que en mitad del desierto",
+      "Lloro un bien que perdí no gozado,",
+      "Mi momento postrero es llegado:",
+      "«Sin mi Átala no puedo vivir.»"
+     ],
+     [
+      "VI",
+      "Adiós, padre, mi cuerpo te queda,",
+      "Haz que siga de Átala el sendero,",
+      "Y este breve epitafio ligero",
+      "Manda sobre mi tumba inscribir:",
+      "«Dios a Chactas descanso conceda,",
+      "Aquí yace un amor verdadero,",
+      "Murió Átala, su hechizo primero,",
+      "Y él sin ella no pudo vivir.»"
+     ]
+    ],
+    "sub": "Canción"
+   },
+   {
+    "t": "El eco de la gruta",
+    "e": [
+     [
+      "«¡Hijo de Hatuey, salud!», dijeron ledas",
+      "Las altas cumbres y areniscas playas",
+      "Que ornan los campos de la virgen Cuba,",
+      "Cuando el bajel ligero divisaran,",
+      "Conductor de su bardo, el dulce Heredia,",
+      "A quien cubriera de laurel la Fama.",
+      "Las bellas sienes de jazmín ceñidas",
+      "Sus ninfas muestran y azucenas blancas,",
+      "Y al son del plectro que los vates pulsan,",
+      "En sacros himnos sus loores cantan.",
+      "No de otra suerte de Fingal las hijas",
+      "De Morven por las selvas solitarias",
+      "Cánticos gratos de placer vertían,",
+      "Y al palacio de Selma se acercaban",
+      "A victorear la deseada vuelta",
+      "«De Osián famoso por la voz y el arpa».",
+      "Yo, el más humilde y débil de los hijos",
+      "Que del índico mar la reina halaga,",
+      "En tu prez canto de lisonja ajeno;",
+      "Y cual la gota líquida que el alba",
+      "Destila sobre el cáliz de una rosa,",
+      "Así mi voz será, pura y sin mancha.",
+      "Admite, pues, de quien tu ingenio admira,",
+      "El Eco de la gruta, que en las aguas",
+      "Del sesgo Yumurí cantan nereidas",
+      "De aguinaldos y güines coronadas,",
+      "Y en la serena noche lo repiten",
+      "«La voz de sus arroyos y sus palmas»."
+     ]
+    ],
+    "sub": "Dedicatoria a José María Heredia"
+   },
+   {
+    "t": "A los ojos de mi amada",
+    "e": [
+     [
+      "Como en mitad de noche pavorosa",
+      "Que no alcanza la vista estrella alguna,",
+      "Por entre turbias nubes, majestuosa",
+      "Serena asoma la brillante luna,",
+      "Y aclarando su luz la selva hojosa",
+      "Ofrece al hombre célica fortuna,",
+      "Tal lucen en mi alma acongojada",
+      "«Los negros ojos de mi prenda amada»."
+     ],
+     [
+      "Como la aurora de frescor vestida,",
+      "Perlas regando en el pensil de Flora,",
+      "Con alba frente de jazmín ceñida",
+      "Los verdes campos apacibles dora,",
+      "Y las aves con música lucida",
+      "Saludan a su cándida señora,",
+      "Así mi voz celebra entusiasmada",
+      "«Los negros ojos de mi prenda amada»."
+     ],
+     [
+      "Como a principios del diciembre helado",
+      "Luce en el prado solitaria rosa,",
+      "Siendo envidia del bosque deshojado,",
+      "Empírea gala de la amante diosa,",
+      "Y en su cáliz Favonio enamorado",
+      "Plácido besa y cantando posa,",
+      "Así tienen mi alma electrizada",
+      "«Los negros ojos de mi prenda amada»."
+     ],
+     [
+      "Cual descubre en sus alas negra pluma",
+      "La blanca garza al suspender el vuelo,",
+      "Y finge alzada con belleza suma",
+      "Sutil lunar en la mitad del cielo,",
+      "O de un arroyo en la nevada espuma",
+      "Pinta una mancha si se abate al suelo,",
+      "Tal brillan en su frente delicada",
+      "«Los negros ojos de mi prenda amada»."
+     ],
+     [
+      "Como aspira balsámico tesoro",
+      "De flor en flor la mariposa linda,",
+      "Que sobre rasgos de zafir y oro,",
+      "Púrpura y plata a los claveles brinda,",
+      "Y entre azucenas para más decoro",
+      "No halla color que su hermosura rinda,",
+      "Así admiran las bellas, y me agrada,",
+      "«Los negros ojos de mi prenda amada»."
+     ],
+     [
+      "Ellos son mi placer, ellos mi gloria,",
+      "Mi único bien, mi Dios, mi luz, mi guía;",
+      "Si risueños me miran, ¡qué victoria!;",
+      "Si me ven con desdén, ¡desgracia impía!",
+      "Ellos solos ocupan mi memoria,",
+      "Pues lucen para germen de alegría,",
+      "Como azabache en concha nacarada,",
+      "«Los negros ojos de mi prenda amada»."
+     ]
+    ]
+   },
+   {
+    "t": "A mi cumpleaños",
+    "e": [
+     [
+      "No quiero que de púrpura y de nieve",
+      "Vista el oriente en mi natal la aurora,",
+      "Ni que Erato en su cítara sonora",
+      "Mi nombre al Pindo generosa lleve;"
+     ],
+     [
+      "Ni que el Eterno mi canción eleve",
+      "Al sacro Empíreo donde reina y mora,",
+      "Ni que me brinde mi adorada Flora",
+      "Que el dulce beso de sus labios pruebe;"
+     ],
+     [
+      "Ni que mueva mi voz los troncos rudos,",
+      "Ni que alaben mis obras los discretos,",
+      "Ni en la guerra ganar bandas ni escudos."
+     ],
+     [
+      "Todos mis gozos quedarán completos",
+      "Con que se vuelvan ciegos, mancos, mudos",
+      "Cuantos piensen mandarme hacer sonetos."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "Las faltas",
+    "e": [
+     [
+      "Fáltale, Silvio, paz al bandolero,",
+      "Talento al tonto, suerte al desgraciado,",
+      "Ropa al poeta, gloria al condenado,",
+      "Sanidad de conciencia al usurero,"
+     ],
+     [
+      "Bonanza en la borrasca al marinero,",
+      "Vida al difunto, gusto al mal casado,",
+      "Quietud al inexperto enamorado,",
+      "Y amigos al hinchado caballero;"
+     ],
+     [
+      "Razón al pobre, pesadumbre al rico,",
+      "Caridad, compasión al escribano,",
+      "Velocidad al mísero borrico,"
+     ],
+     [
+      "Al enfermo salud, males al sano,",
+      "Novia al soltero, a la pelada trenza,",
+      "A tu esposa virtud, y a ti vergüenza."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "El loco cuerdo",
+    "e": [
+     [
+      "«¡Nada, hombre, nada!», en la sonante orilla",
+      "Del mar gritaba un loco; y los curiosos",
+      "A él se llegan de saber ansiosos;",
+      "Los ve, sonríe, y más demente chilla."
+     ],
+     [
+      "Era de ver absorta la cuadrilla:",
+      "Mujeres, niños, viejos perezosos,",
+      "Y tontos, y pedantes fastidiosos",
+      "(Que en todas partes hay esta polilla)."
+     ],
+     [
+      "Todos buscan al fin de aquella fiesta",
+      "Algún viviente entre la mar salada;",
+      "Y no viendo asomar humana testa,"
+     ],
+     [
+      "«¿Qué diablos es?», la turba dice airada;",
+      "Mas él en tono grave les contesta:",
+      "«Nada, señores; ya lo he dicho, nada.»"
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "Sobre la sepultura de Rocinante",
+    "e": [
+     [
+      "No sacudas la crin, no te alborotes.",
+      "¿Piensas resucitar, ver escuderos,",
+      "Hallar las Dulcineas, los guerreros,",
+      "Los escudos, las armas y los motes?..."
+     ],
+     [
+      "¡Cuántos verás follones en tus trotes,",
+      "Y cuántos malandrines embusteros,",
+      "Que más rocines son que caballeros,",
+      "Y menos caballeros que Quijotes!..."
+     ],
+     [
+      "Es verdad que tus nietos son temidos;",
+      "Van con hermosos dijes de diamante",
+      "En riquísimos carros conducidos;"
+     ],
+     [
+      "Mas como ya, «por cuanto vos mediante»,",
+      "Son del bestial linaje esclarecidos,",
+      "Te niegan... ¡Ay!, descansa, Rocinante."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "La flor de café",
+    "e": [
+     [
+      "Prendado estoy de una hermosa",
+      "Por quien la vida daré",
+      "Si me acoge cariñosa:",
+      "Porque es cándida y hermosa",
+      "«Como la flor del café»."
+     ],
+     [
+      "Son sus ojos refulgentes,",
+      "Grana en sus labios se ve,",
+      "Y son sus menudos dientes",
+      "Blancos, parejos, lucientes,",
+      "«Como la flor del café»."
+     ],
+     [
+      "Una sola vez la hablé",
+      "Y la dije: «¿Me amas, Flora?",
+      "Y más cantares te haré",
+      "Que perlas llueve la aurora",
+      "Sobre la flor del café."
+     ],
+     [
+      "Ser fino y constante juro,",
+      "De cumplirlo estoy seguro,",
+      "Hasta morir te amaré:",
+      "Porque mi pecho es tan puro",
+      "Como la flor del café.»"
+     ],
+     [
+      "Ella contestó al momento:",
+      "«De un poeta el juramento",
+      "En mi vida creeré,",
+      "Porque se va con el viento",
+      "Como la flor del café."
+     ],
+     [
+      "Cuando sus almas fogosas",
+      "Ofrecen eterna fe,",
+      "Nos llaman ninfas y diosas,",
+      "Más fragantes que las rosas",
+      "Y las flores del café."
+     ],
+     [
+      "Mas cuando ya han conseguido,",
+      "Cual céfiro que embebido",
+      "En el valle de Tempe",
+      "Pliega sus alas dormido",
+      "Sobre la flor del café,"
+     ],
+     [
+      "Entonces, abandonada",
+      "En soledad desgraciada",
+      "Dejan la que amante fue,",
+      "Como en el polvo agostada",
+      "Yace la flor del café.»"
+     ],
+     [
+      "Yo repuse: «Tanta queja",
+      "Suspende, Flora, porque",
+      "También la mujer se deja",
+      "Picar de cualquier abeja",
+      "Como la flor del café."
+     ],
+     [
+      "Quiéreme, trigueña mía,",
+      "Y hasta el postrimero día",
+      "No dudes que fiel seré;",
+      "Tú serás mi poesía",
+      "Y yo tu flor de café."
+     ],
+     [
+      "A tu vista cantaré,",
+      "Y lucirá el arrebol",
+      "Que a mis dulces trovas dé,",
+      "Como a los rayos del sol",
+      "Brilla la flor del café.»"
+     ],
+     [
+      "Suspiró con emoción,",
+      "Miróme, calló y se fue;",
+      "Y desde tal ocasión",
+      "Siempre sobre el corazón",
+      "Traigo la flor del café."
+     ]
+    ]
+   },
+   {
+    "t": "El jaquetón",
+    "e": [
+     [
+      "Érase el «guajiro» Alberto",
+      "El mozo más arrogante",
+      "Que ha recorrido los montes",
+      "Desde la Mocha a Tapaste:",
+      "Su machete (según él)",
+      "Era el más fino y cortante",
+      "Que ha entrado en vaina de cuero,",
+      "O haya manejado un jaque.",
+      "Era el coco de los mozos,",
+      "El factótum de los bailes,",
+      "El temido de los jueces,",
+      "De las bellas el amante.",
+      "Todos contaban de Alberto",
+      "Mil hazañas singulares;",
+      "Mas nunca se vio que hubiese",
+      "Reñido solo con nadie.",
+      "Cierta ocasión que Narciso,",
+      "Mayoral del Aguacate,",
+      "Entonaba al son del tiple",
+      "A Celinda sus cantares,",
+      "Trozóle Alberto las cuerdas",
+      "Con un cuchillo cortante.",
+      "Aquel, parándose al punto,",
+      "Le dijo: «Te la encontraste»,",
+      "Y se lo deshizo encima",
+      "Dejándolo tinto en sangre:",
+      "Después montó en su rosillo",
+      "Y gritó: «Voy a esperarte.»",
+      "Todos creyeron que Alberto",
+      "También al punto montase;",
+      "Pero, ¡Dios lo libre!, estuvo",
+      "Seis horas sin menearse.",
+      "Al cabo de cuyo tiempo",
+      "Dijo: «Agradezca el tunante",
+      "Que tengo padre y familia,",
+      "Y quiero mucho a mi madre;",
+      "Que si no... yo le daría",
+      "Lo que merece un infame:",
+      "Prudencia he tenido, y no",
+      "Lo mato... porque... Dios sabe.»",
+      "Yo digo: «Dios nos libre",
+      "De guapos que mucho hablen",
+      "Para escudarse después",
+      "Con disculpas de cobardes.»"
+     ]
+    ]
+   },
+   {
+    "t": "La flor de la piña",
+    "e": [
+     [
+      "La fruta más bella",
+      "Que nace en las Indias,",
+      "La más estimada",
+      "De cuantos la miran,",
+      "Es la piña dulce",
+      "Que el néctar nos brinda",
+      "Más grato y sabroso",
+      "Que aquel que en la antigua",
+      "Edad saborearon",
+      "Deidades olimpias:",
+      "Pero es más preciosa",
+      "«La flor de la piña»",
+      "Cuando sobre el tallo",
+      "Preséntase erguida.",
+      "De verde corona",
+      "La testa ceñida,",
+      "Proclámala reina",
+      "La feraz campiña,",
+      "Salúdala el alba",
+      "De perlas con risa,",
+      "Favonio la besa,",
+      "Y el astro del día",
+      "Contempla extasiado",
+      "«La flor de la piña»."
+     ],
+     [
+      "Como si tejieseis",
+      "Una canastilla",
+      "De juncos al sesgo",
+      "Formando una pira,",
+      "Y en cada distancia",
+      "Que aljófar simila",
+      "Un rubí pusierais",
+      "Fingiendo conchitas,",
+      "De aquellas pequeñas",
+      "Que el mar da en su orilla,",
+      "Así se presenta",
+      "Con flores la piña."
+     ],
+     [
+      "Ella es emblema",
+      "De la infancia viva,",
+      "Fecunda en su tronco,",
+      "Feraz en sus guías;",
+      "Y como les suelen",
+      "Nacer a las niñas",
+      "Amantes deseos",
+      "Más bien por la vista,",
+      "Así, porque quede",
+      "La imagen cumplida,",
+      "Brota por los ojos",
+      "«La flor de la piña»."
+     ]
+    ]
+   },
+   {
+    "t": "El pescador de San Juan",
+    "e": [
+     [
+      "Lleno de gozo y de amor,",
+      "De San Juan junto a la orilla,",
+      "Cual amante ruiseñor,",
+      "Cantaba así en su barquilla",
+      "Un cubano pescador:"
+     ],
+     [
+      "«Dulce y adorada Amira,",
+      "Escucha a tu fiel cantor,",
+      "Que solo por ti suspira,",
+      "Y te saluda en su lira",
+      "Aunque le ves pescador."
+     ],
+     [
+      "Sé que tu pecho no esquiva",
+      "Mi fino y rendido ardor,",
+      "Y que con canción festiva",
+      "Siempre repites: ¡Que viva",
+      "De San Juan el pescador!"
+     ],
+     [
+      "Si alguna blanca desdeña",
+      "Con genio murmurador",
+      "Tu virtud, que tiene en seña,",
+      "Envidia de la trigueña",
+      "Que celebra el pescador."
+     ],
+     [
+      "Tendrán quizá algún amante,",
+      "Más aparente señor,",
+      "Más rico y más elegante;",
+      "Pero no que así les cante",
+      "Como a ti tu pescador."
+     ],
+     [
+      "Diles que son como estrellas",
+      "Los ojos de tu cantor,",
+      "Y aunque se alaben por bellas,",
+      "Vale más que sus querellas",
+      "Un beso del pescador."
+     ],
+     [
+      "Diles que el juicio perdieran",
+      "Al contemplar su esplendor,",
+      "Y que de envidia murieran",
+      "Si solo una vez te vieran",
+      "Abrazando al pescador."
+     ],
+     [
+      "Diles que tiene por vela",
+      "De Venus el ceñidor,",
+      "Y que las alas de Amor",
+      "Son los remos con que vuela",
+      "La barca del pescador."
+     ],
+     [
+      "Así quedarán confusas",
+      "Al ver el almo candor",
+      "Con que su maldad rehúsas,",
+      "Y que tejieron las musas",
+      "Las redes del pescador."
+     ],
+     [
+      "En fin, mi gozo increíble",
+      "Recibe, preciosa flor,",
+      "Mi cariño incomparable",
+      "Y el corazón invariable",
+      "De tu amado el pescador.»"
+     ],
+     [
+      "Dijo, y levantó su potala",
+      "Marmórea de albo color,",
+      "Luciendo mientras que hala,",
+      "Como el oro de Zempoala,",
+      "La frente del pescador."
+     ],
+     [
+      "Amor, cuando se movían,",
+      "Dicen los remos; Amor,",
+      "Los pececillos decían,",
+      "Y las olas repetían",
+      "Los ecos del pescador."
+     ]
+    ],
+    "sub": "Romance I"
+   },
+   {
+    "t": "Las dos olas",
+    "e": [
+     [
+      "De blanda brisa impelida,",
+      "Como dóciles compañeras,",
+      "Dos olas del mar salado",
+      "Marchaban a la ribera,",
+      "Cuando impaciente la una,",
+      "Acusando la pereza",
+      "De su amiga, así le dice:",
+      "«Atrás, taimada, te quedas;",
+      "Así nunca medrarás",
+      "Por andar con las pequeñas:",
+      "Verás cómo ahora me junto",
+      "Con otras olas soberbias,",
+      "Y me levanto del Ponto",
+      "En la superficie tersa,",
+      "Y sumerjo los navíos",
+      "Y me trago hasta la tierra.»",
+      "No bien húbose engrosado",
+      "Y extendido, cuando envuelta",
+      "Por su misma pesadumbre",
+      "Quedó en espumas deshecha,",
+      "Y así acabó; mas la amiga",
+      "Que alzarse la vio tan hueca",
+      "Siguió callada y tranquila,",
+      "Burlando de su demencia:",
+      "Ya un pintado pececillo",
+      "Saltando la sigue y juega,",
+      "Ya en ella el suave Favonio",
+      "Su planta toca ligera;",
+      "Así se va deslizando",
+      "Hasta que a la orilla llega,",
+      "Donde abraza la cintura",
+      "De una preciosa doncella,",
+      "Y sube a su rostro y moja",
+      "Su flotante cabellera,",
+      "Pasando a morir gozosa",
+      "En lecho de blanda arena.",
+      "Yo, que mis redes cuidaba",
+      "En tanto que el sol las seca,",
+      "Y he dado en ambas locuras",
+      "De pescador y poeta,",
+      "Creí que el mundo era el mar,",
+      "Y hombres las olas. Aquellas",
+      "Que de la calma se apartan",
+      "Desdeñando la pobreza,",
+      "Y con las grandes se juntan",
+      "Por ostentar preeminencias,",
+      "Son trasuntos de los vanos",
+      "Amantes de la opulencia,",
+      "Que mueren sin alcanzarla",
+      "Entre el ansia y la miseria,",
+      "Desprendidos de los suyos",
+      "Por seguir quien los desprecia;",
+      "Y estas que caminan mansas",
+      "Y no ambicionan ni anhelan",
+      "Más bienes que aquel estado",
+      "Que les dio naturaleza,",
+      "Son los pacíficos hijos",
+      "Del Deber y la Prudencia,",
+      "Que ni murmuran ni envidian,",
+      "Ni de los suyos se alejan,",
+      "Ni distinguen por colores,",
+      "Ni casan por conveniencia,",
+      "Ni se envanecen, ni tienen",
+      "El trabajar por afrenta,",
+      "Y solo aprecian acciones,",
+      "Y viven de lo que pescan."
+     ]
+    ]
+   },
+   {
+    "t": "La resurrección",
+    "e": [
+     [
+      "¿Qué nueva luz más fúlgida que el día,",
+      "Gloriosa nube de esplendor radiante,",
+      "De ámbares, y querubes, y diamante,",
+      "Puebla del aire la región vacía?"
+     ],
+     [
+      "Es Jesucristo, el hijo de María,",
+      "Es el Rey de los Reyes, que triunfante",
+      "Alza el divino cuerpo centellante",
+      "Del polvo inmundo que su faz cubría."
+     ],
+     [
+      "¡Salve, Dios de Israel! Ya Magdalena",
+      "Albricias pide a vuestra virgen madre,",
+      "Tornando en gozo la pasada pena:"
+     ],
+     [
+      "Y por más que Luzbel rabioso ladre,",
+      "Subiros ve con majestad serena",
+      "Al trono excelso del Eterno Padre."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "Al Pan",
+    "e": [
+     [
+      "I",
+      "Atalaya del golfo mexicano,",
+      "Que erguido brillas gigantesco altar,",
+      "Donde te colocó de Dios la mano",
+      "Sobre el nivel del espumoso mar."
+     ],
+     [
+      "Soberbio Pan de cañas coronado,",
+      "Cuyas hojas con voz repiten fiel",
+      "El himno que un ilustre desterrado",
+      "Te cantara en alígero bajel."
+     ],
+     [
+      "Salve, monte feraz, viva memoria",
+      "De un tiempo inmortal que feneció,",
+      "Vago recuerdo de ignorada historia",
+      "Que entre místicas sombras se ocultó."
+     ],
+     [
+      "II",
+      "Los vivientes que algún día",
+      "Triscaban en tu espesura,",
+      "Hoy salen como las hadas",
+      "Al esplendor de la luna,",
+      "Entre las esbeltas palmas",
+      "Y las flexibles yagrumas,",
+      "A recordar lo que fueron;",
+      "Sus simples sombras se agrupan.",
+      "Dorados carcajes llevan,",
+      "Y sus cabezas circundan",
+      "De garzas y tocororos",
+      "Con blancas y rojas plumas.",
+      "Ya se apartan, corren, ríen,",
+      "Callan, bailan o se juntan",
+      "A discantar sus amores,",
+      "O a llorar sus desventuras.",
+      "Así las bellas fantasmas",
+      "En la noche te saludan,",
+      "Hasta que el alba en oriente",
+      "La vuelta del sol anuncia.",
+      "Entonces rápidas vuelan,",
+      "En la inmensidad se ocultan,",
+      "Y solo se oyen sus ecos",
+      "Que repiten: «¡Cuba!... ¡Cuba!...»"
+     ],
+     [
+      "III",
+      "La aurora esclarece tu aspecto sombrío,",
+      "Tu faz coloreando de tinte sutil,",
+      "Y el céfiro blando con almo rocío",
+      "Salpica tus flores de marzo y abril."
+     ],
+     [
+      "Cada cocotero de verde esmeralda",
+      "Un coro de aves que te alaba es;",
+      "Y cada arroyuelo que corre a tu falda,",
+      "Sandalia de plata que adorna tus pies."
+     ],
+     [
+      "Los náuticos diestros que en viajes penosos",
+      "De ver cielo y agua cansados están",
+      "Tu cumbre divisan, y exclaman gozosos:",
+      "«¡Albricias! ¡Albricias! ¡La tierra! ¡Es el Pan!»"
+     ],
+     [
+      "IV",
+      "Tú has visto los nubarrones",
+      "A tu cima descender,",
+      "Y cien mil generaciones",
+      "Cual raudas exhalaciones",
+      "Brillar y desaparecer."
+     ],
+     [
+      "Mientras fuerte, indestructible,",
+      "Con agreste majestad,",
+      "Te ostentas firme, insensible,",
+      "Como sarcasmo terrible",
+      "Que burla a la humanidad."
+     ],
+     [
+      "¡Quién sabe si tu extensión",
+      "Es apariencia no más!",
+      "¡Si es tu forma una ilusión",
+      "Y de fulminante gas",
+      "Tienes lleno el corazón!..."
+     ],
+     [
+      "¡Quién sabe si al reventar",
+      "Te apercibes con estruendo,",
+      "Y en vez de flores brotar",
+      "Torrentes de lava ardiendo",
+      "Que se apaguen en el mar!"
+     ],
+     [
+      "V",
+      "Quién sabe, ¡oh Pan!, si otro tiempo,",
+      "Antes de extender un brazo",
+      "El Ponto, juntando en Gades",
+      "El Pacífico y el Atlántico,",
+      "Cuando Europa estaba unida",
+      "Al continente africano,",
+      "Una cadena de montes,",
+      "Ya pigmeos, ya elevados,",
+      "Por las cumbres que hoy hundidas",
+      "Son rocas del Océano,",
+      "Y en submarinos eructos",
+      "Lanzan inmensos peñascos,",
+      "Te ligaban al Vesubio,",
+      "Etna, Pichincha, Cáucaso,",
+      "Atlas, Pirene, Orizaba,",
+      "Los Alpes y el Chimborazo.",
+      "Y quién sabe si tú mismo,",
+      "De algunos siglos al cabo,",
+      "Con piedras, fuego y ceniza",
+      "Yermarás los verdes campos.",
+      "Quizá sobre el yerto polvo",
+      "Del que hoy te admira en su canto",
+      "Lance el viajero sensible",
+      "Un ¡ay! de dolor amargo.",
+      "Quizá en una excavación",
+      "Dé con un cadáver pálido,",
+      "Cual momia hallada en las ruinas",
+      "De Pompeya y Herculano;",
+      "Querrá robarme a la tumba,",
+      "Y mi forma equivocando,",
+      "Deshonrarme con el nombre",
+      "De algún sátrapa inhumano.",
+      "Entonces tú, agradecido",
+      "A tu más querido bardo,",
+      "Conmoverás el sepulcro",
+      "Y le gritarás tronando:",
+      "«Si eres necio, busca oro;",
+      "Manuscritos, si eres sabio;",
+      "Pero no toques los restos",
+      "De mi más querido bardo.",
+      "¿No ves que en estos contornos",
+      "Cuanta yerba nace abraso,",
+      "Y solo consiento flores",
+      "En la tumba de mi bardo?",
+      "Él ensalzó muchos nombres",
+      "Que hubiéranse ya olvidado,",
+      "Y ni un viviente siquiera",
+      "Lloró la muerte del bardo.",
+      "Él me trató de insensible",
+      "En su cántico inspirado;",
+      "Pero yo he sido más justo",
+      "Que los hombres con mi bardo.",
+      "Viajero, si eres poeta,",
+      "Derrama en su tumba llanto;",
+      "Pero no toques los restos",
+      "De mi más querido bardo.»"
+     ]
+    ],
+    "sub": "Monte elevado cerca de Matanzas"
+   },
+   {
+    "t": "El amor pescando",
+    "e": [
+     [
+      "Del blondo y florido mayo",
+      "Una mañana serena,",
+      "Estaba tranquilo el mar",
+      "Y Amor a pescar se apresta.",
+      "Y aunque no es la única vez",
+      "Que le plugo andar de pesca,",
+      "Digno es de contar el caso",
+      "Porque lo hizo a la moderna.",
+      "Viendo que sobre las olas",
+      "Mil veces las redes echa,",
+      "Y ni una triste sardina",
+      "A gran distancia se acerca,",
+      "Dejó en el mar los avíos,",
+      "Varó el cayuco en la arena",
+      "Y dijo: «Marina, adiós,",
+      "Que voy a pescar en tierra.»"
+     ],
+     [
+      "Hay cerca del Yumurí",
+      "Un jardín encantador,",
+      "Donde nace el alelí,",
+      "La rosa, el clavel; y Amor",
+      "Dirigió su vuelo allí."
+     ],
+     [
+      "Tejió una pita de flores,",
+      "Púsole dorado anzuelo,",
+      "Y gritó a los trovadores:",
+      "«Mirad, bardos de este suelo,",
+      "Cómo se pescan amores.»"
+     ],
+     [
+      "Una bella joven vio",
+      "Al margen del Yumurí:",
+      "La guirnalda le tendió",
+      "Diciendo para entre sí:",
+      "«Esta doncella cayó.»"
+     ],
+     [
+      "Con el placer sobrehumano",
+      "No reparó que tenía",
+      "El anzuelo entre su mano,",
+      "Y en tanto que ella comía",
+      "Amor esperaba ufano."
+     ],
+     [
+      "Inocente la belleza",
+      "La banda de flores vio,",
+      "Tomó el cabo con presteza",
+      "Y fuertemente lo ató",
+      "Por corona a la cabeza."
+     ],
+     [
+      "Creyóla el rapaz segura",
+      "Así que de ella tiraba;",
+      "¡Pero cuál fue su amargura",
+      "Al ver que su mano estaba",
+      "Destilando sangre pura!"
+     ],
+     [
+      "Viéronle los trovadores",
+      "Y exclamaron acordados:",
+      "«Este es de los desgraciados",
+      "Que andan a pesca de amores",
+      "Y paran por ser pescados.»"
+     ]
+    ],
+    "sub": "Fábula"
+   },
+   {
+    "t": "El cernícalo y la abeja",
+    "e": [
+     [
+      "Persiguiendo a una simple mariposa",
+      "Un cernícalo rápido volaba,",
+      "Y aquella, temerosa",
+      "De la enemiga suerte",
+      "Que el rapaz en sus garras le aprestaba,",
+      "Evitando su fin hízose fuerte",
+      "De una antigua colmena en el recinto;",
+      "Porque todo viviente por instinto",
+      "Huye de la opresión y de la muerte.",
+      "Creyóse allí segura",
+      "Del raptor inhumano:",
+      "¡Cándida mariposa sin ventura!",
+      "¿Qué lugar hay seguro de un tirano?",
+      "Allí entró su contrario,",
+      "Y sin más miramientos ni atenciones",
+      "De que usa el fuerte en aquellas ocasiones",
+      "Que su aterrado y débil adversario",
+      "De otros débiles míseros se ampara,",
+      "Tal procedió el cernícalo en efecto",
+      "E hizo pasto sabroso del insecto.",
+      "Tuvo la abeja la firmeza rara",
+      "De reprender la falta cometida;",
+      "Mas también quedó herida;",
+      "Así que su virtud le costó cara",
+      "(Porque siempre es costoso",
+      "Echar su falta en cara a un poderoso).",
+      "Con razón enojada, al punto piensa",
+      "Ante el juez competente",
+      "Pedir satisfacción de tanta ofensa.",
+      "Como reinantes águilas no había",
+      "Que en aquel bosque hicieran de monarca,",
+      "Cualesquier gavilán que aparecía",
+      "Érase un semidiós de la comarca.",
+      "Dirigióse al primero",
+      "Que halló en las ramas de un mamey copado,",
+      "Después de haber robado",
+      "Un grueso pollo del vecino estero.",
+      "Contóle lo pasado,",
+      "Y el juez le preguntó: «¿Tienes testigos?»",
+      "«Sí, señor: un lagarto y una rana",
+      "Y una calmuda iguana.»",
+      "«Pues yo reparto premios y castigos;",
+      "Declaren esas gentes,",
+      "Que si verdad me dices, yo te juro",
+      "Poner al malhechor en trance duro:",
+      "¡Pero ay de ti, desgraciada, si es que mientes!»",
+      "Fuese a buscar la abeja a los nombrados,",
+      "Y después de dejarlos acordados",
+      "Fuesen puntuales al siguiente día",
+      "Donde el hambriento gavilán vivía,",
+      "Volvióse al colmenar con gozo intenso;",
+      "Pero ellos, que a su vez reflexionaron,",
+      "Para entre sí dijeron: «¡Ni por pienso!",
+      "¡Ir donde el gavilán por la mañana!»",
+      "«¡Infelice de mí!», clamó la rana;",
+      "El lagarto gritó: «¡Pobre lagarto!»;",
+      "Lo mismo, es natural, diría la iguana.",
+      "Vamos al caso, que pasó la hora",
+      "Y nadie pareció. Fueron citados",
+      "Aun para otro cernícalo los dichos:",
+      "Para inferir los fines esto basta,",
+      "Por ser claro que esbirros y perversos",
+      "Son oriundos de una propia casta.",
+      "El lagarto entre espinas escondido,",
+      "En el cieno la rana agazapada",
+      "Y la iguana en lo hondo de su nido,",
+      "Todos decían: «¡Yo no he visto nada!»",
+      "Por impostora allí quedó la abeja,",
+      "Y comprender se deja",
+      "Que al pago de las costas sentenciada.",
+      "Duró el pleito seis meses. Cuando el vuelo",
+      "Alzó para volver, de pesar llena,",
+      "A su albergue querido,",
+      "Los panales regados por el suelo,",
+      "La miel seca en la arena,",
+      "Y plagada de avispas su colmena.",
+      "Corriendo el tiempo, el gavilán acaso",
+      "Del cernícalo anduvo en compañía;",
+      "Como ya no temía,",
+      "Contó en confianza la verdad del paso,",
+      "Y de la abeja vio por consecuencia",
+      "La verdad, la justicia y la inocencia.",
+      "¿Y por qué fue la abeja desgraciada?",
+      "Porque era ante los otros un pigmeo,",
+      "Y porque el juez y el reo",
+      "Eran lobos, en fin, de una manada.",
+      "Si ves que a un pobre como tú maltrata,",
+      "Aunque sea sin razón, el rico, deja,",
+      "Deja que lo maltrate, calla el pico:",
+      "Y si piensas librarlo contra el rico,",
+      "Aplícate el ejemplo de la abeja."
+     ]
+    ],
+    "sub": "Fábula"
+   },
+   {
+    "t": "El Evangelio",
+    "e": [
+     [
+      "Camino de los Güines,",
+      "Con su tiple tañendo,",
+      "Todo entregado a Baco,",
+      "Iba un joven montero,",
+      "Con tardo e incierto paso",
+      "Recitando estos versos:",
+      "«No hay para el hombre pobre",
+      "Más eficaz remedio",
+      "Que es el emborracharse,",
+      "Pues así el pensamiento",
+      "Ve objetos muy distintos",
+      "De cuando se halla cuerdo.",
+      "Quizá por eso a Baco",
+      "Lo pintaron en cueros.",
+      "A fe que si él estaba,",
+      "Cuando el feliz encuentro",
+      "De la hija de Minos",
+      "Que abandonó Teseo",
+      "En las costas de Naxos,",
+      "Como yo estoy, bien creo",
+      "Que al rehusar su mano",
+      "Fue sin duda temiendo",
+      "Fuera tan loco amando",
+      "Como era desatento.»",
+      "Esto el joven cantaba,",
+      "Mil monadas haciendo,",
+      "Tirando de pedradas",
+      "A gallinas y a perros,",
+      "Sin mirar grandes charcos",
+      "Que ocupaban el suelo.",
+      "Llegó por fin a uno",
+      "Donde era el paso estrecho;",
+      "Paróse, observó un poco,",
+      "Y echóse al lado izquierdo.",
+      "Era apenas un vado,",
+      "Y lo cruzó tan diestro",
+      "Cual quizá no lo hiciera",
+      "El más práctico y cuerdo.",
+      "Volvió a su anterior paso,",
+      "Y yo, el caballo hiriendo",
+      "Hasta con él juntarme,",
+      "Le dije: «¿Cómo es eso,",
+      "Que ha pasado, buen hombre,",
+      "Sin mojarse ni un dedo?»",
+      "«Nosotros los borrachos",
+      "(Contestó a gritos riendo)",
+      "Perdemos la vergüenza,",
+      "Mas no el conocimiento.»",
+      "De mi rocín al trote",
+      "Seguí yo así diciendo:",
+      "«¡No hay duda que este diablo",
+      "Me ha dicho el evangelio!»"
+     ]
+    ],
+    "sub": "Fábula"
+   },
+   {
+    "t": "La estrella del Pan",
+    "e": [
+     [
+      "Mi guajira hermosa",
+      "Por las tardes va",
+      "Con otras doncellas",
+      "De su misma edad",
+      "A pasear la orilla",
+      "Del claro San Juan;",
+      "Y sus ojos brillan",
+      "Con luz celestial,",
+      "Como la de Venus,",
+      "Estrella sin par,",
+      "Que al ponerse adorna",
+      "«La cumbre del Pan»."
+     ],
+     [
+      "A veces al cuello",
+      "Revuélvese el chal,",
+      "Y busca en la arena",
+      "Conchitas del mar.",
+      "Mas si yo me acerco",
+      "Dos o tres me da,",
+      "Y sale corriendo",
+      "Por el arenal,",
+      "Y a oscuras me deja",
+      "Como al declinar",
+      "Se oculta entre nubes",
+      "«La estrella del Pan»."
+     ],
+     [
+      "Cuando sé el domingo",
+      "Que en el baile está,",
+      "Aunque lluevan piedras",
+      "No puedo faltar.",
+      "Llevo mi machete,",
+      "Mi potro alazán,",
+      "Mi mejor camisa",
+      "Bordada de olán;",
+      "Y por darla gusto",
+      "Quisiera brillar",
+      "Como en medio al cielo",
+      "«La estrella del Pan»."
+     ],
+     [
+      "Cuando le pregunto:",
+      "«¿Te quieres casar?»,",
+      "Ella me contesta:",
+      "«Usted lo sabrá.»",
+      "Le digo mil cosas",
+      "Que quitan pesar,",
+      "Y décimas gratas",
+      "Le canto en verdad;",
+      "Por un renglón todas",
+      "Glosadas están,",
+      "Diciéndole: «Eres",
+      "La estrella del Pan.»"
+     ],
+     [
+      "Después que se acaba",
+      "Me voy a acostar,",
+      "Triste por lo poco",
+      "Que durado ha.",
+      "Como los pañuelos",
+      "Cambiamos allá,",
+      "Desvelado, el suyo",
+      "Me pongo a besar;",
+      "Pero si me duermo",
+      "Comienzo a soñar,",
+      "Y sueño que veo",
+      "«La estrella del Pan»."
+     ],
+     [
+      "Ya no tengo gusto",
+      "Para trabajar,",
+      "Ni los gallos corro,",
+      "Ni los cuido ya.",
+      "Todo me fastidia,",
+      "Me hace incomodar:",
+      "Ya ni mis amigos",
+      "Contento me dan,",
+      "Y algunos me dicen",
+      "Que tendré este mal",
+      "Hasta que sea mía",
+      "«La estrella del Pan»."
+     ]
+    ]
+   },
+   {
+    "t": "Adiós a mi lira",
+    "e": [
+     [
+      "No entre el polvo de inmunda bartolina",
+      "Quede la lira que cantó inspirada,",
+      "De empíreos laureles coronada,",
+      "Las glorias de Isabel y de Cristina;",
+      "La que brindó con gracia peregrina",
+      "La Siempreviva al cisne de Granada:",
+      "No yazga en polvo, no, quede colgada",
+      "Del árbol santo de la Cruz divina."
+     ],
+     [
+      "Omnipotente Ser, Dios poderoso,",
+      "Admitidla, Señor, que si no ha sido",
+      "El plectro celestial esclarecido",
+      "Con que os ensalza un querubín glorioso,",
+      "No es tampoco el laúd prostituido",
+      "De un criminal perverso y sanguinoso:",
+      "Vuestro fue su destello luminoso,",
+      "Vuestro será su postrimer sonido."
+     ],
+     [
+      "Vuestro será, Señor; no más canciones",
+      "Profanas cantará mi estro fecundo:",
+      "¡Ay!, que llevo en la cabeza un mundo,",
+      "Un mundo de escarmiento y de ilusiones;",
+      "Un mundo muy distinto de este sueño,",
+      "De este sueño letárgico y profundo,",
+      "Antro quizá de un genio furibundo,",
+      "Solo de llantos y amarguras dueño."
+     ],
+     [
+      "Un mundo de pura gloria,",
+      "De justicia y de heroísmo,",
+      "Que no es dado a los profanos",
+      "Presentir, mundo divino;",
+      "Que los hombres no comprenden,",
+      "Que los ángeles han visto,",
+      "Y aun con haberlo soñado",
+      "No lo comprendo yo mismo.",
+      "Acaso entre breves horas,",
+      "Cuando divise el Empíreo,",
+      "Postrado ante vuestro trono",
+      "Veré mis sueños cumplidos;",
+      "Y entonces, vueltos los ojos",
+      "A esta mansión de delitos,",
+      "Os daré infinitas gracias",
+      "Por haber de ella salido,",
+      "En tanto quede colgada",
+      "La causa de mi suplicio",
+      "En un ramo sacrosanto",
+      "Del que hicisteis vos divino."
+     ],
+     [
+      "Adiós, mi lira; a Dios encomendada",
+      "Queda de hoy más; «a Dios» yo te bendigo.",
+      "Por ti, serena, el ánima inspirada",
+      "Desprecia la crueldad de hado enemigo.",
+      "Los hombres te verán hoy consagrada:",
+      "Dios y mi último adiós quedan contigo,",
+      "Que entre Dios y la tumba no se miente.",
+      "¡Adiós, voy a morir!... ¡Soy inocente!"
+     ]
+    ],
+    "sub": "En la capilla"
+   },
+   {
+    "t": "El juramento",
+    "e": [
+     [
+      "A la sombra de un árbol empinado",
+      "Que está de un ancho valle a la salida,",
+      "Hay una fuente que a beber convida",
+      "De su líquido puro y argentado:"
+     ],
+     [
+      "Allí fui yo por mi deber llamado,",
+      "Y haciendo altar la tierra endurecida,",
+      "Ante el sagrado código de vida,",
+      "Extendidas mis manos, he jurado:"
+     ],
+     [
+      "Ser enemigo eterno del tirano,",
+      "Manchar, si me es posible, mis vestidos",
+      "Con su execrable sangre, por mi mano"
+     ],
+     [
+      "Derramada con golpes repetidos;",
+      "Y morir a las manos de un verdugo,",
+      "Si es necesario, por romper el yugo."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "Despedida a mi madre",
+    "e": [
+     [
+      "Si la suerte fatal que me ha cabido,",
+      "Y el triste fin de mi sangrienta historia,",
+      "Al salir de esta vida transitoria",
+      "Deja tu corazón de muerte herido,"
+     ],
+     [
+      "Baste de llanto: el ánimo afligido",
+      "Recobre su quietud; moro en la gloria,",
+      "Y mi plácida lira a tu memoria",
+      "Lanza en la tumba su postrer sonido."
+     ],
+     [
+      "Sonido dulce, melodioso y santo,",
+      "Glorioso, espiritual, puro y divino,",
+      "Inocente, espontáneo como el llanto"
+     ],
+     [
+      "Que vertiera al nacer: ¡ya el cuello inclino!",
+      "¡Ya de la religión me cubre el manto!",
+      "¡Adiós, mi madre! ¡Adiós! El Peregrino."
+     ]
+    ],
+    "sub": "Soneto escrito en la capilla"
+   },
+   {
+    "t": "Plegaria a Dios",
+    "e": [
+     [
+      "¡Ser de inmensa bondad, Dios poderoso!,",
+      "A vos acudo en mi dolor vehemente;",
+      "Extended vuestro brazo omnipotente,",
+      "Rasgad de la calumnia el velo odioso,",
+      "Y arrancad este sello ignominioso",
+      "Con que el mundo manchar quiere mi frente."
+     ],
+     [
+      "Rey de los reyes, Dios de mis abuelos,",
+      "Vos solo sois mi defensor, Dios mío.",
+      "Todo lo puede quien al mar sombrío",
+      "Olas y peces dio, luz a los cielos,",
+      "Fuego al sol, giro al aire, al Norte hielos,",
+      "Vida a las plantas, movimiento al río."
+     ],
+     [
+      "Todo lo podéis vos, todo fenece",
+      "O se reanima a vuestra voz sagrada:",
+      "Fuera de vos, Señor, el todo es nada,",
+      "Que en la insondable eternidad perece,",
+      "Y aun esa misma nada os obedece,",
+      "Pues de ella fue la humanidad creada."
+     ],
+     [
+      "Yo no os puedo engañar, Dios de clemencia,",
+      "Y pues vuestra eternal sabiduría",
+      "Ve al través de mi cuerpo el alma mía",
+      "Cual del aire a la clara trasparencia,",
+      "Estorbad que humillada la inocencia",
+      "Bata sus palmas la calumnia impía."
+     ],
+     [
+      "Mas si cuadra a tu suma omnipotencia",
+      "Que yo perezca cual malvado impío,",
+      "Y que los hombres mi cadáver frío",
+      "Ultrajen con maligna complacencia,",
+      "Suene tu voz, y acabe mi existencia...",
+      "¡Cúmplase en mí tu voluntad, Dios mío!"
+     ]
+    ]
+   },
+   {
+    "t": "La Siempreviva",
+    "e": [
+     [
+      "Antes que torne en rojo el horizonte",
+      "La clara luz del sol resplandeciente,",
+      "Y con variados trinos el sinsonte",
+      "Baje a imitar la murmurante fuente,",
+      "En la alta cumbre del vecino monte",
+      "Do el céfiro susurra blandamente,",
+      "«Al son sublime de las cuerdas de oro»",
+      "La rama ceñiré del pierio coro."
+     ],
+     [
+      "Cual de bélico ardor arrebatado",
+      "El desnudo mancebo se presenta,",
+      "Solo de noble atrevimiento armado,",
+      "En el estruendo de la lid sangrienta,",
+      "Así yo vuelo impávido, animado",
+      "De gloria al soplo que mi pecho alienta,",
+      "Y pulso entre los vates la áurea lira,",
+      "Aunque ni el arte ni el saber me inspira."
+     ],
+     [
+      "Mas ya que un rayo puro y esplendente",
+      "El ígneo padre de Faetón me esquiva",
+      "Para ornar tu aureola refulgente,",
+      "Y de tal gloria sin razón me priva,",
+      "Séame dado en tu velada frente",
+      "Colocar esta roja Siempreviva,",
+      "Índica flor con que Almendar decora",
+      "Su clara linfa de cristal sonora."
+     ],
+     [
+      "Destila el alba con su faz serena",
+      "Fecundas perlas en risueñas flores,",
+      "El manso arroyo por la blanca arena",
+      "Límpido bulle convidando amores;",
+      "Con voz meliflua de contento llena",
+      "Himnos entonan gratos ruiseñores;",
+      "Huyen las sombras, y el dolor y el llanto:",
+      "Todo es dicha y placer donde yo canto."
+     ],
+     [
+      "¿Qué importa, empero, que el dolor reinara",
+      "Tendiendo la borrasca el denso velo,",
+      "O que el rayo abrasante resonara",
+      "Y el mar cubriese embravecido el suelo,",
+      "Si al dulce acento, cuando yo cantara,",
+      "De su apacible claridad el cielo",
+      "La faz vistiendo con que ríe mayo,",
+      "Calmara el mar y contuviera el rayo?"
+     ],
+     [
+      "No tan copiosa lumbre el sol derrama",
+      "Cuando la etérea bóveda ilumina,",
+      "Cual de plácido gozo inmensa llama",
+      "Vertió la tumba de Colón divina,",
+      "Al publicar la voladora Fama",
+      "Cómo ensalzaba la sin par Cristina,",
+      "Cercano al solio de Isabel dichosa,",
+      "Al inmortal Martínez de la Rosa."
+     ],
+     [
+      "El placer que la alegre primavera",
+      "Vierte en la tierra con gentil semblante,",
+      "Nuncio de paz, que en la turbada esfera",
+      "Bonanza ofrece al triste navegante;",
+      "El dulce beso que la vez primera",
+      "Recibe de su ninfa el tierno amante,",
+      "Y el hermoso nacer de un claro día,",
+      "Vivos trasuntos son de mi alegría."
+     ],
+     [
+      "Llénase el alma de cabal contento",
+      "Al ver fugar de la nación hispana",
+      "Los secuaces del déspota violento,",
+      "Traidor contra su sangre soberana;",
+      "Y exterminado el tribunal sangriento",
+      "De hircanos tigres con figura humana,",
+      "Monstruos que alteran, infundiendo espanto,",
+      "La dulce paz del Evangelio santo."
+     ],
+     [
+      "Sumida en lloro la invencible España,",
+      "Víctima noble de discordia impura,",
+      "Vio de sus hijos en la horrible saña",
+      "Cercano fin y perdición segura;",
+      "A otros proscritos, que en nación extraña",
+      "Lamentaban su fiera desventura,",
+      "Viendo su patria envuelta en precipicios",
+      "De crímenes, venganzas y suplicios."
+     ],
+     [
+      "La voz entonces al Empíreo alzando,",
+      "Humilde exclama en suplicante tono:",
+      "«¡Santo Dios de Israel!, tú, que mirando",
+      "Mi pena estás desde el excelso trono,",
+      "Haz que mis hijos, su furor calmando,",
+      "Por ti depongan el funesto encono;",
+      "Que no es el odio timbre de los reyes,",
+      "Ni sangre piden tus cristianas leyes.»"
+     ],
+     [
+      "El almo Dios, al escuchar su acento,",
+      "Plácido envía celestial querube,",
+      "Que veloz mide la región del viento",
+      "De oro y zafir en trasparente nube.",
+      "«Enjuga el llanto, mira al firmamento»,",
+      "Dice, y al cielo majestuoso sube.",
+      "España, al verlo, cándida respira,",
+      "El llanto enjuga, al firmamento mira."
+     ],
+     [
+      "Vio en tenebrosa oscura madrugada",
+      "Lucir la hermosa estrella matutina,",
+      "Nacer la blanca aurora sonrosada,",
+      "Mostrando al sol su frente purpurina;",
+      "Resonar la tormenta inesperada",
+      "Que débiles centellas aún fulmina;",
+      "La discordia cruel tendiendo el velo,",
+      "Brillar el iris, y aclararse el cielo."
+     ],
+     [
+      "Cristina fue la refulgente estrella;",
+      "Risueña aurora, su ínclita amnistía;",
+      "El luminoso sol, Isabel bella;",
+      "Feroz tormenta, la ambición impía,",
+      "Que lejana lanzó débil centella,",
+      "Amagando incendiar la monarquía;",
+      "Y tú, la Rosa, el iris reluciente,",
+      "Dulce esperanza de la hispana gente."
+     ],
+     [
+      "¿Y quién por su saber y patriotismo",
+      "Más digno fuera de tan alta gloria",
+      "Que tú, cuya aversión al despotismo",
+      "Nos asegura perennal victoria,",
+      "Del Tártaro arrojándole al abismo,",
+      "Y cuyo nombre grabará la historia",
+      "De la nación, y de mi canto al ruego,",
+      "En tablas de oro con buril de fuego?"
+     ],
+     [
+      "Ya más no te verá la cumbre alpina",
+      "Cruzar cercado de dolor y pena,",
+      "Y de Pompeya en la asombrosa ruina",
+      "Con vacilante paso hollar la arena,",
+      "Ni la vista a tu patria peregrina",
+      "«Desde las tristes márgenes del Sena»",
+      "Volver, cubierto en aflictiva calma",
+      "De llanto el rostro, y de pesar el alma."
+     ],
+     [
+      "Sutil Favonio, que en la esfera exhalas",
+      "Bálsamos gratos que la zona cría,",
+      "Lleva a la Rosa en tus ligeras alas",
+      "La Siempreviva que mi amor le envía,",
+      "Tan destituida de vistosas galas",
+      "Como mi humilde lira de armonía,",
+      "Por ser entre las flores tropicales",
+      "Emblema fiel de acciones inmortales."
+     ],
+     [
+      "Y tú, del alto Pindo rey sagrado,",
+      "Mientras los prados, fuentes y pastores,",
+      "Del ígneo sur al septentrión helado,",
+      "Con mudo acento cantan sus loores,",
+      "Deja su heroico rostro coronado",
+      "De divino laurel y olimpias flores,",
+      "Levantando en tu fúlgida carroza",
+      "Al sublime cantor de Zaragoza."
+     ]
+    ],
+    "sub": "En loor de don Francisco Martínez de la Rosa"
+   },
+   {
+    "t": "Invocación",
+    "e": [
+     [
+      "Fuente Castalia, donde solamente",
+      "Basta probar tus aguas cristalinas",
+      "Para ser de las musas peregrinas",
+      "Siempre acogido con amor ardiente:"
+     ],
+     [
+      "Dame tus aguas, ¡oh Castalia fuente!,",
+      "Y verás qué pinturas tan divinas,",
+      "Tan sencillas, tan claras y tan finas",
+      "Hace mi fácil numen elocuente."
+     ],
+     [
+      "Pero si acaso a la plegaria mía",
+      "De tus aguas el curso has enfrenado,",
+      "No por eso acíbaras mi alegría,"
+     ],
+     [
+      "Y así, mundo, si estoy equivocado,",
+      "Bien puedes perdonar, pues todavía",
+      "De Castalia las aguas no he probado."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "La primavera",
+    "e": [
+     [
+      "Llega el marzo feliz, y los pastores",
+      "Celebran su verdor como embajada",
+      "Precursora de abril, y a la alborada",
+      "Tañen flautas y suenan atambores;"
+     ],
+     [
+      "Embalsama Favonio con olores",
+      "El aire, y Flora, su deidad amada,",
+      "Aparece seguida y rodeada",
+      "De mil aves, mil plantas y mil flores."
+     ],
+     [
+      "Llena su vid de pámpanos la uva,",
+      "Crece la piña, extiéndese la higuera,",
+      "Y el ave extraña, por veloz que suba"
+     ],
+     [
+      "Midiendo lista la espaciosa esfera,",
+      "Baja en los campos de la fértil Cuba",
+      "A gozar de su eterna primavera."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "La primera sensación de amor",
+    "e": [
+     [
+      "De la vida en la dulce primavera,",
+      "Ora llámese acaso, ora destino,",
+      "Hay un solo momento peregrino",
+      "Que fija nuestra suerte venidera."
+     ],
+     [
+      "Más rápida que el rayo en su carrera",
+      "Nos hiere el corazón con raro tino,",
+      "En un fuego inflamándolo divino:",
+      "Tal es de amor la sensación primera."
+     ],
+     [
+      "Chispa sublime, emanación sagrada",
+      "Del supremo Hacedor, que el cuerpo inerte",
+      "Abandona al morar la tumba helada;"
+     ],
+     [
+      "Pero el alma inmortal, eterna y fuerte,",
+      "Lleva al cielo su imagen adorada,",
+      "Que no puede arrancarle ni la muerte."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "Recuerdos",
+    "e": [
+     [
+      "Cual suele aparecer en noche umbría",
+      "Meteoro de luz resplandeciente,",
+      "Que brilla, parte, vuela, y de repente",
+      "Queda disuelto en la región vacía,"
+     ],
+     [
+      "Así por mi turbada fantasía",
+      "Cruzaron cual relámpago luciente",
+      "Los años de mi infancia velozmente,",
+      "Y con ellos mi plácida alegría."
+     ],
+     [
+      "Ya el corazón a los placeres muerto",
+      "Parécese a un volcán, cuya abrasada",
+      "Lava tornó los pueblos en desierto;"
+     ],
+     [
+      "Mas el tiempo le holló con planta airada,",
+      "Dejando solo entre su cráter yerto",
+      "Negros escombros y ceniza helada."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "Tres anatemas",
+    "e": [
+     [
+      "Maldito una y mil veces el instante",
+      "En que te vi, mujer, ¡mujer impía!,",
+      "Y encendí, sin temer tu alevosía,",
+      "La llama fiel de mi pasión constante."
+     ],
+     [
+      "¿Forcé yo acaso, hiena devorante,",
+      "Tu voluntad infiel que fuese mía?",
+      "¿Por qué, alma dura, corazón de arpía,",
+      "Robaste mi quietud, pérfida amante?"
+     ],
+     [
+      "Cérquente, cruel, las sombras aflictivas",
+      "Con que has nublado mi apacible estrella,",
+      "Y en premio a tu maldad, de Dios recibas"
+     ],
+     [
+      "Que jamás te oigas alabar de bella,",
+      "Que treinta lustros sin amores vivas,",
+      "Y que te lleven a enterrar doncella."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "Imitación del portugués",
+    "e": [
+     [
+      "A retratar la imagen de tristeza",
+      "Prestáronse dos hábiles pintores,",
+      "Y aprestando fatídicos colores",
+      "Uno y otro mostraron sutileza."
+     ],
+     [
+      "Quién mejor imitó a naturaleza",
+      "Ignoro, pues no he visto sus primores;",
+      "Pero sé que apuraron, inventores,",
+      "Del arte la sutil delicadeza."
+     ],
+     [
+      "Mas si lúgubres cipreses dibujaron,",
+      "Y al nocturno chacal, búho agorero,",
+      "Y viudos sauces que el sentir colmaron,"
+     ],
+     [
+      "Quedóse lo mejor en el tintero,",
+      "Pues un hombre feliz no retrataron",
+      "Con esposa, hijos, suegra y sin dinero."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "La envidia",
+    "e": [
+     [
+      "En un lago infernal de lava ardiente",
+      "Un monstruo horrendo con furor nadaba,",
+      "Que al agitar el líquido mostraba",
+      "Garras de tigre y boca de serpiente."
+     ],
+     [
+      "Cuando el sol levantábase en oriente,",
+      "En su ígneo disco manchas encontraba;",
+      "Cuando la luna esplendorosa brillaba,",
+      "También huía de su luz fulgente."
+     ],
+     [
+      "Cansado Dios de su eternal perfidia,",
+      "Como a Luzbel, por maldición le manda",
+      "Que yazga siempre en impotente lidia."
+     ],
+     [
+      "Era aquella pasión sangrienta, infanda,",
+      "Que nació con Caín, era la Envidia:",
+      "Aún no se ha muerto; por el mundo anda."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "A los pasajeros del vapor Natchez",
+    "e": [
+     [
+      "Gloria al Señor, al Dios omnipotente,",
+      "Que por salvar su pueblo protegido",
+      "Hizo que, de los vientos impelido,",
+      "Tragase el Rojo mar la egipcia gente;"
+     ],
+     [
+      "Gloria al Dios de Israel, que en transparente",
+      "Nube, de ángeles bellos circuido,",
+      "Dejó al Jordán su curso suspendido",
+      "Y el calor mitigó de un horno ardiente."
+     ],
+     [
+      "¡Hosanna!, hosanna al Hijo inmaculado,",
+      "Único Rey del universo entero,",
+      "Al que, de gloria eterna coronado,"
+     ],
+     [
+      "Siempre clemente, santo y justiciero,",
+      "Mirándoos con piedad, no os ha dejado",
+      "En las ondas morir del Ponto fiero."
+     ]
+    ],
+    "sub": "Soneto improvisado"
+   },
+   {
+    "t": "Una súplica",
+    "e": [
+     [
+      "El fruto soy de vuestro amor pasado,",
+      "Hechura vuestra soy, padre querido;",
+      "Vos me disteis el ser, yo lo he sabido,",
+      "Y a vuestras plantas me tenéis postrado."
+     ],
+     [
+      "¿Cuál delito de vos me ha separado?",
+      "¿Qué crimen contra vos he cometido?",
+      "¿La culpa tengo yo de haber nacido?",
+      "Para eso no me hubierais engendrado."
+     ],
+     [
+      "Que me reconozcáis solo os exijo,",
+      "Que mi existencia a vuestro pecho cuadre,",
+      "Que me miréis con un amor prolijo,"
+     ],
+     [
+      "Y aunque olvidéis a mi infelice madre,",
+      "No me neguéis el título de hijo,",
+      "Pues vos siempre, señor, seréis mi padre."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "Desencanto",
+    "e": [
+     [
+      "En otro tiempo vime colocado",
+      "Bajo el rico dosel de la alegría:",
+      "A un lado la ilusión leda tenía,",
+      "Y el divino placer al otro lado."
+     ],
+     [
+      "Entonces, en deleite enajenado,",
+      "Mi corazón sin padecer latía,",
+      "Y mi existencia plácida corría",
+      "Bajo un cielo bellísimo y dorado."
+     ],
+     [
+      "Pero todo voló cual débil humo,",
+      "Y hoy tenaz me persigue la desdicha",
+      "Y en bárbaro tormento me consumo."
+     ],
+     [
+      "Por eso ya no canto; y no te asombre,",
+      "Que si amor de los hombres es la dicha,",
+      "Ya no quiero la dicha de los hombres."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "A José Jacinto Milanés",
+    "e": [
+     [
+      "Salve a tu nombre, trovador preclaro,",
+      "De inspiración y de modestia lleno,",
+      "Más que las ondas del San Juan sereno,",
+      "Como el cielo de Cuba, terso y raro."
+     ],
+     [
+      "El Conde Alarcos, a tu patria caro,",
+      "Ensalza un vate de lisonja ajeno,",
+      "Como del Nilo al desemboque ameno",
+      "Cantaba Homero de Roseta el faro;"
+     ],
+     [
+      "Y Matanzas, después que te bendiga",
+      "Cual Grecia a los Esquines y Plutarcos,",
+      "Si el hado injusto a perecer te obliga,"
+     ],
+     [
+      "Viendo en ti sus Flumisbos, sus Inarcos,",
+      "Pondrá en tu losa una inscripción que diga:",
+      "«Aquí yace el autor del Conde Alarcos.»"
+     ]
+    ],
+    "sub": "Autor de «El conde Alarcos»"
+   },
+   {
+    "t": "A Grecia",
+    "e": [
+     [
+      "Como las olas de la mar sombría,",
+      "Tal es la libertad, pues por un lado",
+      "Un pueblo cubre, y deja abandonado",
+      "Otro pueblo a la horrenda tiranía."
+     ],
+     [
+      "Grecia fue centro del saber un día;",
+      "Muerto Alejandro, el griego degradado",
+      "Vio el país de los dioses subyugado,",
+      "Y del turco sufrió la ley impía."
+     ],
+     [
+      "Tornó a llenar su página en la historia;",
+      "Y si de Navarino en las arenas,",
+      "Al ver las llamas, símbolo de gloria,"
+     ],
+     [
+      "Que abrasaban las naves sarracenas,",
+      "Cantó la Grecia el himno de victoria,",
+      "Pasaron a Polonia sus cadenas."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "A Polonia",
+    "e": [
+     [
+      "Calma, nación heroica, tu agonía,",
+      "Y contempla, olvidando tus horrores,",
+      "Que mil pueblos se hicieron opresores",
+      "Y sufrieron después la tiranía."
+     ],
+     [
+      "Medio siglo cabal no ha todavía",
+      "Que en Moscú y Marengo tus señores,",
+      "Delante de los galos vencedores,",
+      "Abatieron sus águilas un día."
+     ],
+     [
+      "Si andando el tiempo con la Europa embiste",
+      "Horda inmensa de bárbaros armada",
+      "Y ves al zar doblar la frente triste,"
+     ],
+     [
+      "Exclamarás a su enemiga aliada:",
+      "«Esas son las cadenas que me diste;",
+      "Tuyas son, te las vuelvo, estoy vengada.»"
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "A Venecia",
+    "e": [
+     [
+      "Voló aquel tiempo, de la mar señora,",
+      "Que de Lepanto en la batalla fiera,",
+      "Descogida a los vientos tu bandera",
+      "Tremolaba, del turco vencedora;"
+     ],
+     [
+      "Desde el hercúleo Calpe hasta la aurora",
+      "Por tus naves el Ponto se cubriera;",
+      "Entonces fuiste como Albión guerrera,",
+      "Y como ella también conquistadora."
+     ],
+     [
+      "Mas ¡ay!, seguiste con presteza suma",
+      "El ejemplo fatal de Roma y Grecia;",
+      "Quizá el viajero que observar presuma"
+     ],
+     [
+      "Recorrerá la patria de Lucrecia,",
+      "Y al ver tus ruinas entre blanca espuma,",
+      "«He aquí», dirá, «los restos de Venecia»."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "Una lágrima de sangre",
+    "e": [
+     [
+      "César, al ver la testa descarnada",
+      "De Pompeyo, sintió mortal quebranto,",
+      "Y entre los pliegues de luciente manto",
+      "Veló su faz en lágrimas bañada."
+     ],
+     [
+      "Algún tiempo después, Roma, cansada",
+      "De tan larga opresión y oprobio tanto,",
+      "Hizo a Julio caer, lleno de espanto,",
+      "A los pies de su efigie laureada."
+     ],
+     [
+      "Al herir Bruto con el duro acero,",
+      "Saltó a la estatua de Pompeyo fría",
+      "Una gota con rumbo tan certero"
+     ],
+     [
+      "Que brotar de sus ojos parecía,",
+      "Pagando en sangre a su rival guerrero",
+      "El llanto que por él vertido había."
+     ]
+    ],
+    "sub": "Soneto"
+   },
+   {
+    "t": "Jicotencal",
+    "e": [
+     [
+      "Dispersas van por los campos",
+      "Las tropas de Moctezuma,",
+      "Lamentando de sus dioses",
+      "El poco favor y ayuda.",
+      "Mientras ceñida la frente",
+      "De azules y blancas plumas,",
+      "Sobre un palanquín de oro",
+      "Que finas perlas dibujan,",
+      "Tan brillantes, que la vista,",
+      "Herida del Sol, deslumbran,",
+      "Entra glorioso en Tlascala",
+      "El joven que de ellas triunfa.",
+      "Himnos le dan de victoria,",
+      "Y de aromas le perfuman",
+      "Guerreros que le rodean,",
+      "Y el pueblo que le circunda;",
+      "A que contestan alegres",
+      "Trescientas vírgenes puras:",
+      "—«Baldón y afrenta al vencido,",
+      "Loor y gloria al que triunfa.»—",
+      "Hasta la espaciosa plaza",
+      "Llega, donde le saludan",
+      "Los ancianos senadores",
+      "Y gracias mil le tributan.",
+      "Mas ¿por qué veloz el héroe",
+      "Atropellando la turba,",
+      "Del palanquín salta y vuela",
+      "Cual rayo que el éter surca?",
+      "Es, que ya del caracol",
+      "Que por los valles retumba,",
+      "A los prisioneros, «muerte...»",
+      "En eco sonante anuncia.",
+      "Suspende a lo lejos hórrida",
+      "La hoguera su llama fúlgida,",
+      "De humanas víctimas ávida",
+      "Que bajan sus frentes mustias.",
+      "Llega: los suyos al verle",
+      "Cambian en placer la furia,",
+      "Y de las enhiestas picas",
+      "Vuelven al suelo las puntas.",
+      "—«¡Perdón!»— exclama, y arroja",
+      "Su collar: los brazos cruzan",
+      "Aquellos míseros seres",
+      "Que vida por él disfrutan.",
+      "—«Tornad a México, esclavos;",
+      "Nadie vuestra marcha turba,",
+      "Y decid a vuestro dueño",
+      "Vencido ya veces muchas,",
+      "Que el joven Jicotencal",
+      "Crueldades como él no usa,",
+      "Ni con sangre de cautivos",
+      "Asesino el suelo inunda.",
+      "Que el cacique de Tlascala",
+      "Ni batir ni quemar gusta",
+      "Tropas dispersas e inermes,",
+      "Sino con armas, y juntas.",
+      "Que arme flecheros más bravos",
+      "Y me encontrará en la lucha,",
+      "Con solo una pica mía",
+      "Por cada trescientas suyas:",
+      "Que tema el instante aciago",
+      "Que mi enojo a punto suba;",
+      "Entonces, ni sobre el trono",
+      "Su vida estará segura:",
+      "Y que si los puentes corta",
+      "Porque no vaya en su busca,",
+      "Con cráneos de sus guerreros",
+      "Calzada haré en la Laguna.»—",
+      "Dijo, y marchóse al banquete",
+      "Dó está la nobleza junta,",
+      "Y el néctar de las palmeras",
+      "Entre víctores apura.",
+      "Siempre vencedor después",
+      "Vivió lleno de fortuna;",
+      "Mas como sobre la tierra",
+      "No hay dicha completa nunca,",
+      "Vinieron atrás los tiempos",
+      "Que eclipsaron su ventura,",
+      "Y fue tan triste su muerte,",
+      "Que aún hoy se ignora la tumba",
+      "De aquel ante cuya clava",
+      "Barreada de áureas puntas",
+      "Huyeron despavoridas",
+      "Las tropas de Moctezuma."
+     ]
+    ],
+    "sub": "Romance"
+   },
+   {
+    "t": "Mi casa",
+    "e": [
+     [
+      "Quiero a los que me procuren,",
+      "(Que hartos son por mi desgracia)",
+      "Para evitarles molestias,",
+      "Dar las señas de mi casa.",
+      "No indico calle ninguna;",
+      "Pues cual marabú que vaga",
+      "Errante por el desierto",
+      "Con su tienda de campaña,",
+      "Suelo mudarme a ocasiones",
+      "Tres veces a la semana;",
+      "Y así tengo por más cuerdo",
+      "Bosquejarles mi morada.",
+      "Supuesto que ella es la misma",
+      "Do quier que Plácido vaya,",
+      "Pintando la que ahora vivo,",
+      "Están las demás pintadas.",
+      "Cuando veáis una puerta",
+      "Que jamás esté cerrada,",
+      "(Porque donde nada existe",
+      "¿Para qué llaves ni aldabas?)",
+      "Dirigid la vista al centro,",
+      "Encontraréis una cama,",
+      "Tres sillas, que fueron nuevas",
+      "En tiempo de Doña Urraca,",
+      "Una mesa tan ruinosa",
+      "Que solo tiene tres patas;",
+      "En un cordel, que es la percha,",
+      "Veréis dos piezas colgadas;",
+      "¡Es mi ropa de más lujo",
+      "Para los Corpus y Pascuas!",
+      "Son dos camisas ¡oh amigos!",
+      "Guardaos bien de tocarlas.",
+      "Juro que en el Escorial",
+      "No hay más puertas y ventanas",
+      "Que claraboyas en ellas",
+      "Del hombro a la boca-manga.",
+      "No por eso presumáis",
+      "Que estén por el cuerpo sanas,",
+      "Básteos saber que un poeta",
+      "Las desterró de su arca.",
+      "De pantalones, ni indicios,",
+      "Porque el uno está de guardia",
+      "Y es centinela perpetuo",
+      "Mientras el otro se lava.",
+      "Veréis fijo en un rincón",
+      "Un perno de media vara,",
+      "Donde a guisa de despensa",
+      "Pende una pequeña jaba:",
+      "En ella está un peine roto,",
+      "Una escobilla pelada,",
+      "Y tres o cuatro mendrugos",
+      "De pan, que parecen balas.",
+      "Sin duda que algún ratón",
+      "Los embistió; mas la chanza",
+      "Le costó dejar tres dientes",
+      "Y emprender la retirada.",
+      "¡No vio que el pan de un poeta",
+      "El que de morderlo trata,",
+      "Debe tenerlo primero",
+      "Tres horas y media en agua!",
+      "Tengo por tintero un vaso",
+      "De la bodega inmediata,",
+      "Y el agua en una botella",
+      "Que con la vela se tapa.",
+      "No barro muy a menudo,",
+      "Porque una vecina anciana",
+      "Me presta su escoba vieja",
+      "Una vez al mes, y gracias.",
+      "Por eso, y porque me llena",
+      "La botella, no hay mañana",
+      "Que no me pida un soneto",
+      "Para saludar a Olalla,",
+      "A Rita, a Rosa, a Petrona,",
+      "A Celestina, a Mariana....",
+      "Pues, un soneto chiquito,",
+      "Que así a las décimas llama.",
+      "Amén de algunas colillas",
+      "De tabacos que me apaña,",
+      "Y cuando voy a la imprenta",
+      "Quiere siempre alguna estampa.",
+      "«¡Qué más estampa que tú!",
+      "Digo yo para mi capa,",
+      "Si eres la misma herejía",
+      "Que penas en cuerpo y alma.»",
+      "Varios duendes me visitan",
+      "Además de esta fantasma;",
+      "Unos que van a cobrarme",
+      "Sin ver que no tengo blanca,",
+      "Y otros que van a buscar",
+      "Sonetos por toneladas;",
+      "Nada me dan, y me piden,",
+      "Yo lo hago de buena gana;",
+      "Pero cuando llega el día",
+      "Que yo pido y no doy nada,",
+      "Ponen el grito en las nubes",
+      "Y olvidan la vez de marras.",
+      "Ahora tengo un penitente,",
+      "Que quiere le saque un drama,",
+      "Porque le mordió una oreja",
+      "Las otras noches su amada.",
+      "Diréis que ya mi discurso",
+      "Del propósito se aparta,",
+      "Quiero que estéis al corriente",
+      "De mis salidas y entradas.",
+      "Y pues ya sabéis las señas",
+      "Que distinguen la mi casa,",
+      "Id allá cuando queráis,",
+      "Pedidme lo que os dé gana;",
+      "Mas si yo os pido algún día",
+      "Porque pique la carpanta,",
+      "Y me salís con pretextos,",
+      "No vayáis nunca a mi casa."
+     ]
+    ],
+    "sub": "Romance"
+   },
+   {
+    "t": "Mi amor",
+    "e": [
+     [
+      "El diablo tentóme un día",
+      "A saber lo que es amor:",
+      "Digo que me tentó el diablo,",
+      "Y voy a dar la razón.",
+      "Dios no inspira cosas malas,",
+      "Y ésta tan mal me salió,",
+      "Que estoy medio condenado;",
+      "Luego no pudo ser Dios.",
+      "Como nunca las resultas",
+      "Un joven reflexionó,",
+      "Y yo era joven, sin juicio,",
+      "Y de ardiente complexión;",
+      "Convertido en un Tenorio",
+      "Me metí a galanteador,",
+      "Sin conocer a mi luna,",
+      "A mi estrella o a mi sol.",
+      "Vamos que después de muchas",
+      "Que me lanzaron un no,",
+      "Alcancé el sí de una iguana",
+      "Con sus picos de escorpión.",
+      "La hice quintillas, sonetos,",
+      "Octavas y... qué sé yo:",
+      "Ella al fin las aplaudía",
+      "Sin entender un renglón.",
+      "Gozamos de paz un año,",
+      "Por la sencilla razón",
+      "Que éramos feos y pobres,",
+      "Mandados a hacer los dos.",
+      "Mas Barrabás que no duerme,",
+      "Quiso que cierta ocasión",
+      "Me encontrase en un festín",
+      "Con María de la O.",
+      "Redonda como su nombre,",
+      "Sangrienta como Nerón,",
+      "Mujer, en fin, de ley brava...",
+      "Harto he dicho. Pues señor,",
+      "Encélaseme la niña,",
+      "Dióme arañazos, gritó:",
+      "Hubo accidentes, suspiros",
+      "Y males de corazón.",
+      "Salí del festín rabiando,",
+      "Arrecíesele el dolor,",
+      "Volví con tal de aliviarla,",
+      "Y entonces era peor.",
+      "Fuíme a dormir. Otro día,",
+      "Y un mes, y otro mes pasó:",
+      "Por un billete me dijo:",
+      "«Concluyóse nuestro amor.»",
+      "Como si fuera precisa",
+      "Aquesta declaración,",
+      "Para dar por terminada",
+      "Cosa que nunca existió.",
+      "Y cuando yo más alegre",
+      "Que una pascua en mi interior,",
+      "Por verme libre de ella",
+      "Le daba gracias a Dios;",
+      "Cáteme aquí a mi Eloísa",
+      "Inquiriendo cuáles son",
+      "Las jóvenes que visito,",
+      "Y si es a menudo o no.",
+      "No me deja a sol ni a sombra,",
+      "Es como una maldición,",
+      "Que a todas partes me sigue",
+      "Llenándome de terror.",
+      "Ahora que la he visto bien,",
+      "Es más fea que un dragón,",
+      "Y estoy por salirle huyendo",
+      "Lo menos hasta el Mogol.",
+      "Y después de verme en salvo,",
+      "Juro con solemne voz",
+      "Que no volveré en mis días",
+      "A probar lo que es amor."
+     ]
+    ],
+    "sub": "Romance"
+   },
+   {
+    "t": "El garrafón de Juana",
+    "e": [
+     [
+      "Tiene Juana un garrafón",
+      "Forrado de fina paja,",
+      "Que con un paño de olán",
+      "Sacude a tarde y mañana.",
+      "Su tapa imita una estrella",
+      "En cuyas seis puntas clava",
+      "Puchas de nardos, jazmines",
+      "Y adormideras rosadas.",
+      "Con galoncillos de oro",
+      "Envueltas tiene sus asas,",
+      "Y dellas penden graciosas",
+      "Pequeñas borlas de plata.",
+      "Le adorna los días festivos,",
+      "Para más lucir sus galas,",
+      "Con bellas moñas de cintas",
+      "Azules, rojas y blancas.",
+      "No sabe dónde ponerlo;",
+      "Con él sueña, ríe, habla,",
+      "Y está más hueca con él",
+      "Que Salomón con el Arca.",
+      "Cierta vez, como ella fuese",
+      "A ver una camarada,",
+      "Y yo a fuer de buen amigo",
+      "Quedé cuidando la casa;",
+      "Quise saber qué misterio",
+      "El favorito encerraba.",
+      "Llego, destapo, le alzo,",
+      "Le viro, y encuentro... ¡nada...!",
+      "Torné a taparle, y volví",
+      "A ponerle como estaba,",
+      "Reflexionando después",
+      "El capricho de la dama.",
+      "La comparé con el mundo,",
+      "Cuando inciensa y rinde parias",
+      "Al hombre que ve cercado",
+      "De oropel y pompa vana;",
+      "Mas si a examinar llegáis",
+      "El interior de su alma,",
+      "La hallaréis hueca, vacía",
+      "Como el garrafón de Juana."
+     ]
+    ],
+    "sub": "Romance"
    }
   ]
  }

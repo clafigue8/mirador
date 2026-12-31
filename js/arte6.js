@@ -2,6 +2,7 @@
    © Claudia Isabel Figueroa. Todos los derechos reservados. */
 {
   const {suelo} = window.MIRADOR_ARTE_H;
+  const palma = (x, y, h) => { let r = `<path d="M${x - 4} ${y}C${x - 6} ${y - h * .5} ${x + 2} ${y - h * .8} ${x} ${y - h}" stroke="#d8cdb6" stroke-width="${Math.max(5, h * .05)}" fill="none"/>`; for (let i = 0; i < 7; i++) { const a = -160 + i * 24, rad = a * Math.PI / 180, L = h * .32; r += `<path d="M${x} ${y - h}Q${x + Math.cos(rad) * L * .6} ${y - h + Math.sin(rad) * L * .6 - 10} ${x + Math.cos(rad) * L} ${y - h + Math.sin(rad) * L + 18}" stroke="#2f5d2a" stroke-width="${Math.max(3, h * .03)}" fill="none" stroke-linecap="round"/>`; } return r; };
   const chopo = (x, y, h, c) => `<rect x="${x - 3}" y="${y - h * .25}" width="6" height="${h * .25}" fill="#2b1d14"/><path d="M${x} ${y - h}C${x + h * .16} ${y - h * .7} ${x + h * .14} ${y - h * .35} ${x} ${y - h * .2}C${x - h * .14} ${y - h * .35} ${x - h * .16} ${y - h * .7} ${x} ${y - h}Z" fill="${c}"/>`;
   Object.assign(window.MIRADOR_MOTIVOS = window.MIRADOR_MOTIVOS || {}, {
     // La vega de Granada de noche: Sierra Nevada, chopos, una casa con veleta y la luna
@@ -42,6 +43,35 @@
       });
       p += w + `<text x="300" y="262" text-anchor="middle" font-family="DM Serif Display,Georgia,serif" font-size="64" fill="#5a1f2a">1927</text><path d="M276 352l24-14 24 14" stroke="#9c2f4b" stroke-width="5" fill="none"/>`;
       return p;
+    },
+    // El valle del Yumurí, en Matanzas: lomas, el río y palmas reales al amanecer
+    'placido-yumuri': P => {
+      let p = `<circle cx="600" cy="120" r="52" fill="#ffd98a" opacity=".95"/><circle cx="600" cy="120" r="80" fill="#ffd98a" opacity=".18"/>`;
+      p += `<path d="M0 250C120 170 220 160 320 220C400 150 520 140 640 210C700 180 760 175 800 190V450H0Z" fill="#3f6b3a"/><path d="M0 290C160 240 300 250 420 280C540 240 680 240 800 270V450H0Z" fill="#5a8a45"/>`;
+      p += `<path d="M330 450C350 400 300 360 360 330C420 300 470 310 520 290" stroke="#8fc3d6" stroke-width="16" fill="none" stroke-linecap="round"/>`;
+      p += suelo(P, 380) + palma(130, 380, 190) + palma(210, 386, 150) + palma(690, 378, 210) + palma(620, 390, 140) + palma(470, 300, 70) + palma(250, 286, 60);
+      return p;
+    },
+    // Un libro abierto con una lira y una flor de caña
+    'poesias-placido': P => {
+      let p = suelo(P, 372) + palma(90, 372, 170) + palma(720, 372, 190);
+      p += `<path d="M190 330C270 300 340 300 400 322C460 300 530 300 610 330V356C530 328 460 328 400 350C340 328 270 328 190 356Z" fill="#b99b72"/><path d="M206 318C280 290 340 290 398 312V340C340 318 280 318 206 346Z" fill="#fbf6ea"/><path d="M402 312C460 290 520 290 594 318V346C520 318 460 318 402 340Z" fill="#f3ecdc"/>`;
+      for (let i = 0; i < 5; i++) p += `<path d="M228 ${318 + i * 4}C280 ${300 + i * 4} 330 ${300 + i * 4} 380 ${312 + i * 4}" stroke="#9a8a72" stroke-width="2" fill="none" opacity=".5"/><path d="M420 ${312 + i * 4}C470 ${300 + i * 4} 520 ${300 + i * 4} 572 ${318 + i * 4}" stroke="#9a8a72" stroke-width="2" fill="none" opacity=".5"/>`;
+      p += `<path d="M340 270C320 190 350 120 400 112C450 120 480 190 460 270" stroke="#c9962b" stroke-width="12" fill="none" stroke-linecap="round"/><rect x="332" y="262" width="136" height="16" rx="6" fill="#a8771c"/><rect x="350" y="118" width="100" height="12" rx="6" fill="#a8771c"/>`;
+      for (let i = 0; i < 5; i++) p += `<line x1="${372 + i * 14}" y1="130" x2="${372 + i * 14}" y2="262" stroke="#f3e4b8" stroke-width="2"/>`;
+      p += `<path d="M520 300C540 240 560 180 590 120" stroke="#6b8f3a" stroke-width="5" fill="none"/>`;
+      for (let i = 0; i < 9; i++) p += `<path d="M590 ${120 + i * 6}c${-14 - i} ${-6} ${-18 - i} ${-20} ${-12} ${-30}" stroke="#e8dcc6" stroke-width="3" fill="none"/><path d="M590 ${120 + i * 6}c${14 + i} ${-6} ${18 + i} ${-20} ${12} ${-30}" stroke="#e8dcc6" stroke-width="3" fill="none"/>`;
+      return p;
+    },
+    // 1844: un ingenio de azúcar al anochecer y una escalera de madera vacía
+    'escalera-1844': P => {
+      let p = `<rect width="800" height="450" fill="#2a2236" opacity=".55"/><circle cx="150" cy="110" r="36" fill="#e9dcc0" opacity=".85"/>`;
+      p += suelo(P, 360);
+      p += `<rect x="520" y="200" width="200" height="150" fill="#5b4636"/><path d="M510 204L620 150L730 204Z" fill="#3e2f25"/><rect x="660" y="80" width="26" height="140" fill="#4a3a2e"/><path d="M672 78c-10-20 10-30 0-50 14 14 8 30 4 50" fill="#9aa0a6" opacity=".6"/>`;
+      for (let i = 0; i < 3; i++) p += `<rect x="${545 + i * 52}" y="250" width="26" height="40" fill="#e8b45a" opacity=".75"/>`;
+      p += `<g transform="rotate(-12 330 260)"><rect x="290" y="120" width="12" height="250" fill="#7a5a3a"/><rect x="368" y="120" width="12" height="250" fill="#7a5a3a"/>`;
+      for (let y = 145; y < 370; y += 32) p += `<rect x="290" y="${y}" width="90" height="9" fill="#93704a"/>`;
+      return p + `</g>`;
     }
   });
 }
