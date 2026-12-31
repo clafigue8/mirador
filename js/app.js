@@ -10,7 +10,12 @@
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
   const normC = c => (c.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()[0]) || c;
   const norm = s => [...String(s)].map(normC).join('');
-  const anio = y => y < 0 ? `${-y} a.C.` : y < 1000 ? `${y} d.C.` : String(y);
+  const miles = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0');
+  const anio = (y, corto) => {
+    if (y <= -1e6) { const m = Math.round(-y / 1e5) / 10; const t = miles(m).replace('.', ','); return corto ? `${t} M años` : `hace ${t} millones de años`; }
+    if (y < -10000) return corto ? `${miles(-y)} años` : `hace ${miles(-y)} años`;
+    return y < 0 ? `${-y} a.C.` : y < 1000 ? `${y} d.C.` : String(y);
+  };
   const arte = (a, cls) => MIRADOR_ARTE(a, cls);
   const textoDe = a => [a.t, a.res, ...(a.sec || []).map(s => s.join(' ')), ...(a.datos || []).map(d => d.join(' '))].join(' ');
   const barajar = l => { const r = l.slice(); for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
@@ -63,7 +68,7 @@
     </div></section>
     <section class="sabias band"><div class="in"><h2>¿Sabías que…?</h2><p id="dato">${esc(s.f)} <a href="#${s.a.id}">${esc(s.a.t)}</a></p><button class="btn" id="otro" style="background:#1b0d08;color:#fff">Otro dato</button></div></section>
     <section class="band"><div class="in atajos">
-      <a class="atajo" href="#linea-de-tiempo"><svg viewBox="0 0 54 54" aria-hidden="true"><path d="M6 27h42" stroke="#b5472f" stroke-width="4"/><circle cx="12" cy="27" r="6" fill="#b5472f"/><circle cx="27" cy="27" r="6" fill="#13806f"/><circle cx="42" cy="27" r="6" fill="#6a4c93"/></svg><div><h3>Línea de tiempo</h3><p>Del 3200 a.C. a hoy, con debates</p></div></a>
+      <a class="atajo" href="#linea-de-tiempo"><svg viewBox="0 0 54 54" aria-hidden="true"><path d="M6 27h42" stroke="#b5472f" stroke-width="4"/><circle cx="12" cy="27" r="6" fill="#b5472f"/><circle cx="27" cy="27" r="6" fill="#13806f"/><circle cx="42" cy="27" r="6" fill="#6a4c93"/></svg><div><h3>Línea de tiempo</h3><p>Del Big Bang a hoy, con debates</p></div></a>
       <a class="atajo" href="#mapa"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="22" fill="#1b6c80"/><path d="M14 20c6-6 14-4 16 2s-6 8-4 14-8 4-10-2 2-8-2-14zM34 14c6 2 10 8 8 14s-6 2-8-4-6-8 0-10z" fill="#e9dcb8"/><circle cx="24" cy="26" r="4" fill="#ff6a4d"/></svg><div><h3>Mapa del mundo</h3><p>Dónde ocurrió cada historia</p></div></a>
       <a class="atajo" href="#cuestionario"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="22" fill="#ff6a4d"/><text x="27" y="37" text-anchor="middle" font-family="DM Serif Display,Georgia,serif" font-size="30" fill="#1b0d08">?</text></svg><div><h3>Cuestionario</h3><p>Pon a prueba lo que sabes</p></div></a>
     </div></section>`;
@@ -110,7 +115,8 @@
         <div class="acciones">${puedeHablar ? `<button class="btn" id="oir" aria-pressed="false">${icono.oir}<span>Escuchar</span></button>` : ''}<button class="btn" id="fav" aria-pressed="${esFav}">${icono.fav}<span>${esFav ? 'En favoritos' : 'Guardar'}</span></button></div></div></header>
       <div class="band"><div class="in art">
         <div>
-          ${a.sec.map(s => `<section><h2>${esc(s[0])}</h2><p>${esc(s[1])}</p></section>`).join('')}
+          ${a.sec.map(s => `<section><h2>${esc(s[0])}</h2>${s[1].split(/\n\n+/).map(p => `<p>${esc(p)}</p>`).join('')}</section>`).join('')}
+          ${a.fu && a.fu.length ? `<section class="fuentes"><h2>Fuentes consultadas</h2><ul>${a.fu.map(f => `<li>${esc(f)}</li>`).join('')}</ul></section>` : ''}
           ${a.ev && a.ev.length ? `<section><h2>Fechas clave</h2><ul class="eventos">${a.ev.map(e => `<li><b>${esc(anio(e[0]))}</b><span>${esc(e[1])}</span></li>`).join('')}</ul><p style="margin-top:8px"><a href="#linea-de-tiempo">Ver en la línea de tiempo</a></p></section>` : ''}
           ${a.q ? `<section class="prueba" id="prueba"><h2>Pon a prueba</h2><p class="q">${esc(a.q[0])}</p><div class="opciones">${opciones.map((o, k) => `<button data-ok="${o.ok ? 1 : 0}">${esc(o.o)}</button>`).join('')}</div><p class="resultado" aria-live="polite"></p></section>` : ''}
           <div class="vecinos"><a href="#${ant.id}">← ${esc(ant.t)}</a><a href="#${sig.id}">${esc(sig.t)} →</a></div><p class="otro-azar"><a class="btn" href="#azar" style="background:var(--c);color:#fff">Elegir otro tema al azar</a></p>
@@ -146,12 +152,12 @@
 
   /* Línea de tiempo: una sola línea, con fichas que se despliegan */
   let filtroT = 'todos';
-  const ERAS = [['Antigüedad', -1e5, 476], ['Edad Media', 477, 1491], ['Edad Moderna', 1492, 1788], ['Edad Contemporánea', 1789, 1e5]];
+  const ERAS = [['Orígenes', -1e11, -7000001], ['Prehistoria', -7000000, -3201], ['Antigüedad', -3200, 476], ['Edad Media', 477, 1491], ['Edad Moderna', 1492, 1788], ['Edad Contemporánea', 1789, 1e5]];
   function sucesos() {
     const S = (window.MIRADOR.sucesos || []).map(s => ({y: s.y, t: s.t, d: s.d || '', cat: s.cat, debate: s.debate || null, a: s.a ? A.find(x => x.id === s.a) : null}));
     A.forEach(a => (a.ev || []).forEach(e => {
       const pal = x => new Set(norm(x).split(/[^a-z0-9]+/).filter(w => w.length > 5));
-      if (S.some(s => s.y === e[0] && s.a && (s.a.id === a.id || [...pal(e[1])].some(w => pal(s.t).has(w))))) return;
+      if (S.some(s => s.y === e[0] && ((s.a && s.a.id === a.id) || [...pal(e[1])].some(w => pal(s.t).has(w))))) return;
       S.push({y: e[0], t: e[1], d: '', cat: a.cat, debate: null, a});
     }));
     return S.sort((x, y) => x.y - y.y || (x.debate ? 0 : 1) - (y.debate ? 0 : 1));
@@ -177,7 +183,7 @@
         const marca = era !== eraPrev ? `<li class="hito" id="era-${ERAS.findIndex(x => x[0] === era)}"><span>${esc(era)}</span></li>` : '';
         eraPrev = era; return marca + ficha(e);
       }).join('');
-      document.getElementById('riel').innerHTML = lista.map(e => `<button data-i="${e.i}" style="--c:${tema(e.cat).c}" aria-label="${esc(anio(e.y) + ': ' + e.t)}"><span class="pt${e.debate ? ' deb' : ''}"></span><span class="a">${esc(anio(e.y))}</span></button>`).join('');
+      document.getElementById('riel').innerHTML = lista.map(e => `<button data-i="${e.i}" style="--c:${tema(e.cat).c}" aria-label="${esc(anio(e.y) + ': ' + e.t)}"><span class="pt${e.debate ? ' deb' : ''}"></span><span class="a">${esc(anio(e.y, true))}</span></button>`).join('');
       document.getElementById('cuenta').textContent = `${lista.length} ${lista.length === 1 ? 'suceso' : 'sucesos'}`;
       document.querySelectorAll('#filtrosT button').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === filtroT));
       document.querySelectorAll('#erasT button').forEach(b => b.hidden = !document.getElementById('era-' + b.dataset.e));
@@ -188,7 +194,7 @@
       li.scrollIntoView({behavior: 'smooth', block: 'start'});
       const b = document.querySelector(`#riel button[data-i="${i}"]`); if (b) b.scrollIntoView({behavior: 'smooth', inline: 'center', block: 'nearest'});
     };
-    vista.innerHTML = `<section class="band cabtema" style="--c:#b5472f"><div class="in"><h1>Línea de tiempo</h1><p>${ev.length} momentos de la historia y la cultura en una sola línea, del más antiguo al más reciente. Toca uno para desplegarlo. Los ${nDeb} marcados como debate muestran las distintas posturas.</p></div></section>
+    vista.innerHTML = `<section class="band cabtema" style="--c:#b5472f"><div class="in"><h1>Línea de tiempo</h1><p>${ev.length} momentos en una sola línea, del Big Bang a hoy. Toca uno para desplegarlo. Los ${nDeb} marcados como debate muestran las distintas posturas.</p></div></section>
     <div class="riel-caja"><div class="in"><div class="riel scroll" id="riel"></div></div></div>
     <section class="band" style="padding-top:10px"><div class="in">
       <div class="filtros scroll" id="filtrosT"><button data-t="todos">Todos</button><button data-t="debates" style="--c:#c63d22">Debates</button>${usados.map(t => `<button data-t="${t.id}" style="--c:${t.c}">${esc(t.n)}</button>`).join('')}</div>
@@ -311,7 +317,7 @@
   /* Navegación */
   const marcarNav = h => document.querySelectorAll('#nav a').forEach(a => { if (a.getAttribute('href') === '#' + h) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   let ultimoArt = null;
-  const azar = () => { const pool = A.filter(a => a.id !== ultimoArt); return (pool.length ? pool : A)[Math.floor(Math.random() * (pool.length || A.length))]; };
+  const azar = () => { const pool = A.filter(a => a.id !== ultimoArt && a.cat !== 'paises'); return (pool.length ? pool : A)[Math.floor(Math.random() * (pool.length || A.length))]; };
   function ruta() {
     try { if ('speechSynthesis' in window) speechSynthesis.cancel(); } catch (e) {}
     const h = decodeURIComponent(location.hash.slice(1)) || 'inicio';

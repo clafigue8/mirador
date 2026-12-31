@@ -218,3 +218,4 @@ main{min-height:70vh;outline:none}
 #pie summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
 mark{background:#ffd34d;color:#13212a;border-radius:3px;padding:0 2px}
 @media(prefers-reduced-motion:no-preference){.tarjeta,.tema,.atajo{transition:transform .15s}.tarjeta:hover,.tema:hover,.atajo:hover{transform:translateY(-3px)}}
+.fuentes ul{margin:0;padding-left:18px;font-size:14px;line-height:1.5;opacity:.85}.fuentes h2{font-size:18px}

@@ -22,6 +22,7 @@
   const suelo = (P, y = 340) => `<path d="M0 ${y}C220 ${y - 22} 520 ${y + 14} 800 ${y - 10}V450H0Z" fill="${P.g}"/>`;
   const arbol = (x, y, s, c, t) => `<rect x="${x - 3 * s}" y="${y - 30 * s}" width="${6 * s}" height="${30 * s}" fill="${t}"/><circle cx="${x}" cy="${y - 42 * s}" r="${22 * s}" fill="${c}"/><circle cx="${x - 14 * s}" cy="${y - 30 * s}" r="${15 * s}" fill="${c}"/><circle cx="${x + 15 * s}" cy="${y - 31 * s}" r="${16 * s}" fill="${c}"/>`;
 
+  window.MIRADOR_ARTE_H = {estrellas, cerros, suelo, arbol};
   const M = {
     'piramide-maya': P => {
       let p = '';
@@ -254,7 +255,7 @@
       for (let y = 25; y <= 450; y += 50) red += `<path d="M0 ${y}H800" stroke="#fff" stroke-opacity=".18"/>`;
       cuerpo = red + `<g transform="translate(330 25) scale(1)"><path d="${d}" fill="#0f3d61" opacity=".35" transform="translate(10 12)"/><path d="${d}" fill="${P.luz}" stroke="#0f3d61" stroke-width="2.5" stroke-linejoin="round"/></g><circle cx="140" cy="120" r="60" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/><path d="M140 70v100M90 120h100" stroke="#fff" stroke-width="2" opacity=".6"/><path d="M140 72l8 22h-16z" fill="#ff6a4d"/>`;
     } else {
-      const f = M[a.arte && a.arte.m] || M.planetas;
+      const m = a.arte && a.arte.m, f = M[m] || (window.MIRADOR_MOTIVOS || {})[m] || M.planetas;
       const r = f(P, a);
       if (typeof r === 'string') cuerpo = r; else { cuerpo = r.svg; defs = r.defs || ''; cielo = r.cielo; sinCielo = r.sinCielo; noche = r.noche; }
     }
