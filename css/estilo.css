@@ -280,3 +280,6 @@ mark{background:#ffd34d;color:#13212a;border-radius:3px;padding:0 2px}
 .firma{font-size:15px;opacity:.85;border-top:1px solid var(--linea);padding-top:12px}
 .cabtema .scroll{overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
 .cabtema .scroll a{flex:none;white-space:nowrap}
+.aviso-voz{margin:10px 0 0;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.92);color:#5e2c1b;font-size:.92rem;max-width:44rem}
+.nota-voz{margin:8px 0 0;font-size:.85rem;opacity:.85}
+.lect .aviso-voz{background:#fff3e6;color:#5e2c1b}

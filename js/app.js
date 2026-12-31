@@ -98,6 +98,55 @@
 
   /* Artículo */
   let voz = null;
+  /* Lectura en voz alta: texto partido en frases, en cola, con avisos si no arranca */
+  const esIOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  let voces = [];
+  const cargarVoces = () => { try { voces = speechSynthesis.getVoices() || []; } catch (e) { voces = []; } };
+  if ('speechSynthesis' in window) { cargarVoces(); try { speechSynthesis.addEventListener('voiceschanged', cargarVoces); } catch (e) {} }
+  const vozEs = () => { if (!voces.length) cargarVoces(); const es = voces.filter(v => /^es/i.test(v.lang)); return es.find(v => /es[-_](MX|US|419)/i.test(v.lang)) || es.find(v => /es[-_]ES/i.test(v.lang)) || es[0] || null; };
+  const SUP = { '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9', '⁻': 'menos ' };
+  function paraVoz(t) {
+    return String(t)
+      .replace(/^(### |• )/gm, '').replace(/^ƒ .*$/gm, '')
+      .replace(/([0-9a-zA-Z)])([⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+)/g, (m, b, e) => b + ' elevado a ' + e.split('').map(c => SUP[c]).join('') + ' ')
+      .replace(/²/g, ' al cuadrado').replace(/³/g, ' al cubo')
+      .replace(/\s*×\s*/g, ' por ').replace(/\s*≈\s*/g, ' aproximadamente ').replace(/\s*±\s*/g, ' más o menos ')
+      .replace(/\s*≤\s*/g, ' menor o igual que ').replace(/\s*≥\s*/g, ' mayor o igual que ').replace(/\s*→\s*/g, ', ')
+      .replace(/(\d)\s*%/g, '$1 por ciento').replace(/\s*\/\s*/g, ' entre ').replace(/[«»"“”*_#|<>{}\[\]]/g, '')
+      .replace(/\s+/g, ' ').trim();
+  }
+  function trozos(texto) {
+    const frases = paraVoz(texto).match(/[^.!?;:]+[.!?;:]*\s*/g) || [];
+    const out = []; let cur = '';
+    for (const f of frases) { if ((cur + f).length > 220 && cur) { out.push(cur.trim()); cur = ''; } cur += f; }
+    if (cur.trim()) out.push(cur.trim());
+    return out.filter(x => /[a-záéíóúñü0-9]/i.test(x));
+  }
+  let lecturaId = 0, colaVoz = [];
+  function leerEnVoz(btn, texto, aviso) {
+    const span = btn.querySelector('span');
+    const poner = (on, etiqueta) => { btn.setAttribute('aria-pressed', on ? 'true' : 'false'); span.textContent = etiqueta || (on ? 'Detener' : 'Escuchar'); };
+    const decir = m => { if (aviso) { aviso.textContent = m; aviso.hidden = !m; } };
+    if (btn.getAttribute('aria-pressed') === 'true') { lecturaId++; colaVoz = []; try { speechSynthesis.cancel(); } catch (e) {} poner(false); decir(''); return; }
+    const id = ++lecturaId;
+    try { speechSynthesis.cancel(); } catch (e) {}
+    const partes = trozos(texto);
+    if (!partes.length) { decir('No hay texto para leer.'); return; }
+    const v = vozEs(); let empezo = false;
+    colaVoz = partes.map((t, i) => {
+      const u = new SpeechSynthesisUtterance(t);
+      u.lang = v ? v.lang : 'es-MX'; if (v) u.voice = v; u.rate = 1;
+      u.onstart = () => { if (id !== lecturaId) return; if (!empezo) { empezo = true; poner(true); decir(esIOS ? 'Si no oyes nada, revisa que el iPhone no esté en silencio y sube el volumen.' : ''); } };
+      u.onerror = e => { if (id !== lecturaId || (e && (e.error === 'interrupted' || e.error === 'canceled'))) return; lecturaId++; poner(false); decir('La voz del dispositivo falló (' + ((e && e.error) || 'error') + '). Prueba de nuevo.'); };
+      if (i === partes.length - 1) u.onend = () => { if (id !== lecturaId) return; poner(false); decir(''); };
+      return u;
+    });
+    poner(true, 'Preparando…'); decir('');
+    try { colaVoz.forEach(u => speechSynthesis.speak(u)); if (speechSynthesis.paused) speechSynthesis.resume(); }
+    catch (e) { poner(false); decir('Este navegador no permite leer en voz alta.'); return; }
+    setTimeout(() => { if (id === lecturaId && !empezo) { if (speechSynthesis.speaking) { poner(true); decir(esIOS ? 'Está leyendo. Si no oyes nada, quita el modo silencio del iPhone y sube el volumen.' : 'Está leyendo. Si no oyes nada, revisa el volumen.'); } else { lecturaId++; poner(false); decir('La voz no arrancó. ' + (esIOS ? 'Quita el modo silencio, sube el volumen y vuelve a tocar Escuchar.' : 'Revisa el volumen y vuelve a intentarlo.')); } } }, 3500);
+  }
+  const avisoVoz = () => `<p class="aviso-voz" hidden></p>${esIOS ? '<p class="nota-voz">En iPhone, la voz no se oye si el teléfono está en silencio.</p>' : ''}`;
   // Texto de una sección: párrafos, subtítulos (### ), fórmulas (ƒ ) y listas (• )
   function cuerpo(txt) {
     return txt.split(/\n\n+/).map(b => {
@@ -125,7 +174,7 @@
     vista.innerHTML = `<article style="--c:${t.c}">
       <div class="art-hero">${arte(a)}</div>
       <header class="band art-tit"><div class="in"><a class="chip" href="#tema-${t.id}" style="background:#ffffff2e;text-decoration:none">${esc(t.n)}</a><h1>${esc(a.t)}</h1><p>${esc(a.res)}</p><p class="lectura">Lectura de unos ${Math.max(1, Math.round(palabras(a) / 200))} min</p>
-        <div class="acciones">${puedeHablar ? `<button class="btn" id="oir" aria-pressed="false">${icono.oir}<span>Escuchar</span></button>` : ''}<button class="btn" id="fav" aria-pressed="${esFav}">${icono.fav}<span>${esFav ? 'En favoritos' : 'Guardar'}</span></button>${a.lee ? `<a class="btn" href="#${a.lee}">Leer los poemas</a>` : ''}</div></div></header>
+        <div class="acciones">${puedeHablar ? `<button class="btn" id="oir" aria-pressed="false">${icono.oir}<span>Escuchar</span></button>` : ''}<button class="btn" id="fav" aria-pressed="${esFav}">${icono.fav}<span>${esFav ? 'En favoritos' : 'Guardar'}</span></button>${a.lee ? `<a class="btn" href="#${a.lee}">Leer los poemas</a>` : ''}</div>${puedeHablar ? avisoVoz() : ''}</div></header>
       <div class="band"><div class="in art">
         <div>
           ${a.sec.length >= 3 ? `<nav class="indice-art" aria-label="En este artículo"><h2>En este artículo</h2><ol>${a.sec.map((s, k) => `<li><button type="button" data-s="${k}">${esc(s[0])}</button></li>`).join('')}${a.fu && a.fu.length ? `<li><button type="button" data-s="fu">Fuentes consultadas</button></li>` : ''}</ol></nav>` : ''}
@@ -154,16 +203,7 @@
     const fb = document.getElementById('fav');
     fb.onclick = () => { const k = favs.indexOf(a.id); if (k < 0) favs.push(a.id); else favs.splice(k, 1); guardarFavs(); const on = k < 0; fb.setAttribute('aria-pressed', on); fb.querySelector('span').textContent = on ? 'En favoritos' : 'Guardar'; };
     const ob = document.getElementById('oir');
-    if (ob) ob.onclick = () => {
-      try {
-        if (speechSynthesis.speaking) { speechSynthesis.cancel(); ob.setAttribute('aria-pressed', 'false'); ob.querySelector('span').textContent = 'Escuchar'; return; }
-        voz = new SpeechSynthesisUtterance([a.t, a.res, ...a.sec.map(s => s[0] + '. ' + s[1].replace(/^(### |ƒ |• )/gm, ''))].join('. '));
-        voz.lang = 'es-ES';
-        const v = speechSynthesis.getVoices().find(v => /^es/i.test(v.lang)); if (v) voz.voice = v;
-        voz.onend = () => { ob.setAttribute('aria-pressed', 'false'); ob.querySelector('span').textContent = 'Escuchar'; };
-        speechSynthesis.speak(voz); ob.setAttribute('aria-pressed', 'true'); ob.querySelector('span').textContent = 'Detener';
-      } catch (e) { ob.querySelector('span').textContent = 'Sin voz disponible'; }
-    };
+    if (ob) ob.onclick = () => leerEnVoz(ob, [a.t, a.res, ...a.sec.map(x => x[0] + '. ' + x[1])].join('. \n'), vista.querySelector('.aviso-voz'));
     const vm = vista.querySelector('[data-ver]'); if (vm) vm.onclick = () => { elegido = a.id; };
   }
 
@@ -334,11 +374,13 @@
     const pie = [p.fecha, p.lugar].filter(Boolean).join(' · ');
     vista.innerHTML = `<article class="band lect" style="--c:${colLit}"><div class="in">
       <p class="mini-lect"><a href="#lecturas">Lecturas</a> › <a href="#lecturas/${l.id}">${esc(l.t)}</a> · ${k + 1} de ${n}</p>
-      <header><h1>${esc(p.t)}</h1>${p.sub ? `<p class="sub">${esc(p.sub)}</p>` : ''}${pie ? `<p class="fecha">${esc(pie)}</p>` : ''}${p.ded ? `<p class="ded">${esc(p.ded)}</p>` : ''}<p class="fecha">${dp}</p>${p.nota ? `<p class="nota-poema">${esc(p.nota)}</p>` : ''}</header>
+      <header><h1>${esc(p.t)}</h1>${p.sub ? `<p class="sub">${esc(p.sub)}</p>` : ''}${pie ? `<p class="fecha">${esc(pie)}</p>` : ''}${p.ded ? `<p class="ded">${esc(p.ded)}</p>` : ''}<p class="fecha">${dp}</p>${p.nota ? `<p class="nota-poema">${esc(p.nota)}</p>` : ''}${'speechSynthesis' in window ? `<div class="acciones-lect"><button class="btn" id="oir" aria-pressed="false">${icono.oir}<span>Escuchar</span></button></div>${avisoVoz()}` : ''}</header>
       <div class="poema">${p.e.map(e => `<p>${e.map(v => /^([IVX]+(\. .+)?|· · ·)$/.test(v) ? `<b class="num">${esc(v)}</b>` : esc(v)).join('<br>')}</p>`).join('')}</div>
       <p class="firma">${esc(l.autor)}, ${esc(l.t)} (${l.anio}). ${dp}</p>
       <nav class="vecinos">${ant ? `<a href="#lecturas/${l.id}/${k}">← ${esc(ant.t)}</a>` : `<a href="#lecturas/${l.id}">← Índice</a>`}${sig ? `<a href="#lecturas/${l.id}/${k + 2}">${esc(sig.t)} →</a>` : `<a href="#lecturas/${l.id}">Índice →</a>`}</nav>
     </div></article>`;
+    const ob = document.getElementById('oir');
+    if (ob) ob.onclick = () => leerEnVoz(ob, p.t + '.\n' + p.e.map(e => e.filter(v => !/^(· · ·)$/.test(v)).join(',\n')).join('.\n'), vista.querySelector('.aviso-voz'));
   }
 
   /* Búsqueda */
@@ -374,7 +416,7 @@
   let ultimoArt = null;
   const azar = () => { const pool = A.filter(a => a.id !== ultimoArt && a.cat !== 'paises'); return (pool.length ? pool : A)[Math.floor(Math.random() * (pool.length || A.length))]; };
   function ruta() {
-    try { if ('speechSynthesis' in window) speechSynthesis.cancel(); } catch (e) {}
+    lecturaId++; colaVoz = []; try { if ('speechSynthesis' in window) speechSynthesis.cancel(); } catch (e) {}
     const h = decodeURIComponent(location.hash.slice(1)) || 'inicio';
     let nav = h, titulo = '';
     if (h === 'azar') { location.replace('#' + azar().id); return; }
