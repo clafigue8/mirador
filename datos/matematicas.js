@@ -394,7 +394,7 @@ MIRADOR.agregar([
   "graf": [
    4,
    "intervalos",
-   "Pruébalo tú: cien muestras, cien intervalos"
+   "Pruébalo tú: cincuenta muestras, cincuenta intervalos"
   ],
   "ev": [
    [
