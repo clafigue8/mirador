@@ -31,7 +31,7 @@
         }
         svg.innerHTML = h;
         const vpp = vp + fp ? vp / (vp + fp) : 0;
-        res.innerHTML = `De cada mil, dan positivo unas <b>${Math.round(vp + fp)}</b> personas, y de ellas solo <b>${Math.round(vp)}</b> están enfermas. Un positivo acierta el <b>${pct(vpp)}</b> de las veces.`;
+        res.innerHTML = `De cada mil, dan positivo unas <b>${Math.round(vp + fp)}</b> personas, y de ellas ${vpp < 0.5 ? "solo " : ""}<b>${Math.round(vp)}</b> están enfermas. Un positivo acierta el <b>${pct(vpp)}</b> de las veces.`;
       });
     },
 
