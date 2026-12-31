@@ -5,12 +5,15 @@
   Object.assign(window.MIRADOR_MOTIVOS = window.MIRADOR_MOTIVOS || {}, {
     // Montañas andinas con terrazas de cultivo y un muro de piedra ajustada
     'andes-inca': P => {
-      let p = `<circle cx="640" cy="90" r="40" fill="${P.sol}"/>`;
-      p += `<path d="M0 260L120 150 220 210 330 90 450 200 560 120 680 210 800 160V450H0Z" fill="#7d6a5a"/><path d="M290 125L330 90 372 128 348 118 330 132 310 120Z" fill="#f4f1ea"/>`;
-      for (let i = 0; i < 7; i++) { const y = 230 + i * 26, w = 260 + i * 70; p += `<path d="M${400 - w / 2} ${y}h${w}v26h-${w}z" fill="${i % 2 ? '#5f8a3a' : '#6f9a44'}"/><rect x="${400 - w / 2}" y="${y}" width="${w}" height="5" fill="#8b7a62"/>`; }
-      let x = 70; const y0 = 368;
-      for (let r = 0; r < 3; r++) { x = 70 + (r % 2) * 18; while (x < 330) { const w = 34 + ((x * 7 + r * 13) % 20); p += `<rect x="${x}" y="${y0 + r * 24}" width="${w - 3}" height="21" rx="5" fill="#b3a38c" stroke="#7a6c58" stroke-width="2"/>`; x += w; } }
-      p += `<path d="M180 368l20-56h40l20 56z" fill="#3a2f26"/>`;
+      let p = `<circle cx="650" cy="80" r="38" fill="${P.sol}"/>`;
+      p += `<path d="M0 230L110 130 200 190 300 70 420 200 520 110 640 190 800 140V450H0Z" fill="#8a7765"/><path d="M265 112L300 70 338 114 318 104 300 118 282 106Z" fill="#f4f1ea"/>`;
+      p += `<path d="M380 450C420 330 480 220 560 150C620 200 700 230 800 240V450Z" fill="#6c8a45"/>`;
+      for (let i = 0; i < 8; i++) { const y = 190 + i * 22; p += `<path d="M${470 - i * 14} ${y + 26}C${560} ${y - 6} ${680} ${y + 8} 800 ${y + 22}" stroke="#8b7a62" stroke-width="5" fill="none"/><path d="M${470 - i * 14} ${y + 31}C${560} ${y - 1} ${680} ${y + 13} 800 ${y + 27}" stroke="${i % 2 ? '#7fa24f' : '#5f8236'}" stroke-width="6" fill="none"/>`; }
+      p += `<path d="M0 300C120 292 260 296 380 304V450H0Z" fill="#7a6650"/>`;
+      let x; const y0 = 214;
+      for (let r = 0; r < 4; r++) { x = 40 + (r % 2) * 18; while (x < 330) { const w = 36 + ((x * 7 + r * 13) % 22); p += `<rect x="${x}" y="${y0 + r * 22}" width="${w - 3}" height="19" rx="5" fill="#b8a78e" stroke="#7a6c58" stroke-width="2"/>`; x += w; } }
+      p += `<path d="M160 302l14-74h36l14 74z" fill="#3a2f26"/><path d="M262 262l6-30h20l6 30z" fill="#3a2f26"/><path d="M84 262l6-30h20l6 30z" fill="#3a2f26"/>`;
+      p += `<path d="M30 214L180 170 345 214Z" fill="#a98a4e"/>`;
       return p;
     },
     // Barco fenicio con proa de caballo, vela cuadrada y las primeras letras del alfabeto griego, heredero del fenicio
