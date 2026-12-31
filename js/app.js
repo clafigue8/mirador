@@ -44,7 +44,7 @@
 
   function inicio() {
     const del = A[hoy() % A.length], td = tema(del.cat), s = datoAzar(), nT = new Set(A.map(a => a.cat)).size;
-    const nEv = A.reduce((n, a) => n + (a.ev || []).length, 0);
+    const nEv = sucesos().length;
     vista.innerHTML = `
     <section class="hero band"><div class="in">
       <div><h1>Mirador</h1><p class="lema">Historias, ciencia, países, personajes y leyendas en una sola enciclopedia.</p>
