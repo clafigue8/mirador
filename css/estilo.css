@@ -181,8 +181,8 @@ main{min-height:70vh;outline:none}
 /* Mapa */
 .mapa-caja{position:relative;background:light-dark(#cfe6ef,#10303a);border-radius:18px;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
 .mapa-caja svg{display:block;width:100%;height:auto;cursor:grab}
-.mapa-caja .pais{fill:light-dark(#f4efe1,#2a4048);stroke:light-dark(#b9c9cc,#10303a);stroke-width:.5}
-.mapa-caja .pais.dest{fill:light-dark(#ffd8cc,#6b3a30)}
+.mapa-caja .pais,.minimapa .pais{fill:light-dark(#f4efe1,#2a4048);stroke:light-dark(#b9c9cc,#10303a);stroke-width:.5}
+.mapa-caja .pais.dest,.minimapa .pais.dest{fill:light-dark(#ffd8cc,#6b3a30)}
 .mapa-caja .esf{fill:none;stroke:light-dark(#9cc3d0,#24505e)}
 .pin{cursor:pointer}
 .pin circle.p{stroke:#fff;stroke-width:2}
