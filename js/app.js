@@ -100,7 +100,7 @@
   // Texto de una sección: párrafos, subtítulos (### ), fórmulas (ƒ ) y listas (• )
   function cuerpo(txt) {
     return txt.split(/\n\n+/).map(b => {
-      if (b.startsWith('### ')) return `<h3>${esc(b.slice(4))}</h3>`;
+      if (b.startsWith('### ')) { const [h, ...r] = b.slice(4).split('\n'); return `<h3>${esc(h)}</h3>` + (r.length ? cuerpo(r.join('\n')) : ''); }
       if (b.startsWith('ƒ ')) return `<div class="formula" role="math" tabindex="0">${b.slice(2).split('\n').map(l => `<div>${esc(l.replace(/^ƒ /, ''))}</div>`).join('')}</div>`;
       if (b.startsWith('• ')) return `<ul class="puntos">${b.split('\n').map(l => `<li>${esc(l.replace(/^• /, ''))}</li>`).join('')}</ul>`;
       return `<p>${esc(b)}</p>`;
