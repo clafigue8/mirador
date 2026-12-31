@@ -31,7 +31,7 @@
     'pluma-velero': P => {
       let p = `<circle cx="560" cy="120" r="40" fill="${P.sol}"/>`;
       p += `<path d="M0 250C200 244 500 256 800 246V450H0Z" fill="#5f8aa8"/><path d="M0 300c240-8 520 8 800-4" stroke="#9cc4da" stroke-width="2" fill="none"/>`;
-      p += `<g transform="translate(560 244) scale(.8)"><path d="M-40 0h80l-10 12h-60z" fill="#4a3a30"/><path d="M0 0v-70l34 62z" fill="#f4ead6"/><path d="M-4 -64v60l-26-4z" fill="#efe2c8"/></g>`;
+      p += `<g transform="translate(680 244) scale(.8)"><path d="M-40 0h80l-10 12h-60z" fill="#4a3a30"/><path d="M0 0v-70l34 62z" fill="#f4ead6"/><path d="M-4 -64v60l-26-4z" fill="#efe2c8"/></g>`;
       p += `<path d="M120 450l40-150h300l-20 150z" fill="#f4ead6"/>`;
       for (let y = 320; y < 440; y += 18) p += `<path d="M${165 - (y - 300) * .25} ${y}h${240}" stroke="#7a5a40" stroke-width="2" opacity=".55"/>`;
       p += `<g transform="translate(430 300) rotate(30)"><path d="M0 0c20-60 50-120 90-170-10 60-40 120-80 170z" fill="#fff"/><path d="M0 0l60-110" stroke="#c9b48c" stroke-width="2"/><path d="M0 0l-8 24" stroke="#2b2b2b" stroke-width="4"/></g>`;
@@ -41,7 +41,7 @@
     'cadena-rota-pluma': P => {
       let p = `<circle cx="640" cy="96" r="32" fill="${P.sol}"/>` + cerros(P);
       p += suelo(P, 300);
-      p += `<g transform="translate(560 290)"><path d="M-80 0l20-40h160l-20 40z" fill="#3a2a20"/><path d="M-60 -40l20-150M60 -40l20-150" stroke="#3a2a20" stroke-width="8"/><path d="M-50 -190h140v20h-140z" fill="#3a2a20"/></g>`;
+      for (let x = 470; x < 800; x += 22) p += `<path d="M${x} 300c-4-60 6-110 0-160" stroke="#6f9a4a" stroke-width="6" fill="none"/><path d="M${x} ${180 + (x % 3) * 10}c20-14 34-10 40 0M${x} ${220 + (x % 2) * 10}c-20-14-34-10-40 0" stroke="#7fae58" stroke-width="5" fill="none"/>`;
       p += `<g transform="translate(200 380)" fill="none" stroke="#5c5753" stroke-width="12"><ellipse cx="0" cy="0" rx="30" ry="20"/><ellipse cx="50" cy="0" rx="26" ry="18" transform="rotate(30 50 0)"/><path d="M90 6c14 4 26-6 24-18"/><path d="M130 -10c10 -10 24 -10 30 0"/></g>`;
       p += `<g transform="translate(400 390)"><path d="M-110 20l10-60h210l-10 60z" fill="#f4ead6"/>`;
       for (let y = -30; y < 14; y += 9) p += `<path d="M-94 ${y}h180" stroke="#7a5a40" stroke-width="2" opacity=".5"/>`;
