@@ -1,34 +1,6 @@
 /* Mirador · Personajes */
 MIRADOR.agregar([
 {
-  id:'lempira', t:'Lempira', cat:'personajes', arte:{m:'retrato',ini:'L'},
-  res:'Líder lenca que encabezó la resistencia contra la conquista española en el occidente de Honduras hacia 1537. Es el gran héroe indígena del país y la moneda nacional lleva su nombre.',
-  datos:[['Pueblo','Lenca'],['Época','Siglo XVI'],['Lugar de la resistencia','Peñol de Cerquín'],['Homenaje','Día de Lempira, cada 20 de julio']],
-  sec:[
-    ['La resistencia de Cerquín','Lempira reunió a miles de guerreros de distintos pueblos y se fortificó en el Peñol de Cerquín, un cerro de difícil acceso en lo que hoy es el departamento de Lempira. Desde allí resistió durante meses a las tropas españolas.'],
-    ['Su muerte','Las crónicas cuentan que murió durante un encuentro con los españoles, probablemente en 1537. Los relatos sobre cómo ocurrió varían según la fuente, pero todos lo recuerdan como un jefe valiente que no se rindió.'],
-    ['Símbolo nacional','Desde 1931 la moneda de Honduras se llama lempira, y un departamento del país lleva su nombre. Cada 20 de julio las escuelas lo recuerdan con actos cívicos.']
-  ],
-  ev:[[1537,'Resistencia de Lempira en el Peñol de Cerquín'],[1931,'La moneda de Honduras recibe el nombre de lempira']],
-  lugar:[14.27,-88.47,'Departamento de Lempira, Honduras'],
-  rel:['honduras','francisco-morazan','civilizacion-maya'],
-  q:['¿A qué pueblo pertenecía Lempira?',['Lenca','Maya','Garífuna'],0]
-},
-{
-  id:'francisco-morazan', t:'Francisco Morazán', cat:'personajes', arte:{m:'retrato',ini:'FM'},
-  res:'Militar y político nacido en Tegucigalpa en 1792. Fue presidente de la República Federal de Centro América y luchó toda su vida por mantener unida a la región.',
-  datos:[['Nacimiento','3 de octubre de 1792, Tegucigalpa'],['Muerte','15 de septiembre de 1842, San José, Costa Rica'],['Cargo','Presidente de la Federación (1830 a 1839)'],['Batalla famosa','La Trinidad, 1827']],
-  sec:[
-    ['El soldado de la unión','En 1827 Morazán venció en la batalla de La Trinidad y se convirtió en el líder de los liberales centroamericanos. En 1830 fue elegido presidente de la República Federal.'],
-    ['Sus reformas','Impulsó la educación pública, la libertad de prensa, la separación entre la Iglesia y el Estado y caminos para unir a las provincias. Muchas de esas ideas eran muy avanzadas para su época.'],
-    ['Su final','Tras la separación de los estados intentó reunificar Centroamérica desde Costa Rica, pero fue capturado y fusilado en San José en 1842. Su nombre lo llevan un departamento de Honduras y la Semana Morazánica de octubre.']
-  ],
-  ev:[[1792,'Nace Francisco Morazán en Tegucigalpa'],[1827,'Batalla de La Trinidad'],[1830,'Morazán asume la presidencia de la Federación'],[1842,'Morazán es fusilado en San José, Costa Rica']],
-  lugar:[14.08,-87.21,'Tegucigalpa, Honduras'],
-  rel:['independencia-centroamerica','honduras','lempira'],
-  q:['¿En qué ciudad nació Francisco Morazán?',['Tegucigalpa','Comayagua','San José'],0]
-},
-{
   id:'marie-curie', t:'Marie Curie', cat:'personajes', arte:{m:'retrato',ini:'MC'},
   res:'Científica polaca, nacionalizada francesa, que estudió la radiactividad y descubrió dos elementos químicos. Fue la primera mujer en ganar un Premio Nobel y la única persona que lo ha ganado en dos ciencias distintas.',
   datos:[['Nacimiento','7 de noviembre de 1867, Varsovia'],['Muerte','4 de julio de 1934, Francia'],['Elementos descubiertos','Polonio y radio'],['Premios Nobel','Física 1903 y Química 1911']],

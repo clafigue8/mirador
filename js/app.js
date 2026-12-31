@@ -45,7 +45,7 @@
   /* Portada */
   const hoy = () => { const d = new Date(); return Math.floor(new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime() / 864e5); };
   const datoAzar = () => { const a = A[Math.floor(Math.random() * A.length)]; const s = a.sec[Math.floor(Math.random() * a.sec.length)][1]; const f = (s.match(/^.*?[.!?»](\s|$)/) || [s])[0].trim(); return {a, f}; };
-  const globo = () => { const g = MAPA.globo; return `<svg class="globo" viewBox="0 0 500 500" role="img" aria-label="Globo terráqueo con Honduras resaltada"><circle class="halo" cx="250" cy="250" r="246"/><path class="mar" d="${g.esfera}"/><path class="ret" d="${g.reticula}"/><path class="tierra" d="${g.tierra}"/><path class="hn" d="${g.hn}"/></svg>`; };
+  const globo = () => { const g = MAPA.globo; return `<svg class="globo" viewBox="0 0 500 500" role="img" aria-label="Globo terráqueo"><circle class="halo" cx="250" cy="250" r="246"/><path class="mar" d="${g.esfera}"/><path class="ret" d="${g.reticula}"/><path class="tierra" d="${g.tierra}"/></svg>`; };
 
   function inicio() {
     const del = A[hoy() % A.length], td = tema(del.cat), s = datoAzar(), nT = new Set(A.map(a => a.cat)).size;

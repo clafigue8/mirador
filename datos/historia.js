@@ -4,16 +4,16 @@
 MIRADOR.agregar([
 {
   id:'civilizacion-maya', t:'La civilización maya', cat:'historia', arte:{m:'piramide-maya'},
-  res:'Pueblo mesoamericano que levantó ciudades de piedra, creó una escritura completa y llevó la astronomía y las matemáticas a un nivel asombroso. Copán, en Honduras, fue una de sus grandes capitales.',
-  datos:[['Región','Sur de México, Guatemala, Belice, Honduras y El Salvador'],['Período clásico','Aprox. 250 a 900 d.C.'],['Gran ciudad en Honduras','Copán'],['Aporte famoso','Uso del cero']],
+  res:'Pueblo mesoamericano que levantó ciudades de piedra, creó una escritura completa y llevó la astronomía y las matemáticas a un nivel asombroso. Tikal y Calakmul fueron sus grandes potencias rivales.',
+  datos:[['Región','Sur de México, Guatemala, Belice, Honduras y El Salvador'],['Período clásico','Aprox. 250 a 900 d.C.'],['Grandes ciudades','Tikal, Calakmul, Palenque y Copán'],['Aporte famoso','Uso del cero']],
   sec:[
     ['Ciudades en la selva','Los mayas no formaron un solo imperio, sino muchas ciudades-estado con sus propios gobernantes. Tikal, Calakmul, Palenque y Copán competían y se aliaban entre sí. Cada una tenía templos en forma de pirámide escalonada, plazas, palacios y canchas para el juego de pelota.'],
     ['Escritura y números','Su escritura combinaba signos que representaban palabras con otros que representaban sílabas. Usaban un sistema de numeración en base veinte con puntos, barras y un símbolo para el cero, una idea que muy pocas culturas antiguas desarrollaron.'],
-    ['Copán, la ciudad de las estelas','En el occidente de Honduras, Copán fue famosa por sus esculturas de gobernantes talladas en piedra y por la Escalinata de los Jeroglíficos, el texto maya tallado más largo que se conoce. Hoy es Patrimonio de la Humanidad.']
+    ['Copán, la ciudad de las estelas','En el extremo sureste del mundo maya, Copán fue famosa por sus esculturas de gobernantes talladas en piedra y por la Escalinata de los Jeroglíficos, el texto maya tallado más largo que se conoce. Hoy es Patrimonio de la Humanidad.']
   ],
-  ev:[[426,'Se funda la dinastía gobernante de Copán'],[738,'Muere Uaxaclajuun Ub\'aah K\'awiil, el gobernante conocido como 18 Conejo'],[1980,'Copán es declarada Patrimonio de la Humanidad']],
-  lugar:[14.84,-89.14,'Copán Ruinas, Honduras'],
-  rel:['guara-roja','honduras','selva-tropical'],
+  ev:[[426,'Se funda la dinastía gobernante de Copán'],[738,'Muere Uaxaclajuun Ub\'aah K\'awiil, el gobernante conocido como 18 Conejo']],
+  lugar:[17.22,-89.62,'Tikal, Guatemala'],
+  rel:['selva-tropical'],
   q:['¿Qué idea matemática usaban los mayas que pocas culturas antiguas conocían?',['El cero','Los números negativos','Las fracciones decimales'],0]
 },
 {
@@ -49,13 +49,13 @@ MIRADOR.agregar([
   res:'El 15 de septiembre de 1821 las provincias de Centroamérica se declararon independientes de España. Después formaron una federación que se disolvió hacia 1840.',
   datos:[['Fecha','15 de septiembre de 1821'],['Lugar de la firma','Ciudad de Guatemala'],['Federación','República Federal de Centro América'],['Países que la formaron','Guatemala, El Salvador, Honduras, Nicaragua y Costa Rica']],
   sec:[
-    ['El Acta de Independencia','Durante casi tres siglos Centroamérica fue parte del Reino de Guatemala, bajo la corona española. En 1821, autoridades y vecinos reunidos en la Ciudad de Guatemala firmaron el Acta de Independencia. Por eso cada 15 de septiembre se celebran las fiestas patrias en Honduras y en sus vecinos.'],
-    ['Una sola nación','En 1823 las provincias se declararon libres de todo poder extranjero y en 1824 se dieron una constitución como República Federal. Francisco Morazán, nacido en Tegucigalpa, fue su presidente y su gran defensor.'],
+    ['El Acta de Independencia','Durante casi tres siglos Centroamérica fue parte del Reino de Guatemala, bajo la corona española. En 1821, autoridades y vecinos reunidos en la Ciudad de Guatemala firmaron el Acta de Independencia. Por eso cada 15 de septiembre se celebran fiestas patrias en buena parte de Centroamérica.'],
+    ['Una sola nación','En 1823 las provincias se declararon libres de todo poder extranjero y en 1824 se dieron una constitución como República Federal. Francisco Morazán fue su presidente y su gran defensor.'],
     ['La separación','Las diferencias entre liberales y conservadores y entre las provincias debilitaron la federación. Entre 1838 y 1840 cada estado siguió su propio camino como país independiente.']
   ],
   ev:[[1821,'Firma del Acta de Independencia de Centroamérica'],[1824,'Primera Constitución de la República Federal'],[1838,'Comienza la separación de los estados federados']],
   lugar:[14.64,-90.51,'Ciudad de Guatemala'],
-  rel:['francisco-morazan','honduras'],
+  rel:['simon-bolivar'],
   q:['¿En qué fecha se firmó el Acta de Independencia de Centroamérica?',['15 de septiembre de 1821','20 de julio de 1810','3 de octubre de 1792'],0]
 },
 {

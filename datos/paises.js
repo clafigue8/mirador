@@ -2,20 +2,6 @@
    arte.pais es el código numérico del país en el mapa (ver datos/mapa.js). */
 MIRADOR.agregar([
 {
-  id:'honduras', t:'Honduras', cat:'paises', arte:{pais:'340'},
-  res:'País del centro de Centroamérica, con costas en el mar Caribe y en el golfo de Fonseca, montañas de pinos, ruinas mayas y las Islas de la Bahía.',
-  datos:[['Capital','Tegucigalpa'],['Superficie','Unos 112 000 km²'],['Moneda','Lempira'],['Idioma oficial','Español']],
-  sec:[
-    ['Geografía','Honduras es uno de los países más montañosos de Centroamérica. Su punto más alto está en el Parque Nacional Montaña de Celaque. Al norte tiene la costa caribe y las Islas de la Bahía (Roatán, Utila y Guanaja); al sur, una salida al océano Pacífico por el golfo de Fonseca.'],
-    ['Pueblos y culturas','En su territorio conviven mestizos y pueblos como los lencas, los misquitos, los tolupanes, los pech, los tawahkas, los chortís y los garífunas. Cada uno aporta su lengua, su música y su comida.'],
-    ['Símbolos','El ave nacional es la guara roja, el árbol nacional es el pino y la flor nacional es una orquídea. La bandera tiene tres franjas y cinco estrellas que recuerdan la antigua unión centroamericana.']
-  ],
-  ev:[[1821,'Independencia de España junto con Centroamérica']],
-  lugar:[14.08,-87.21,'Tegucigalpa'],
-  rel:['civilizacion-maya','lempira','francisco-morazan','arrecife-mesoamericano','cultura-garifuna'],
-  q:['¿Cómo se llama la moneda de Honduras?',['Lempira','Colón','Quetzal'],0]
-},
-{
   id:'japon', t:'Japón', cat:'paises', arte:{pais:'392'},
   res:'País insular del este de Asia formado por miles de islas, donde conviven templos antiguos, trenes de alta velocidad y una cultura muy influyente en el mundo.',
   datos:[['Capital','Tokio'],['Islas principales','Honshu, Hokkaido, Kyushu y Shikoku'],['Montaña más alta','Monte Fuji, 3776 m'],['Escrituras','Hiragana, katakana y kanji']],

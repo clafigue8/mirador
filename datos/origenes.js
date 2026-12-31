@@ -81,7 +81,7 @@ MIRADOR.agregar([
   ],
   ev:[[-230000000,'Aparecen los primeros dinosaurios'],[-66000000,'Un asteroide cae en Yucatán y acaba con los grandes dinosaurios']],
   lugar:[21.3,-89.5,'Chicxulub, Yucatán, México'],
-  rel:['explosion-cambrica','guara-roja','evolucion-humana'],
+  rel:['explosion-cambrica','evolucion-humana'],
   q:['¿Qué animales actuales descienden de los dinosaurios?',['Las aves','Los cocodrilos','Los lagartos'],0]
 },
 {

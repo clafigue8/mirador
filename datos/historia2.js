@@ -177,7 +177,7 @@ MIRADOR.agregar([
   datos:[['Siglo','XVIII, el Siglo de las Luces'],['Pensadores','Locke, Voltaire, Montesquieu, Rousseau, Kant'],['Gran obra','La Enciclopedia (1751 a 1772)'],['Ideas clave','Derechos, separación de poderes, tolerancia']],
   sec:[
     ['Atreverse a pensar','Tras Newton, muchos creyeron que la razón podía explicar también la sociedad. Kant resumió el espíritu de la época con la frase «atrévete a saber». Voltaire defendió la tolerancia religiosa y la libertad de opinión.'],
-    ['Separar los poderes','Montesquieu propuso que quien hace las leyes, quien gobierna y quien juzga sean personas distintas. Rousseau escribió que el poder viene del pueblo. Esas ideas están en casi todas las constituciones actuales, incluida la de Honduras.'],
+    ['Separar los poderes','Montesquieu propuso que quien hace las leyes, quien gobierna y quien juzga sean personas distintas. Rousseau escribió que el poder viene del pueblo. Esas ideas están en casi todas las constituciones actuales.'],
     ['La Enciclopedia','Diderot y D\'Alembert reunieron en muchos tomos los saberes de su tiempo, de los oficios a la filosofía. Se publicó entre 1751 y 1772 pese a la censura. Mirador sigue, a su manera, esa misma idea.']
   ],
   ev:[[1751,'Se publica el primer tomo de la Enciclopedia de Diderot y D\'Alembert'],[1762,'Rousseau publica El contrato social']],
@@ -210,7 +210,7 @@ MIRADOR.agregar([
   ],
   ev:[[1819,'Bolívar vence en Boyacá y nace la Gran Colombia'],[1824,'Batalla de Ayacucho: fin del dominio español en Sudamérica'],[1826,'Congreso de Panamá convocado por Bolívar']],
   lugar:[10.5,-66.92,'Caracas, Venezuela'],
-  rel:['francisco-morazan','independencia-centroamerica','napoleon-bonaparte'],
+  rel:['independencia-centroamerica','napoleon-bonaparte'],
   q:['¿Qué país lleva el nombre de Simón Bolívar?',['Bolivia','Venezuela','Colombia'],0]
 },
 {
