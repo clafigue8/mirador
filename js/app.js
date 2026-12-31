@@ -49,6 +49,7 @@
     <section class="hero band"><div class="in">
       <div><h1>Mirador</h1><p class="lema">Historias, ciencia, países, personajes y leyendas en una sola enciclopedia.</p>
         <label class="buscar" for="q2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><input id="q2" type="search" placeholder="¿Qué quieres descubrir hoy?" autocomplete="off" enterkeyhint="search"></label>
+        <a class="btn azar" href="#azar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8" cy="8" r="1.6" fill="currentColor"/><circle cx="16" cy="8" r="1.6" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><circle cx="8" cy="16" r="1.6" fill="currentColor"/><circle cx="16" cy="16" r="1.6" fill="currentColor"/></svg> Elegir tema al azar</a>
         <div class="cifras"><div><b>${A.length}</b><span>artículos</span></div><div><b>${nT}</b><span>temas</span></div><div><b>${nEv}</b><span>fechas en la línea de tiempo</span></div></div>
       </div>${globo()}
     </div></section>
@@ -112,7 +113,7 @@
           ${a.sec.map(s => `<section><h2>${esc(s[0])}</h2><p>${esc(s[1])}</p></section>`).join('')}
           ${a.ev && a.ev.length ? `<section><h2>Fechas clave</h2><ul class="eventos">${a.ev.map(e => `<li><b>${esc(anio(e[0]))}</b><span>${esc(e[1])}</span></li>`).join('')}</ul><p style="margin-top:8px"><a href="#linea-de-tiempo">Ver en la línea de tiempo</a></p></section>` : ''}
           ${a.q ? `<section class="prueba" id="prueba"><h2>Pon a prueba</h2><p class="q">${esc(a.q[0])}</p><div class="opciones">${opciones.map((o, k) => `<button data-ok="${o.ok ? 1 : 0}">${esc(o.o)}</button>`).join('')}</div><p class="resultado" aria-live="polite"></p></section>` : ''}
-          <div class="vecinos"><a href="#${ant.id}">← ${esc(ant.t)}</a><a href="#${sig.id}">${esc(sig.t)} →</a></div>
+          <div class="vecinos"><a href="#${ant.id}">← ${esc(ant.t)}</a><a href="#${sig.id}">${esc(sig.t)} →</a></div><p class="otro-azar"><a class="btn" href="#azar" style="background:var(--c);color:#fff">Elegir otro tema al azar</a></p>
         </div>
         <aside class="ficha"><h2>Datos clave</h2><dl>${a.datos.map(d => `<dt>${esc(d[0])}</dt><dd>${esc(d[1])}</dd>`).join('')}</dl>${mini}</aside>
       </div></div>
@@ -309,10 +310,13 @@
 
   /* Navegación */
   const marcarNav = h => document.querySelectorAll('#nav a').forEach(a => { if (a.getAttribute('href') === '#' + h) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  let ultimoArt = null;
+  const azar = () => { const pool = A.filter(a => a.id !== ultimoArt); return (pool.length ? pool : A)[Math.floor(Math.random() * (pool.length || A.length))]; };
   function ruta() {
     try { if ('speechSynthesis' in window) speechSynthesis.cancel(); } catch (e) {}
     const h = decodeURIComponent(location.hash.slice(1)) || 'inicio';
     let nav = h;
+    if (h === 'azar') { location.replace('#' + azar().id); return; }
     if (h === 'inicio') inicio();
     else if (h === 'temas') temas();
     else if (h === 'linea-de-tiempo') linea();
@@ -320,7 +324,7 @@
     else if (h === 'cuestionario') cuestionario();
     else if (h === 'favoritos') favoritos();
     else if (h.startsWith('tema-') && T.some(t => 'tema-' + t.id === h)) { verTema(h.slice(5)); nav = 'temas'; }
-    else if (porId[h]) { articulo(porId[h]); nav = 'temas'; }
+    else if (porId[h]) { articulo(porId[h]); ultimoArt = h; nav = 'temas'; }
     else { inicio(); nav = 'inicio'; }
     if (h !== 'mapa') elegido = elegido && h === 'mapa' ? elegido : (porId[h] ? h : null);
     marcarNav(nav);
