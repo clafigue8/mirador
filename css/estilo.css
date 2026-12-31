@@ -283,3 +283,6 @@ mark{background:#ffd34d;color:#13212a;border-radius:3px;padding:0 2px}
 .aviso-voz{margin:10px 0 0;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.92);color:#5e2c1b;font-size:.92rem;max-width:44rem}
 .nota-voz{margin:8px 0 0;font-size:.85rem;opacity:.85}
 .lect .aviso-voz{background:#fff3e6;color:#5e2c1b}
+.g-ctl[hidden]{display:none}
+.g-tabla th,.g-tabla td{padding:6px 4px;text-align:left;border-bottom:1px solid #d5dde0}
+.g-tabla td{font-variant-numeric:tabular-nums}

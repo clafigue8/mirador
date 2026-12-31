@@ -11,7 +11,8 @@
     cuentos:    {s1:'#16123a', s2:'#4a2a6b', far:'#2c2152', g:'#120d26', g2:'#0a0718', luz:'#f3e9ff', sol:'#fff6d8'},
     cultura:    {s1:'#ffe6b5', s2:'#f2a65a', far:'#e9b77a', g:'#7a4a12', g2:'#5c370c', luz:'#fff4dc', sol:'#fffbe9'},
     matematicas:{s1:'#f3f7f8', s2:'#d6e4e9', far:'#b9ccd4', g:'#2b4c58', g2:'#1f3a44', luz:'#ffffff', sol:'#fffbe9'},
-    literatura: {s1:'#f7e4dc', s2:'#dc9a95', far:'#e6b5aa', g:'#6e2434', g2:'#511a27', luz:'#fff4ee', sol:'#fff8ea'}
+    literatura: {s1:'#f7e4dc', s2:'#dc9a95', far:'#e6b5aa', g:'#6e2434', g2:'#511a27', luz:'#fff4ee', sol:'#fff8ea'},
+    ia:         {s1:'#1c1640', s2:'#4b3a8c', far:'#2f2763', g:'#140f2e', g2:'#0c0920', luz:'#e6dcff', sol:'#f4efff'}
   };
   const NOCHE = {s1:'#0d1030', s2:'#2d2a6e', far:'#1f1f4a', g:'#0b0b22', g2:'#060614', luz:'#e8ecff', sol:'#fffbe8'};
   let n = 0;
