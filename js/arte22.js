@@ -43,9 +43,10 @@
     // Serie con estacionalidad, su tendencia y una banda de pronóstico
     'serie-temporal': P => {
       let p = `<path d="M90 380H720M90 380V70" stroke="${P.g}" stroke-width="4"/>`;
-      let d = '', up = '', lo = '';
-      for (let i = 0; i <= 64; i++) { const x = 100 + i * 7.2, y = 320 - i * 2.3 - 34 * Math.sin(i * Math.PI / 6) - 8 * Math.sin(i * 2.1); if (i <= 48) d += (i ? 'L' : 'M') + f(x) + ' ' + f(y); else { const w = (i - 48) * 3.2, yy = 320 - i * 2.3 - 34 * Math.sin(i * Math.PI / 6); up += (i > 49 ? 'L' : 'M') + f(x) + ' ' + f(yy - w); lo = 'L' + f(x) + ' ' + f(yy + w) + lo; } }
+      let d = '', up = '', lo = '', mid = '';
+      for (let i = 0; i <= 64; i++) { const x = 100 + i * 7.2, y = 320 - i * 2.3 - 34 * Math.sin(i * Math.PI / 6) - 8 * Math.sin(i * 2.1); if (i <= 48) d += (i ? 'L' : 'M') + f(x) + ' ' + f(y); else { const w = (i - 48) * 3.2, yy = 320 - i * 2.3 - 34 * Math.sin(i * Math.PI / 6); up += (i > 49 ? 'L' : 'M') + f(x) + ' ' + f(yy - w); mid += (i > 49 ? 'L' : 'M') + f(x) + ' ' + f(yy); lo = 'L' + f(x) + ' ' + f(yy + w) + lo; } }
       p += `<path d="${up}${lo}Z" fill="#5fa8c4" opacity=".3"/>`;
+      p += `<path d="${mid}" fill="none" stroke="#2a6f97" stroke-width="4" stroke-dasharray="6 6"/>`;
       p += `<path d="M100 320L561 210L660 186" stroke="#c8302a" stroke-width="4" stroke-dasharray="12 8"/>`;
       p += `<path d="${d}" fill="none" stroke="${P.g}" stroke-width="5" stroke-linejoin="round"/>`;
       p += `<path d="M445.6 70V380" stroke="${P.g}" stroke-width="2" stroke-dasharray="4 6" opacity=".6"/>`;
@@ -56,7 +57,6 @@
       const v = [3, 6, 9, 11, 14, 4, 8, 12, 15, 17].map((h, i) => ({ h, g: i < 5 ? 0 : 1 })).sort((a, b) => a.h - b.h);
       let p = `<path d="M110 370H690" stroke="${P.g}" stroke-width="4"/>`;
       v.forEach((o, i) => { const x = 130 + i * 56, h = o.h * 16; p += `<rect x="${x}" y="${370 - h}" width="40" height="${h}" rx="4" fill="${o.g ? '#2a6f97' : '#e0913a'}"/><circle cx="${x + 20}" cy="398" r="16" fill="#fff" stroke="${P.g}" stroke-width="3"/><text x="${x + 20}" y="405" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="${P.g}">${i + 1}</text>`; });
-      p += `<path d="M150 70l120 0M150 70l14 -10M150 70l14 10" stroke="${P.g}" stroke-width="4" fill="none" transform="rotate(180 210 70)"/>`;
       return p;
     },
     // Carta de control: línea central, límites y un punto fuera de control
