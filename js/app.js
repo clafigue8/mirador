@@ -334,8 +334,8 @@
     const pie = [p.fecha, p.lugar].filter(Boolean).join(' · ');
     vista.innerHTML = `<article class="band lect" style="--c:${colLit}"><div class="in">
       <p class="mini-lect"><a href="#lecturas">Lecturas</a> › <a href="#lecturas/${l.id}">${esc(l.t)}</a> · ${k + 1} de ${n}</p>
-      <header><h1>${esc(p.t)}</h1>${p.sub ? `<p class="sub">${esc(p.sub)}</p>` : ''}${pie ? `<p class="fecha">${esc(pie)}</p>` : ''}${p.ded ? `<p class="ded">${esc(p.ded)}</p>` : ''}<p class="fecha">${dp}</p></header>
-      <div class="poema">${p.e.map(e => `<p>${e.map(v => /^[IVX]+$/.test(v) ? `<b class="num">${esc(v)}</b>` : esc(v)).join('<br>')}</p>`).join('')}</div>
+      <header><h1>${esc(p.t)}</h1>${p.sub ? `<p class="sub">${esc(p.sub)}</p>` : ''}${pie ? `<p class="fecha">${esc(pie)}</p>` : ''}${p.ded ? `<p class="ded">${esc(p.ded)}</p>` : ''}<p class="fecha">${dp}</p>${p.nota ? `<p class="nota-poema">${esc(p.nota)}</p>` : ''}</header>
+      <div class="poema">${p.e.map(e => `<p>${e.map(v => /^([IVX]+(\. .+)?|· · ·)$/.test(v) ? `<b class="num">${esc(v)}</b>` : esc(v)).join('<br>')}</p>`).join('')}</div>
       <p class="firma">${esc(l.autor)}, ${esc(l.t)} (${l.anio}). ${dp}</p>
       <nav class="vecinos">${ant ? `<a href="#lecturas/${l.id}/${k}">← ${esc(ant.t)}</a>` : `<a href="#lecturas/${l.id}">← Índice</a>`}${sig ? `<a href="#lecturas/${l.id}/${k + 2}">${esc(sig.t)} →</a>` : `<a href="#lecturas/${l.id}">Índice →</a>`}</nav>
     </div></article>`;

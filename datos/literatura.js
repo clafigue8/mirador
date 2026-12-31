@@ -524,7 +524,7 @@ MIRADOR.agregar([
    "Valle del Yumurí, Matanzas, Cuba"
   ],
   "lee": "lecturas/poesias-de-placido",
-  "res": "Las Poesías completas de Plácido son las recopilaciones póstumas de la obra del poeta cubano Gabriel de la Concepción Valdés (1809–1844), publicadas en Nueva York, París, México, Matanzas y Barcelona entre 1855 y 1900. Reúnen sonetos, letrillas, romances, fábulas, décimas, odas y leyendas. En ellas conviven la herencia neoclásica, el primer romanticismo, la poesía de la flora y el campo cubanos, la leyenda indígena y una serie de poemas sobre la libertad que el gobierno colonial leyó como sediciosos. Mirador ofrece 79 de esos poemas, tomados de las ediciones de 1856 y de hacia 1900.",
+  "res": "Las Poesías completas de Plácido son las recopilaciones póstumas de la obra del poeta cubano Gabriel de la Concepción Valdés (1809–1844), publicadas en Nueva York, París, México, Matanzas y Barcelona entre 1855 y 1900. Reúnen sonetos, letrillas, romances, fábulas, décimas, odas y leyendas. En ellas conviven la herencia neoclásica, el primer romanticismo, la poesía de la flora y el campo cubanos, la leyenda indígena y una serie de poemas sobre la libertad que el gobierno colonial leyó como sediciosos. Mirador ofrece completa la edición de París de 1856 y una parte de lo que solo publicó la de hacia 1900.",
   "datos": [
    [
     "Autor",
@@ -548,7 +548,7 @@ MIRADOR.agregar([
    ],
    [
     "En Mirador",
-    "79 poemas: 60 de la edición de 1856 y 19 de la de hacia 1900"
+    "165 poemas: la edición de 1856 completa (150 entradas, con la leyenda «El hijo de maldición») y 15 sonetos que solo están en la de hacia 1900"
    ]
   ],
   "sec": [
@@ -586,7 +586,7 @@ MIRADOR.agregar([
    ],
    [
     "Cómo se leen estos poemas en Mirador",
-    "La sección Lecturas presenta 79 poemas de dominio público. Los 60 primeros siguen el orden de la edición de París de 1856. Se añaden 15 sonetos y 4 romances tomados de la edición de hacia 1900, entre ellos «Jicotencal», «Una súplica», «A Polonia» y «A los pasajeros del vapor Natchez».\n\nLos textos se cotejaron a mano con los escaneos de ambas ediciones, que tienen muchos errores de lectura automática. La ortografía se modernizó: la edición de 1856 escribe «jente», «imájen» o «á» como preposición. Las mayúsculas al principio de cada verso se mantienen como en las ediciones antiguas. No se reproducen las notas de Sebastián Alfredo de Morales ni los poemas cortesanos, la leyenda «El hijo de maldición» ni las epístolas, que quedan para una ampliación futura."
+    "La sección Lecturas presenta 165 poemas de dominio público. Del 1 al 150 están todas las composiciones de la edición de París de 1856, en su orden: sonetos amorosos y satíricos, letrillas, romances, fábulas, epístolas, décimas, los poemas a Felá, los de homenaje a la Corona, los epigramas, los epitafios del «Cementerio ideal», la leyenda caballeresca «El hijo de maldición» y los poemas de la capilla. «El pescador de San Juan» aparece dividido en sus cinco romances. Cuatro romances, entre ellos «Jicotencal», se leen en el texto de hacia 1900, cotejado con el de 1856. Del 151 al 165 hay quince sonetos que solo publicó la edición de hacia 1900, como «Una súplica», «A Polonia» y «A los pasajeros del vapor Natchez».\n\nLos textos se cotejaron a mano con los escaneos, que tienen muchos errores de lectura automática; donde una palabra quedó dudosa, la nota de edición lo dice. La ortografía se modernizó: la edición de 1856 escribe «jente», «imájen» o «á» como preposición. Las mayúsculas al principio de cada verso se mantienen como en las ediciones antiguas. Los poemas de homenaje a María Cristina e Isabel II llevan una nota breve sobre su contexto: la regencia liberal de 1833 a 1840 y la guerra carlista, mientras Cuba quedaba fuera de la Constitución de 1837. No se reproducen las notas de Sebastián Alfredo de Morales. La edición de hacia 1900 reúne además muchas composiciones que no están en la de 1856, y Mirador todavía no las incluye todas."
    ]
   ],
   "ev": [

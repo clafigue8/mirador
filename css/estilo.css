@@ -275,6 +275,7 @@ mark{background:#ffd34d;color:#13212a;border-radius:3px;padding:0 2px}
 .lect .ded{font:italic 17px var(--serif);margin:.8em 0 0}
 .poema{font:19px/1.6 Georgia,"Times New Roman",serif;margin:26px 0}
 .poema p{margin:0 0 1.1em}
+.lect .nota-poema{font:15px/1.5 var(--sans);opacity:.8;margin:.9em 0 0;padding:.6em .8em;border-left:3px solid var(--c);background:rgba(127,127,127,.08)}
 .poema .num{display:block;font-family:var(--sans);font-size:15px;letter-spacing:.1em;opacity:.7;margin-bottom:.2em}
 .firma{font-size:15px;opacity:.85;border-top:1px solid var(--linea);padding-top:12px}
 .cabtema .scroll{overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
