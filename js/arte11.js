@@ -24,7 +24,8 @@
         return s; };
       p += sal(200) + sal(600);
       p += `<rect x="0" y="388" width="800" height="62" fill="#7a4a12"/><rect x="0" y="388" width="800" height="6" fill="#e7c06a"/>`;
-      p += `<path d="M330 260c20-40 60-40 70 0 10-40 50-40 70 0-20 40-50 60-70 80-20-20-50-40-70-80z" fill="#fff4dc" opacity=".55"/>`;
+      for (let i = 0; i < 16; i++) { const a = i * Math.PI / 8; p += `<path d="M400 270L${(400 + Math.cos(a - .09) * 90).toFixed(0)} ${(270 + Math.sin(a - .09) * 90).toFixed(0)}L${(400 + Math.cos(a + .09) * 90).toFixed(0)} ${(270 + Math.sin(a + .09) * 90).toFixed(0)}z" fill="#e7c06a" opacity=".8"/>`; }
+      p += `<circle cx="400" cy="270" r="34" fill="#fff4dc"/><path d="M386 270c4-14 24-14 28 0-4 10-24 10-28 0z" fill="#e7c06a"/>`;
       return p;
     },
     // San Petersburgo: aguja dorada del Almirantazgo, el río Nevá y un velero
