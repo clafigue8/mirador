@@ -50,7 +50,7 @@
   const paisesDest = new Set(A.filter(a => a.arte && a.arte.pais).map(a => a.arte.pais));
   const paisesSVG = () => MAPA.paises.map(p => `<path class="pais${paisesDest.has(p.id) ? ' dest' : ''}" d="${p.d}"/>`).join('');
 
-  const tarjeta = a => { const t = tema(a.cat), e = enDe(a); return `<a class="tarjeta" href="#${a.id}" style="--c:${t.c}"${e ? ' lang="en"' : ''}>${arte(a)}<div><span class="chip">${esc(e && TEMA_EN[t.id] || t.n)}</span><h3>${esc((e || a).t)}</h3><p>${esc((e || a).res)}</p></div></a>`; };
+  const tarjeta = a => { const t = tema(a.cat), e = enDe(a); return `<a class="tarjeta" href="#${a.id}" style="--c:${t.c}"${e ? ' lang="en"' : ''}>${e ? arte(Object.assign({}, a, {t: e.t})).replace('aria-label="Ilustración:', 'aria-label="Illustration:') : arte(a)}<div><span class="chip">${esc(e && TEMA_EN[t.id] || t.n)}</span><h3>${esc((e || a).t)}</h3><p>${esc((e || a).res)}</p></div></a>`; };
   const TEMA_EN = {ia: 'Artificial intelligence'};
 
   /* Portada */
@@ -182,7 +182,7 @@
   const palabras = a => [a.res, ...a.sec.map(s => s[0] + ' ' + s[1])].join(' ').split(/\s+/).filter(Boolean).length;
   function articulo(a0) {
     const e = enDe(a0), ing = idioma === 'en';
-    const a = e ? Object.assign({}, a0, e, {graf: a0.graf && [a0.graf[0], a0.graf[1], e.graf_t || a0.graf[2]]}) : a0;
+    const a = e ? Object.assign({}, a0, e, {graf: a0.graf && [a0.graf[0], a0.graf[1], e.graf_t || a0.graf[2]], lugar: a0.lugar && e.lugar_t ? [a0.lugar[0], a0.lugar[1], e.lugar_t] : a0.lugar}) : a0;
     const L = (es, en) => ing ? en : es;
     const t = tema(a.cat), nomTema = (e && TEMA_EN[t.id]) || t.n, mismos = A.filter(x => x.cat === a.cat), i = mismos.indexOf(a0);
     const ant = mismos[(i - 1 + mismos.length) % mismos.length], sig = mismos[(i + 1) % mismos.length];
@@ -200,7 +200,7 @@
     const minRes = Math.max(1, Math.round([corto, ...a.datos.map(d => d.join(' ')), ...(a.ev || []).map(x => x[1])].join(' ').split(/\s+/).length / 200));
     const lectura = m => ing ? `About ${m} min read` : `Lectura de unos ${m} min`;
     vista.innerHTML = `<article style="--c:${t.c}" class="${modo === 'resumen' ? 'modo-resumen' : ''}"${e ? ' lang="en"' : ''}>
-      <div class="art-hero">${arte(a)}</div>
+      <div class="art-hero">${e ? arte(a).replace('aria-label="Ilustración:', 'aria-label="Illustration:') : arte(a)}</div>
       <header class="band art-tit"><div class="in">${ing && !e ? `<p class="aviso-idioma" lang="en">This article is not yet available in English, so it is shown in Spanish.</p>` : ''}<a class="chip" href="#tema-${t.id}" style="background:#ffffff2e;text-decoration:none">${esc(nomTema)}</a><h1>${esc(a.t)}</h1><p class="res-todo">${esc(a.res)}</p><p class="res-corto">${esc(corto)}</p><p class="lectura"><span class="res-todo">${lectura(minTodo)}</span><span class="res-corto">${lectura(minRes)}</span></p>
         <div class="modo" role="group" aria-label="${L('Cómo leer este artículo', 'How to read this article')}"><button type="button" data-modo="todo" aria-pressed="${modo === 'todo'}">${L('Completo', 'Full article')}</button><button type="button" data-modo="resumen" aria-pressed="${modo === 'resumen'}">${L('Solo resumen', 'Summary only')}</button></div>
         <div class="acciones">${puedeHablar ? `<button class="btn" id="oir" aria-pressed="false">${icono.oir}<span>${L('Escuchar', 'Listen')}</span></button>` : ''}<button class="btn" id="fav" aria-pressed="${esFav}">${icono.fav}<span>${esFav ? L('En favoritos', 'Saved') : L('Guardar', 'Save')}</span></button>${a.lee ? `<a class="btn" href="#${a.lee}">Leer los poemas</a>` : ''}</div>${puedeHablar ? avisoVoz(ing) : ''}</div></header>
@@ -209,7 +209,7 @@
           <p class="res-corto ver-todo"><button type="button" class="btn" data-modo="todo" style="background:var(--c);color:#fff">${L('Leer el artículo completo', 'Read the full article')}</button></p>
           ${a.sec.length >= 3 ? `<nav class="indice-art res-todo" aria-label="${L('En este artículo', 'In this article')}"><h2>${L('En este artículo', 'In this article')}</h2><ol>${a.sec.map((s, k) => `<li><button type="button" data-s="${k}">${esc(s[0])}</button></li>`).join('')}${a.fu && a.fu.length ? `<li><button type="button" data-s="fu">${L('Fuentes consultadas', 'Sources consulted')}</button></li>` : ''}</ol></nav>` : ''}
           ${a.sec.map((s, k) => `<section id="s-${k}" class="res-todo"><h2>${esc(s[0])}</h2>${cuerpo(s[1])}${a.graf && a.graf[0] === k ? `<div class="grafica" data-graf="${esc(a.graf[1])}"><h3>${esc(a.graf[2] || L('Pruébalo tú', 'Try it'))}</h3><div class="g-cuerpo"></div></div>` : ''}</section>`).join('')}
-          ${a.fu && a.fu.length ? `<section class="fuentes" id="s-fu"><h2>${L('Fuentes consultadas', 'Sources consulted')}</h2><ul>${a.fu.map(f => `<li>${esc(f)}</li>`).join('')}</ul></section>` : ''}
+          ${a.fu && a.fu.length ? `<section class="fuentes res-todo" id="s-fu"><h2>${L('Fuentes consultadas', 'Sources consulted')}</h2><ul>${a.fu.map(f => `<li>${esc(f)}</li>`).join('')}</ul></section>` : ''}
           ${a.ev && a.ev.length ? `<section><h2>${L('Fechas clave', 'Key dates')}</h2><ul class="eventos">${a.ev.map(x => `<li><b>${esc(anio(x[0]))}</b><span>${esc(x[1])}</span></li>`).join('')}</ul><p style="margin-top:8px"><a href="#linea-de-tiempo">${L('Ver en la línea de tiempo', 'See on the timeline')}</a></p></section>` : ''}
           ${a.q ? `<section class="prueba" id="prueba"><h2>${L('Pon a prueba', 'Test yourself')}</h2><p class="q">${esc(a.q[0])}</p><div class="opciones">${opciones.map(o => `<button data-ok="${o.ok ? 1 : 0}">${esc(o.o)}</button>`).join('')}</div><p class="resultado" aria-live="polite"></p></section>` : ''}
           <div class="vecinos"><a href="#${ant.id}">← ${esc(tituloDe(ant))}</a><a href="#${sig.id}">${esc(tituloDe(sig))} →</a></div><p class="otro-azar"><a class="btn" href="#azar" style="background:var(--c);color:#fff">${L('Elegir otro tema al azar', 'Pick another random topic')}</a></p>
