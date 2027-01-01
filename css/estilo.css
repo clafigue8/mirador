@@ -287,3 +287,16 @@ mark{background:#ffd34d;color:#13212a;border-radius:3px;padding:0 2px}
 .g-tabla th,.g-tabla td{padding:6px 4px;text-align:left;border-bottom:1px solid #d5dde0}
 .g-tabla td{font-variant-numeric:tabular-nums}
 .codigo{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:13.5px;line-height:1.5;background:var(--panel);border-left:4px solid var(--c);border-radius:0 10px 10px 0;padding:12px 16px;overflow-x:auto;max-width:68ch;white-space:pre;margin:0 0 1em}
+/* Completo o solo resumen */
+article:not(.modo-resumen) .res-corto,.modo-resumen .res-todo{display:none}
+.modo{display:inline-flex;margin:12px 0 4px;background:#ffffff26;border-radius:999px;padding:3px;gap:2px}
+.modo button{font:inherit;font-size:.95rem;font-weight:600;color:#fff;background:transparent;border:0;border-radius:999px;padding:7px 14px;cursor:pointer;min-height:36px}
+.modo button[aria-pressed="true"]{background:#fff;color:var(--c)}
+.modo button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.ver-todo{margin:0 0 1.2em}
+.aviso-idioma{background:#ffffff26;border-radius:10px;padding:8px 12px;font-size:.92rem;margin:0 0 12px}
+/* Botón de idioma */
+.idioma{flex:none;display:inline-flex;gap:2px;padding:3px;border:0;border-radius:999px;background:#ffffff1f;cursor:pointer;font:inherit;font-size:.82rem;font-weight:700;min-height:34px;align-items:center}
+.idioma span{color:#ffffffb3;padding:4px 8px;border-radius:999px}
+.idioma[data-idioma="es"] .i-es,.idioma[data-idioma="en"] .i-en{background:#fff;color:#13212a}
+.idioma:focus-visible{outline:2px solid #fff;outline-offset:2px}

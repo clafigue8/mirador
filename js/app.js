@@ -30,6 +30,16 @@
   try { favs = JSON.parse(localStorage.getItem('mirador.favoritos') || '[]').filter(id => porId[id]); } catch (e) { favs = []; }
   const guardarFavs = () => { try { localStorage.setItem('mirador.favoritos', JSON.stringify(favs)); } catch (e) {} };
 
+  /* Idioma (español o inglés) y modo de lectura (completo o resumen), guardados en este navegador */
+  const guardado = (k, def, ok) => { try { const v = localStorage.getItem(k); return ok.includes(v) ? v : def; } catch (e) { return def; } };
+  const guardar = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+  let idioma = guardado('mirador.idioma', 'es', ['es', 'en']);
+  let modo = guardado('mirador.modo', 'todo', ['todo', 'resumen']);
+  const EN = window.MIRADOR_EN || {};
+  const enDe = a => (idioma === 'en' && EN[a.id]) || null;
+  const tituloDe = a => (enDe(a) || a).t;
+  const resumenCorto = r => { const c = String(r).replace(/\s*(Este artículo|This article covers)[^]*$/, '').trim(); return c.length >= 40 ? c : String(r); };
+
   /* Proyección Natural Earth, la misma con que se dibujó el mapa */
   const proyectar = (lat, lon) => {
     const r = Math.PI / 180, l = lon * r, p = lat * r, p2 = p * p, p4 = p2 * p2;
@@ -40,7 +50,8 @@
   const paisesDest = new Set(A.filter(a => a.arte && a.arte.pais).map(a => a.arte.pais));
   const paisesSVG = () => MAPA.paises.map(p => `<path class="pais${paisesDest.has(p.id) ? ' dest' : ''}" d="${p.d}"/>`).join('');
 
-  const tarjeta = a => { const t = tema(a.cat); return `<a class="tarjeta" href="#${a.id}" style="--c:${t.c}">${arte(a)}<div><span class="chip">${esc(t.n)}</span><h3>${esc(a.t)}</h3><p>${esc(a.res)}</p></div></a>`; };
+  const tarjeta = a => { const t = tema(a.cat), e = enDe(a); return `<a class="tarjeta" href="#${a.id}" style="--c:${t.c}"${e ? ' lang="en"' : ''}>${arte(a)}<div><span class="chip">${esc(e && TEMA_EN[t.id] || t.n)}</span><h3>${esc((e || a).t)}</h3><p>${esc((e || a).res)}</p></div></a>`; };
+  const TEMA_EN = {ia: 'Artificial intelligence'};
 
   /* Portada */
   const hoy = () => { const d = new Date(); return Math.floor(new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime() / 864e5); };
@@ -104,8 +115,17 @@
   const cargarVoces = () => { try { voces = speechSynthesis.getVoices() || []; } catch (e) { voces = []; } };
   if ('speechSynthesis' in window) { cargarVoces(); try { speechSynthesis.addEventListener('voiceschanged', cargarVoces); } catch (e) {} }
   const vozEs = () => { if (!voces.length) cargarVoces(); const es = voces.filter(v => /^es/i.test(v.lang)); return es.find(v => /es[-_](MX|US|419)/i.test(v.lang)) || es.find(v => /es[-_]ES/i.test(v.lang)) || es[0] || null; };
+  const vozEn = () => { if (!voces.length) cargarVoces(); const en = voces.filter(v => /^en/i.test(v.lang)); return en.find(v => /en[-_]US/i.test(v.lang)) || en.find(v => /en[-_]GB/i.test(v.lang)) || en[0] || null; };
   const SUP = { '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9', '⁻': 'menos ' };
-  function paraVoz(t) {
+  function paraVoz(t, en) {
+    if (en) return String(t)
+      .replace(/^(### |• )/gm, '').replace(/^ƒ .*$/gm, '')
+      .replace(/([0-9a-zA-Z)])([⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+)/g, (m, b, e) => b + ' to the power of ' + e.split('').map(c => SUP[c].replace('menos ', 'minus ')).join('') + ' ')
+      .replace(/²/g, ' squared').replace(/³/g, ' cubed')
+      .replace(/\s*×\s*/g, ' times ').replace(/\s*≈\s*/g, ' approximately ').replace(/\s*±\s*/g, ' plus or minus ')
+      .replace(/\s*≤\s*/g, ' less than or equal to ').replace(/\s*≥\s*/g, ' greater than or equal to ').replace(/\s*→\s*/g, ', ')
+      .replace(/(\d)\s*%/g, '$1 percent').replace(/\s*\/\s*/g, ' over ').replace(/[«»"“”*_#|<>{}\[\]]/g, '')
+      .replace(/\s+/g, ' ').trim();
     return String(t)
       .replace(/^(### |• )/gm, '').replace(/^ƒ .*$/gm, '')
       .replace(/([0-9a-zA-Z)])([⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+)/g, (m, b, e) => b + ' elevado a ' + e.split('').map(c => SUP[c]).join('') + ' ')
@@ -115,38 +135,38 @@
       .replace(/(\d)\s*%/g, '$1 por ciento').replace(/\s*\/\s*/g, ' entre ').replace(/[«»"“”*_#|<>{}\[\]]/g, '')
       .replace(/\s+/g, ' ').trim();
   }
-  function trozos(texto) {
-    const frases = paraVoz(texto).match(/[^.!?;:]+[.!?;:]*\s*/g) || [];
+  function trozos(texto, en) {
+    const frases = paraVoz(texto, en).match(/[^.!?;:]+[.!?;:]*\s*/g) || [];
     const out = []; let cur = '';
     for (const f of frases) { if ((cur + f).length > 220 && cur) { out.push(cur.trim()); cur = ''; } cur += f; }
     if (cur.trim()) out.push(cur.trim());
     return out.filter(x => /[a-záéíóúñü0-9]/i.test(x));
   }
   let lecturaId = 0, colaVoz = [];
-  function leerEnVoz(btn, texto, aviso) {
-    const span = btn.querySelector('span');
-    const poner = (on, etiqueta) => { btn.setAttribute('aria-pressed', on ? 'true' : 'false'); span.textContent = etiqueta || (on ? 'Detener' : 'Escuchar'); };
+  function leerEnVoz(btn, texto, aviso, en) {
+    const span = btn.querySelector('span'), L = (es, ing) => en ? ing : es;
+    const poner = (on, etiqueta) => { btn.setAttribute('aria-pressed', on ? 'true' : 'false'); span.textContent = etiqueta || (on ? L('Detener', 'Stop') : L('Escuchar', 'Listen')); };
     const decir = m => { if (aviso) { aviso.textContent = m; aviso.hidden = !m; } };
     if (btn.getAttribute('aria-pressed') === 'true') { lecturaId++; colaVoz = []; try { speechSynthesis.cancel(); } catch (e) {} poner(false); decir(''); return; }
     const id = ++lecturaId;
     try { speechSynthesis.cancel(); } catch (e) {}
-    const partes = trozos(texto);
-    if (!partes.length) { decir('No hay texto para leer.'); return; }
-    const v = vozEs(); let empezo = false;
+    const partes = trozos(texto, en);
+    if (!partes.length) { decir(L('No hay texto para leer.', 'There is no text to read.')); return; }
+    const v = en ? vozEn() : vozEs(); let empezo = false;
     colaVoz = partes.map((t, i) => {
       const u = new SpeechSynthesisUtterance(t);
-      u.lang = v ? v.lang : 'es-MX'; if (v) u.voice = v; u.rate = 1;
-      u.onstart = () => { if (id !== lecturaId) return; if (!empezo) { empezo = true; poner(true); decir(esIOS ? 'Si no oyes nada, revisa que el iPhone no esté en silencio y sube el volumen.' : ''); } };
-      u.onerror = e => { if (id !== lecturaId || (e && (e.error === 'interrupted' || e.error === 'canceled'))) return; lecturaId++; poner(false); decir('La voz del dispositivo falló (' + ((e && e.error) || 'error') + '). Prueba de nuevo.'); };
+      u.lang = v ? v.lang : (en ? 'en-US' : 'es-MX'); if (v) u.voice = v; u.rate = 1;
+      u.onstart = () => { if (id !== lecturaId) return; if (!empezo) { empezo = true; poner(true); decir(esIOS ? L('Si no oyes nada, revisa que el iPhone no esté en silencio y sube el volumen.', 'If you hear nothing, check that the iPhone is not on silent and turn up the volume.') : ''); } };
+      u.onerror = e => { if (id !== lecturaId || (e && (e.error === 'interrupted' || e.error === 'canceled'))) return; lecturaId++; poner(false); decir(L('La voz del dispositivo falló (', 'The device voice failed (') + ((e && e.error) || 'error') + L('). Prueba de nuevo.', '). Try again.')); };
       if (i === partes.length - 1) u.onend = () => { if (id !== lecturaId) return; poner(false); decir(''); };
       return u;
     });
-    poner(true, 'Preparando…'); decir('');
+    poner(true, L('Preparando…', 'Preparing…')); decir('');
     try { colaVoz.forEach(u => speechSynthesis.speak(u)); if (speechSynthesis.paused) speechSynthesis.resume(); }
-    catch (e) { poner(false); decir('Este navegador no permite leer en voz alta.'); return; }
-    setTimeout(() => { if (id === lecturaId && !empezo) { if (speechSynthesis.speaking) { poner(true); decir(esIOS ? 'Está leyendo. Si no oyes nada, quita el modo silencio del iPhone y sube el volumen.' : 'Está leyendo. Si no oyes nada, revisa el volumen.'); } else { lecturaId++; poner(false); decir('La voz no arrancó. ' + (esIOS ? 'Quita el modo silencio, sube el volumen y vuelve a tocar Escuchar.' : 'Revisa el volumen y vuelve a intentarlo.')); } } }, 3500);
+    catch (e) { poner(false); decir(L('Este navegador no permite leer en voz alta.', 'This browser cannot read aloud.')); return; }
+    setTimeout(() => { if (id === lecturaId && !empezo) { if (speechSynthesis.speaking) { poner(true); decir(esIOS ? L('Está leyendo. Si no oyes nada, quita el modo silencio del iPhone y sube el volumen.', 'It is reading. If you hear nothing, turn off silent mode on the iPhone and turn up the volume.') : L('Está leyendo. Si no oyes nada, revisa el volumen.', 'It is reading. If you hear nothing, check the volume.')); } else { lecturaId++; poner(false); decir(L('La voz no arrancó. ', 'The voice did not start. ') + (esIOS ? L('Quita el modo silencio, sube el volumen y vuelve a tocar Escuchar.', 'Turn off silent mode, turn up the volume and tap Listen again.') : L('Revisa el volumen y vuelve a intentarlo.', 'Check the volume and try again.'))); } } }, 3500);
   }
-  const avisoVoz = () => `<p class="aviso-voz" hidden></p>${esIOS ? '<p class="nota-voz">En iPhone, la voz no se oye si el teléfono está en silencio.</p>' : ''}`;
+  const avisoVoz = en => `<p class="aviso-voz" hidden></p>${esIOS ? `<p class="nota-voz">${en ? 'On iPhone, the voice cannot be heard while the phone is on silent.' : 'En iPhone, la voz no se oye si el teléfono está en silencio.'}</p>` : ''}`;
   // Texto de una sección: párrafos, subtítulos (### ), fórmulas (ƒ ) y listas (• )
   function cuerpo(txt) {
     return txt.split(/\n\n+/).map(b => {
@@ -160,51 +180,75 @@
     }).join('');
   }
   const palabras = a => [a.res, ...a.sec.map(s => s[0] + ' ' + s[1])].join(' ').split(/\s+/).filter(Boolean).length;
-  function articulo(a) {
-    const t = tema(a.cat), mismos = A.filter(x => x.cat === a.cat), i = mismos.indexOf(a);
+  function articulo(a0) {
+    const e = enDe(a0), ing = idioma === 'en';
+    const a = e ? Object.assign({}, a0, e, {graf: a0.graf && [a0.graf[0], a0.graf[1], e.graf_t || a0.graf[2]]}) : a0;
+    const L = (es, en) => ing ? en : es;
+    const t = tema(a.cat), nomTema = (e && TEMA_EN[t.id]) || t.n, mismos = A.filter(x => x.cat === a.cat), i = mismos.indexOf(a0);
     const ant = mismos[(i - 1 + mismos.length) % mismos.length], sig = mismos[(i + 1) % mismos.length];
     const rel = (a.rel || []).map(id => porId[id]).filter(Boolean);
     let mini = '';
     if (a.lugar) {
       const [x, y] = proyectar(a.lugar[0], a.lugar[1]);
-      mini = `<div class="minimapa"><svg viewBox="${(x - 110).toFixed(1)} ${(y - 62).toFixed(1)} 220 124" role="img" aria-label="Ubicación: ${esc(a.lugar[2])}">${paisesSVG()}<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="9" fill="${t.c}" opacity=".3"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4" fill="${t.c}" stroke="#fff" stroke-width="1.5"/></svg><p>${icono.mapa.replace('<svg', '<svg style="width:16px;height:16px;vertical-align:-3px;color:' + t.c + '"')} ${esc(a.lugar[2])} · <a href="#mapa" data-ver="${a.id}">Ver en el mapa</a></p></div>`;
+      mini = `<div class="minimapa"><svg viewBox="${(x - 110).toFixed(1)} ${(y - 62).toFixed(1)} 220 124" role="img" aria-label="${L('Ubicación', 'Location')}: ${esc(a.lugar[2])}">${paisesSVG()}<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="9" fill="${t.c}" opacity=".3"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4" fill="${t.c}" stroke="#fff" stroke-width="1.5"/></svg><p>${icono.mapa.replace('<svg', '<svg style="width:16px;height:16px;vertical-align:-3px;color:' + t.c + '"')} ${esc(a.lugar[2])} · <a href="#mapa" data-ver="${a.id}">${L('Ver en el mapa', 'See on the map')}</a></p></div>`;
     }
     const opciones = a.q ? barajar(a.q[1].map((o, k) => ({o, ok: k === a.q[2]}))) : [];
     const puedeHablar = 'speechSynthesis' in window;
     const esFav = favs.includes(a.id);
-    vista.innerHTML = `<article style="--c:${t.c}">
+    const corto = resumenCorto(a.res);
+    const minTodo = Math.max(1, Math.round(palabras(a) / 200));
+    const minRes = Math.max(1, Math.round([corto, ...a.datos.map(d => d.join(' ')), ...(a.ev || []).map(x => x[1])].join(' ').split(/\s+/).length / 200));
+    const lectura = m => ing ? `About ${m} min read` : `Lectura de unos ${m} min`;
+    vista.innerHTML = `<article style="--c:${t.c}" class="${modo === 'resumen' ? 'modo-resumen' : ''}"${e ? ' lang="en"' : ''}>
       <div class="art-hero">${arte(a)}</div>
-      <header class="band art-tit"><div class="in"><a class="chip" href="#tema-${t.id}" style="background:#ffffff2e;text-decoration:none">${esc(t.n)}</a><h1>${esc(a.t)}</h1><p>${esc(a.res)}</p><p class="lectura">Lectura de unos ${Math.max(1, Math.round(palabras(a) / 200))} min</p>
-        <div class="acciones">${puedeHablar ? `<button class="btn" id="oir" aria-pressed="false">${icono.oir}<span>Escuchar</span></button>` : ''}<button class="btn" id="fav" aria-pressed="${esFav}">${icono.fav}<span>${esFav ? 'En favoritos' : 'Guardar'}</span></button>${a.lee ? `<a class="btn" href="#${a.lee}">Leer los poemas</a>` : ''}</div>${puedeHablar ? avisoVoz() : ''}</div></header>
+      <header class="band art-tit"><div class="in">${ing && !e ? `<p class="aviso-idioma" lang="en">This article is not yet available in English, so it is shown in Spanish.</p>` : ''}<a class="chip" href="#tema-${t.id}" style="background:#ffffff2e;text-decoration:none">${esc(nomTema)}</a><h1>${esc(a.t)}</h1><p class="res-todo">${esc(a.res)}</p><p class="res-corto">${esc(corto)}</p><p class="lectura"><span class="res-todo">${lectura(minTodo)}</span><span class="res-corto">${lectura(minRes)}</span></p>
+        <div class="modo" role="group" aria-label="${L('Cómo leer este artículo', 'How to read this article')}"><button type="button" data-modo="todo" aria-pressed="${modo === 'todo'}">${L('Completo', 'Full article')}</button><button type="button" data-modo="resumen" aria-pressed="${modo === 'resumen'}">${L('Solo resumen', 'Summary only')}</button></div>
+        <div class="acciones">${puedeHablar ? `<button class="btn" id="oir" aria-pressed="false">${icono.oir}<span>${L('Escuchar', 'Listen')}</span></button>` : ''}<button class="btn" id="fav" aria-pressed="${esFav}">${icono.fav}<span>${esFav ? L('En favoritos', 'Saved') : L('Guardar', 'Save')}</span></button>${a.lee ? `<a class="btn" href="#${a.lee}">Leer los poemas</a>` : ''}</div>${puedeHablar ? avisoVoz(ing) : ''}</div></header>
       <div class="band"><div class="in art">
         <div>
-          ${a.sec.length >= 3 ? `<nav class="indice-art" aria-label="En este artículo"><h2>En este artículo</h2><ol>${a.sec.map((s, k) => `<li><button type="button" data-s="${k}">${esc(s[0])}</button></li>`).join('')}${a.fu && a.fu.length ? `<li><button type="button" data-s="fu">Fuentes consultadas</button></li>` : ''}</ol></nav>` : ''}
-          ${a.sec.map((s, k) => `<section id="s-${k}"><h2>${esc(s[0])}</h2>${cuerpo(s[1])}${a.graf && a.graf[0] === k ? `<div class="grafica" data-graf="${esc(a.graf[1])}"><h3>${esc(a.graf[2] || 'Pruébalo tú')}</h3><div class="g-cuerpo"></div></div>` : ''}</section>`).join('')}
-          ${a.fu && a.fu.length ? `<section class="fuentes" id="s-fu"><h2>Fuentes consultadas</h2><ul>${a.fu.map(f => `<li>${esc(f)}</li>`).join('')}</ul></section>` : ''}
-          ${a.ev && a.ev.length ? `<section><h2>Fechas clave</h2><ul class="eventos">${a.ev.map(e => `<li><b>${esc(anio(e[0]))}</b><span>${esc(e[1])}</span></li>`).join('')}</ul><p style="margin-top:8px"><a href="#linea-de-tiempo">Ver en la línea de tiempo</a></p></section>` : ''}
-          ${a.q ? `<section class="prueba" id="prueba"><h2>Pon a prueba</h2><p class="q">${esc(a.q[0])}</p><div class="opciones">${opciones.map((o, k) => `<button data-ok="${o.ok ? 1 : 0}">${esc(o.o)}</button>`).join('')}</div><p class="resultado" aria-live="polite"></p></section>` : ''}
-          <div class="vecinos"><a href="#${ant.id}">← ${esc(ant.t)}</a><a href="#${sig.id}">${esc(sig.t)} →</a></div><p class="otro-azar"><a class="btn" href="#azar" style="background:var(--c);color:#fff">Elegir otro tema al azar</a></p>
+          <p class="res-corto ver-todo"><button type="button" class="btn" data-modo="todo" style="background:var(--c);color:#fff">${L('Leer el artículo completo', 'Read the full article')}</button></p>
+          ${a.sec.length >= 3 ? `<nav class="indice-art res-todo" aria-label="${L('En este artículo', 'In this article')}"><h2>${L('En este artículo', 'In this article')}</h2><ol>${a.sec.map((s, k) => `<li><button type="button" data-s="${k}">${esc(s[0])}</button></li>`).join('')}${a.fu && a.fu.length ? `<li><button type="button" data-s="fu">${L('Fuentes consultadas', 'Sources consulted')}</button></li>` : ''}</ol></nav>` : ''}
+          ${a.sec.map((s, k) => `<section id="s-${k}" class="res-todo"><h2>${esc(s[0])}</h2>${cuerpo(s[1])}${a.graf && a.graf[0] === k ? `<div class="grafica" data-graf="${esc(a.graf[1])}"><h3>${esc(a.graf[2] || L('Pruébalo tú', 'Try it'))}</h3><div class="g-cuerpo"></div></div>` : ''}</section>`).join('')}
+          ${a.fu && a.fu.length ? `<section class="fuentes" id="s-fu"><h2>${L('Fuentes consultadas', 'Sources consulted')}</h2><ul>${a.fu.map(f => `<li>${esc(f)}</li>`).join('')}</ul></section>` : ''}
+          ${a.ev && a.ev.length ? `<section><h2>${L('Fechas clave', 'Key dates')}</h2><ul class="eventos">${a.ev.map(x => `<li><b>${esc(anio(x[0]))}</b><span>${esc(x[1])}</span></li>`).join('')}</ul><p style="margin-top:8px"><a href="#linea-de-tiempo">${L('Ver en la línea de tiempo', 'See on the timeline')}</a></p></section>` : ''}
+          ${a.q ? `<section class="prueba" id="prueba"><h2>${L('Pon a prueba', 'Test yourself')}</h2><p class="q">${esc(a.q[0])}</p><div class="opciones">${opciones.map(o => `<button data-ok="${o.ok ? 1 : 0}">${esc(o.o)}</button>`).join('')}</div><p class="resultado" aria-live="polite"></p></section>` : ''}
+          <div class="vecinos"><a href="#${ant.id}">← ${esc(tituloDe(ant))}</a><a href="#${sig.id}">${esc(tituloDe(sig))} →</a></div><p class="otro-azar"><a class="btn" href="#azar" style="background:var(--c);color:#fff">${L('Elegir otro tema al azar', 'Pick another random topic')}</a></p>
         </div>
-        <aside class="ficha"><h2>Datos clave</h2><dl>${a.datos.map(d => `<dt>${esc(d[0])}</dt><dd>${esc(d[1])}</dd>`).join('')}</dl>${mini}</aside>
+        <aside class="ficha"><h2>${L('Datos clave', 'Key facts')}</h2><dl>${a.datos.map(d => `<dt>${esc(d[0])}</dt><dd>${esc(d[1])}</dd>`).join('')}</dl>${mini}</aside>
       </div></div>
-      ${rel.length ? `<section class="band" style="background:var(--panel)"><div class="in"><div class="titulo-sec"><h2>Artículos relacionados</h2></div><div class="tarjetas">${rel.map(tarjeta).join('').replace(/background:var\(--panel\)/g, '')}</div></div></section>` : ''}
+      ${rel.length ? `<section class="band" style="background:var(--panel)"><div class="in"><div class="titulo-sec"><h2>${L('Artículos relacionados', 'Related articles')}</h2></div><div class="tarjetas">${rel.map(tarjeta).join('').replace(/background:var\(--panel\)/g, '')}</div></div></section>` : ''}
     </article>`;
+    const art = vista.querySelector('article');
     vista.querySelectorAll('.art-tit .chip').forEach(c => c.style.color = '#fff');
-    vista.querySelectorAll('.grafica').forEach(g => { const fn = (window.MIRADOR_GRAFICAS || {})[g.dataset.graf]; if (fn) fn(g.querySelector('.g-cuerpo'), t.c); else g.remove(); });
+    const G = e ? Object.assign({}, window.MIRADOR_GRAFICAS || {}, window.MIRADOR_GRAFICAS_EN || {}) : (window.MIRADOR_GRAFICAS || {});
+    vista.querySelectorAll('.grafica').forEach(g => { const fn = G[g.dataset.graf]; if (fn) fn(g.querySelector('.g-cuerpo'), t.c); else g.remove(); });
     const ind = vista.querySelector('.indice-art');
-    if (ind) ind.addEventListener('click', e => { const b = e.target.closest('button[data-s]'); if (!b) return; const d = document.getElementById('s-' + b.dataset.s); if (d) d.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'}); });
+    if (ind) ind.addEventListener('click', ev => { const b = ev.target.closest('button[data-s]'); if (!b) return; const d = document.getElementById('s-' + b.dataset.s); if (d) d.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'}); });
     const pr = document.getElementById('prueba');
-    if (pr) pr.querySelector('.opciones').addEventListener('click', e => {
-      const b = e.target.closest('button'); if (!b) return;
+    if (pr) pr.querySelector('.opciones').addEventListener('click', ev => {
+      const b = ev.target.closest('button'); if (!b) return;
       const ok = b.dataset.ok === '1';
       pr.querySelectorAll('button').forEach(x => { x.disabled = true; if (x.dataset.ok === '1') x.classList.add('ok'); });
       if (!ok) b.classList.add('mal');
-      pr.querySelector('.resultado').textContent = ok ? '¡Correcto!' : 'Casi. La respuesta correcta está marcada en verde.';
+      pr.querySelector('.resultado').textContent = ok ? L('¡Correcto!', 'Correct.') : L('Casi. La respuesta correcta está marcada en verde.', 'Not quite. The correct answer is marked in green.');
     });
     const fb = document.getElementById('fav');
-    fb.onclick = () => { const k = favs.indexOf(a.id); if (k < 0) favs.push(a.id); else favs.splice(k, 1); guardarFavs(); const on = k < 0; fb.setAttribute('aria-pressed', on); fb.querySelector('span').textContent = on ? 'En favoritos' : 'Guardar'; };
+    fb.onclick = () => { const k = favs.indexOf(a.id); if (k < 0) favs.push(a.id); else favs.splice(k, 1); guardarFavs(); const on = k < 0; fb.setAttribute('aria-pressed', on); fb.querySelector('span').textContent = on ? L('En favoritos', 'Saved') : L('Guardar', 'Save'); };
     const ob = document.getElementById('oir');
-    if (ob) ob.onclick = () => leerEnVoz(ob, [a.t, a.res, ...a.sec.map(x => x[0] + '. ' + x[1])].join('. \n'), vista.querySelector('.aviso-voz'));
+    const parar = () => { if (ob && ob.getAttribute('aria-pressed') === 'true') ob.click(); };
+    art.querySelectorAll('[data-modo]').forEach(b => b.addEventListener('click', () => {
+      const m = b.dataset.modo; if (m === modo) return;
+      parar(); modo = m; guardar('mirador.modo', m);
+      art.classList.toggle('modo-resumen', m === 'resumen');
+      art.querySelectorAll('.modo [data-modo]').forEach(x => x.setAttribute('aria-pressed', x.dataset.modo === m));
+      if (b.closest('.ver-todo')) { const s0 = document.getElementById('s-0') || ind; if (s0) s0.scrollIntoView({block: 'start'}); }
+    }));
+    if (ob) ob.onclick = () => {
+      const texto = modo === 'resumen'
+        ? [a.t, corto, L('Datos clave', 'Key facts'), ...a.datos.map(d => d[0] + ': ' + d[1]), ...(a.ev && a.ev.length ? [L('Fechas clave', 'Key dates'), ...a.ev.map(x => anio(x[0]) + ': ' + x[1])] : [])].join('. \n')
+        : [a.t, a.res, ...a.sec.map(x => x[0] + '. ' + x[1])].join('. \n');
+      leerEnVoz(ob, texto, vista.querySelector('.aviso-voz'), !!e);
+    };
     const vm = vista.querySelector('[data-ver]'); if (vm) vm.onclick = () => { elegido = a.id; };
   }
 
@@ -440,10 +484,15 @@
     marcarNav(nav);
     q.value = '';
     window.scrollTo(0, 0);
-    document.title = titulo || (porId[h] ? porId[h].t + ' · Mirador' : h === 'lecturas' ? 'Lecturas · Mirador' : 'Mirador enciclopedia');
+    document.title = titulo || (porId[h] ? tituloDe(porId[h]) + ' · Mirador' : h === 'lecturas' ? 'Lecturas · Mirador' : 'Mirador enciclopedia');
   }
   const medirCab = () => { const c = document.getElementById('cab'); if (c) document.documentElement.style.setProperty('--cab-h', c.offsetHeight + 'px'); };
   medirCab(); addEventListener('resize', medirCab);
   addEventListener('hashchange', ruta);
+  /* Botón de idioma */
+  const bi = document.getElementById('idioma');
+  const pintarIdioma = () => { if (!bi) return; bi.dataset.idioma = idioma; bi.setAttribute('aria-label', idioma === 'en' ? 'Language: English. Switch to Spanish' : 'Idioma: español. Cambiar a inglés'); bi.title = idioma === 'en' ? 'Cambiar a español' : 'Switch to English'; };
+  if (bi) bi.addEventListener('click', () => { idioma = idioma === 'en' ? 'es' : 'en'; guardar('mirador.idioma', idioma); pintarIdioma(); ruta(); });
+  pintarIdioma();
   ruta();
 }
